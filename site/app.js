@@ -4,6 +4,7 @@ import { createDashboardMachine } from "./dashboard-machine.js";
 import { buildInclusiveRange } from "./date-range.js";
 import { applyRuntimeLocale, onHostContextRevoked, summarizeContext } from "./host-context.js";
 import { createSnapshotController } from "./current-snapshot.js";
+import { equipmentBreakdowns } from "./equipment-breakdowns.js";
 import { createHostServices } from "./host-services.js";
 import { createHostBootstrap } from "./host-bootstrap.js";
 import { pageWindow } from "./pagination.js";
@@ -306,6 +307,7 @@ function renderControls(state) {
 }
 
 function renderSnapshot(state) {
+  renderEquipmentBreakdowns(state);
   const terminal = state.terminalAuthorization === true;
   snapshotRefreshElement.disabled = Boolean(refreshPending) || state.status === "loading" || state.status === "disabled" || terminal;
   if (state.status === "disabled") {
@@ -336,6 +338,26 @@ function renderSnapshot(state) {
   snapshotContentElement.innerHTML = renderSnapshotContent(state.data);
   snapshotStatusElement.querySelector("[data-snapshot-retry]")?.addEventListener("click", () => { void refreshSnapshot(); });
   snapshotContentElement.querySelectorAll("[data-permit]").forEach((button) => button.addEventListener("click", navigateToPermits));
+}
+
+function renderEquipmentBreakdowns(state) {
+  const grid = document.getElementById("equipment-breakdowns");
+  const description = document.getElementById("equipment-description");
+  if (!grid || !description) return;
+  const equipment = state.data?.equipment;
+  if (state.terminalAuthorization || !equipment || !Array.isArray(equipment.facts)) {
+    grid.replaceChildren();
+    description.textContent = state.status === "loading" ? "טוען נתוני ציוד…" : "נתוני הציוד אינם זמינים כעת.";
+    return;
+  }
+  const prefix = state.status === "stale" ? "נתונים מהעדכון התקין האחרון. " : "";
+  description.textContent = prefix + (equipment.total
+    ? `בכל פילוח נספרים אותם ${formatInteger(equipment.total)} פריטי ציוד פעם אחת. התאריכים הם התאריכים הרשומים בכרטיס הציוד.`
+    : "לא נמצאו פריטי ציוד.");
+  grid.innerHTML = equipment.total ? equipmentBreakdowns(equipment.facts).map(({ title, rows }) =>
+    `<article class="panel"><h3>${escapeHtml(title)}</h3><table><thead><tr><th scope="col">קבוצה</th><th scope="col">פריטי ציוד</th></tr></thead><tbody>${rows.map(([label, count]) =>
+      `<tr><th scope="row">${escapeHtml(label)}</th><td>${formatInteger(count)}</td></tr>`).join("")}</tbody></table></article>`
+  ).join("") : "";
 }
 
 function renderSnapshotContent(data) {

@@ -51,7 +51,8 @@ test("T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthfu
   assert.equal((html.match(/tabindex="0"/g) || []).length, 1);
   assert.equal((html.match(/data-dashboard-panel=/g) || []).length, 3);
   assert.match(html, /מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות/);
-  assert.match(html, /נתוני הציוד המפורטים אינם זמינים עדיין/);
+  assert.match(html, /id="equipment-breakdowns"/);
+  assert.match(app, /equipmentBreakdowns\(equipment\.facts\)/);
   assert.match(html, /נתוני הכיסוי המפורטים אינם זמינים עדיין/);
   assert.match(app, /panel\.hidden = panel\.dataset\.dashboardPanel !== key/);
 });

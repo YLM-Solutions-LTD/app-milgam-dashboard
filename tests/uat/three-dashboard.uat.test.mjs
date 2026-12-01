@@ -41,11 +41,17 @@ test("UAT-402 management preserves verified facts and truthfully gates undefined
   assert.doesNotMatch(html, /SLA[^<]*(?:100%|0%)/);
 });
 
-test("UAT-403 equipment total remains available while unsupported classifications are unavailable", async () => {
+test("UAT-403 each equipment breakdown counts the same population including missing values", async () => {
   const html = await readSite("index.html");
-  assert.match(html, /נתוני הציוד המפורטים אינם זמינים עדיין/);
-  assert.match(html, /סה״כ הציוד המאומת נשאר זמין בתמונת המצב/);
-  assert.match(html, /סיווג טיפולים, סוג ציוד, חטיבת אב ומגמות חודשיות[\s\S]*רק לאחר אישור/);
+  assert.match(html, /id="equipment-breakdowns"/);
+  const { equipmentBreakdowns } = await import("../../site/equipment-breakdowns.js");
+  const groups = equipmentBreakdowns([{ IsActive: false, EquipmentTypeId: 3, NextTreatmentDate: "2026-12-01" }, { EquipmentTypeId: 3 }]);
+  assert.equal(groups.length, 4);
+  for (const { rows } of groups) assert.equal(rows.reduce((n, [, count]) => n + count, 0), 2);
+  assert.deepEqual(groups[1].rows, [["3", 2]]);
+  assert.equal(new Map(groups[0].rows).get("לא פעיל"), 1);
+  assert.equal(new Map(groups[2].rows).get("ללא תאריך רשום"), 1);
+  assert.equal(new Map(groups[2].rows).get("2026-12"), 1);
 });
 
 test("UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable", async () => {

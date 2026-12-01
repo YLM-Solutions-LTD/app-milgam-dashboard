@@ -50,10 +50,8 @@
       </section>
       <section id="panel-equipment" class="dashboard-panel" role="tabpanel" aria-labelledby="tab-equipment" data-dashboard-panel="equipment" hidden>
         <h2 class="dashboard-panel-title">דשבורד ציוד</h2>
-        <div class="contract-state" role="status">
-          <strong>נתוני הציוד המפורטים אינם זמינים עדיין</strong>
-          <p>סה״כ הציוד המאומת נשאר זמין בתמונת המצב. סיווג טיפולים, סוג ציוד, חטיבת אב ומגמות חודשיות יוצגו רק לאחר אישור חוזה הדוח וכללי התאריכים.</p>
-        </div>
+        <p id="equipment-description" class="dashboard-panel-note">ממתינים לתמונת הציוד מ־SimplyLog.</p>
+        <div id="equipment-breakdowns" class="dashboard-grid"></div>
       </section>
       <section id="panel-approvals" class="dashboard-panel" role="tabpanel" aria-labelledby="tab-approvals" data-dashboard-panel="approvals" hidden>
         <h2 class="dashboard-panel-title">דשבורד אישורים</h2>
@@ -74,7 +72,7 @@
 
     <script src="./assets/xstate-4.38.3.js"></script>
     <script src="./assets/simplyvibe-client.js"></script>
-    <script type="module" src="./app.js"></script>
+    <script type="module" src="./app.js?v=equipment-facts-1"></script>
     <script type="module" src="./assets/release-footer.js"></script>
   </body>
 </html>
