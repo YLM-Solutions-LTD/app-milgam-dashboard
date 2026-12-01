@@ -23,13 +23,6 @@
     </header>
 
     <main id="main-content" class="page-shell">
-      <nav class="dashboard-tabs" aria-label="בחירת דשבורד">
-        <div role="tablist" aria-orientation="horizontal">
-          <button id="tab-management" role="tab" type="button" aria-selected="true" aria-controls="panel-management" tabindex="0" data-dashboard-tab="management">הנהלה</button>
-          <button id="tab-equipment" role="tab" type="button" aria-selected="false" aria-controls="panel-equipment" tabindex="-1" data-dashboard-tab="equipment">ציוד</button>
-          <button id="tab-approvals" role="tab" type="button" aria-selected="false" aria-controls="panel-approvals" tabindex="-1" data-dashboard-tab="approvals">אישורים</button>
-        </div>
-      </nav>
       <section id="snapshot-region" class="snapshot-region" aria-labelledby="snapshot-heading">
         <div class="snapshot-heading-row">
           <div>
@@ -41,6 +34,13 @@
         <div id="snapshot-status" class="snapshot-status" role="status" aria-live="polite" aria-atomic="false"></div>
         <div id="snapshot-content"></div>
       </section>
+      <nav class="dashboard-tabs" aria-label="בחירת דשבורד">
+        <div role="tablist" aria-orientation="horizontal">
+          <button id="tab-management" role="tab" type="button" aria-selected="true" aria-controls="panel-management" tabindex="0" data-dashboard-tab="management">הנהלה</button>
+          <button id="tab-equipment" role="tab" type="button" aria-selected="false" aria-controls="panel-equipment" tabindex="-1" data-dashboard-tab="equipment">ציוד</button>
+          <button id="tab-approvals" role="tab" type="button" aria-selected="false" aria-controls="panel-approvals" tabindex="-1" data-dashboard-tab="approvals">אישורים</button>
+        </div>
+      </nav>
       <section id="panel-management" class="dashboard-panel" role="tabpanel" aria-labelledby="tab-management" data-dashboard-panel="management">
         <h2 class="dashboard-panel-title">דשבורד הנהלה</h2>
         <p class="dashboard-panel-note">מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.</p>
