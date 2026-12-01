@@ -140,9 +140,9 @@ export function createApiClient(context, { fetchImpl = globalThis.fetch } = {}) 
     let response;
     try {
       response = await fetchImpl(`${baseUrl}${endpoint}`, {
-        method: "POST",
+        method: datasetKey === "currentPermits" ? "GET" : "POST",
         headers: { Authorization: `${tokenType} ${accessToken}`, "Content-Type": "application/json" },
-        body: "{}",
+        body: datasetKey === "currentPermits" ? undefined : "{}",
         signal
       });
     } catch (error) {
@@ -154,6 +154,11 @@ export function createApiClient(context, { fetchImpl = globalThis.fetch } = {}) 
     const parsed = tryParseJson(rawBody);
     if (!response.ok) throw new DashboardRequestError({ kind: "http", dataset, status: response.status, bodyBytes: rawBody.length });
     if (!parsed.ok) throw new DashboardRequestError({ kind: "invalid-response", dataset, status: response.status, bodyBytes: rawBody.length });
+    requireActiveContext();
+    if (datasetKey === "currentPermits") {
+      if (!parsed.value?.Charts || !parsed.value?.Totals) throw new DashboardRequestError({ kind: "invalid-response", dataset });
+      return parsed.value;
+    }
     const envelope = validateCompleteEnvelope(parsed.value, { dataset, status: response.status, secrets });
     const expectedRows = datasetKey === "currentEvents" ? 3 : datasetKey === "currentPermits" ? 1 : null;
     if (expectedRows !== null && (envelope.Items.length !== expectedRows || envelope.TotalCount !== expectedRows)) {

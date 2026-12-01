@@ -57,8 +57,8 @@ test("UAT-403 each equipment breakdown counts the same population including miss
 
 test("UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable", async () => {
   const [html, app] = await Promise.all([readSite("index.html"), readSite("app.js")]);
-  assert.match(html, /נתוני הכיסוי המפורטים אינם זמינים עדיין/);
-  assert.match(html, /ספירות האישורים המאומתות והקישור ללוח האישורים נשארים זמינים/);
+  assert.match(html, /id="permit-details"/);
+  assert.match(app, /renderPermitDetails\(state\)/);
   assert.match(app, /executeCommand\("Navigate",\s*\{\s*Url:\s*"#\/Permits\/Dashboard"\s*\}\)/);
   assert.match(app, /permitNavigationPending/);
 });

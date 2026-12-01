@@ -38,7 +38,7 @@ export const ENDPOINTS = Object.freeze({
   category: "/api/Entity/MilgamDashboardByCategory/Search",
   closure: "/api/Entity/MilgamDashboardClosureByCategory/Search"
   ,currentEvents: "/api/Entity/MilgamDashboardCurrentEvents/Search"
-  ,currentPermits: "/api/Entity/MilgamDashboardCurrentPermits/Search"
+  ,currentPermits: "/api/EventStatistics/permitsDashboard"
   ,currentEquipment: "/api/Entity/MilgamDashboardCurrentEquipment/Search"
 });
 

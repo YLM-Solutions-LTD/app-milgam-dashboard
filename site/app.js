@@ -309,6 +309,7 @@ function renderControls(state) {
 
 function renderSnapshot(state) {
   renderEquipmentBreakdowns(state);
+  renderPermitDetails(state);
   const terminal = state.terminalAuthorization === true;
   snapshotRefreshElement.disabled = Boolean(refreshPending) || state.status === "loading" || state.status === "disabled" || terminal;
   if (state.status === "disabled") {
@@ -339,6 +340,27 @@ function renderSnapshot(state) {
   snapshotContentElement.innerHTML = renderSnapshotContent(state.data);
   snapshotStatusElement.querySelector("[data-snapshot-retry]")?.addEventListener("click", () => { void refreshSnapshot(); });
   snapshotContentElement.querySelectorAll("[data-permit]").forEach((button) => button.addEventListener("click", navigateToPermits));
+}
+
+function renderPermitDetails(state) {
+  const panel = document.getElementById("permit-details");
+  if (!panel) return;
+  const permits = state.data?.permits;
+  if (state.terminalAuthorization || permits?.total == null) {
+    panel.textContent = state.status === "loading" ? "טוען נתוני אישורים…" : "נתוני האישורים אינם זמינים כעת.";
+    return;
+  }
+  const rows = [
+    ["בתוקף", permits.valid - permits.approaching], ["לקראת פקיעה", permits.approaching],
+    ["פג תוקף", permits.expired], ["פג תוקף זמן רב", permits.veryLate], ["חסר", permits.missing]
+  ];
+  const status = state.status === "stale" ? "נתונים מהעדכון התקין האחרון · " : "";
+  panel.innerHTML = `<p>${status}נכון לתאריך <bdi>${israelDate(permits.valueDate)}</bdi></p>
+    <h3>כיסוי אישורים: ${formatInteger(permits.valid)} מתוך ${formatInteger(permits.total)} (${formatPercent(permits.valid, permits.total)})</h3>
+    <table><thead><tr><th scope="col">מצב האישור</th><th scope="col">מספר דרישות</th></tr></thead><tbody>
+    ${rows.map(([label, value]) => `<tr><th scope="row">${label}</th><td>${formatInteger(value)}</td></tr>`).join("")}
+    </tbody></table><button class="link-button" type="button" data-permit="all">פתיחת לוח האישורים</button>`;
+  panel.querySelector("[data-permit]").addEventListener("click", navigateToPermits);
 }
 
 function renderEquipmentBreakdowns(state) {
