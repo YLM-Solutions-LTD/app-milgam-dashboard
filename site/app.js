@@ -1,3 +1,4 @@
+import { israelDate } from "./israel-date.js";
 import { ALLOWED_HOST_ORIGINS, CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED, DATASETS } from "./constants.js";
 import { createApiClient } from "./api-client.js";
 import { createDashboardMachine } from "./dashboard-machine.js";
@@ -334,7 +335,7 @@ function renderSnapshot(state) {
     ? (terminal
       ? "הנתונים המוצגים הם העדכון התקין האחרון. ההרשאה פגה; יש להיכנס מחדש דרך SimplyLog כדי לרענן."
       : 'הנתונים המוצגים הם העדכון התקין האחרון. הרענון נכשל. <button class="link-button" data-snapshot-retry type="button">נסו שוב</button>')
-    : `עודכן: ${escapeHtml(hostServices?.toDisplayDate(state.data.events.asOf) || String(state.data.events.asOf))}`;
+    : `עודכן: ${escapeHtml(israelDate(state.data.events.asOf, true))}`;
   snapshotContentElement.innerHTML = renderSnapshotContent(state.data);
   snapshotStatusElement.querySelector("[data-snapshot-retry]")?.addEventListener("click", () => { void refreshSnapshot(); });
   snapshotContentElement.querySelectorAll("[data-permit]").forEach((button) => button.addEventListener("click", navigateToPermits));
@@ -365,7 +366,7 @@ function renderSnapshotContent(data) {
   const permit = (key, label, value) => `<button class="permit-metric" type="button" data-permit="${key}" aria-label="${label}: ${formatInteger(value)}; פתיחת לוח האישורים"><span>${label}</span><strong>${formatInteger(value)}</strong><small>פתיחת לוח האישורים</small></button>`;
   return `<div class="snapshot-grid">
     <article class="snapshot-card"><h3>אירועים בכל התקופות</h3>${eventRow("כלל האתרים", data.events.overall)}${eventRow("מטה", data.events.headquarters)}${eventRow("סניפים", data.events.branches)}</article>
-    <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">תאריך ערך: ${escapeHtml(hostServices?.toDisplayDate(data.permits.valueDate) || String(data.permits.valueDate))}</p></article>
+    <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">תאריך ערך: ${escapeHtml(israelDate(data.permits.valueDate))}</p></article>
     <article class="snapshot-card"><h3>ציוד</h3><p class="equipment-total"><strong>${formatInteger(data.equipment.total)}</strong> פריטי ציוד</p><p>סיווג טיפול בתוקף / באיחור: <strong>לא זמין</strong></p></article>
   </div>`;
 }
@@ -664,7 +665,7 @@ function formatAverage(value, includeUnit) {
 }
 
 function formatDateTime(date) {
-  return new Intl.DateTimeFormat(currentLocale(), { dateStyle: "short", timeStyle: "short" }).format(date);
+  return israelDate(date, true);
 }
 
 function currentLocale() {

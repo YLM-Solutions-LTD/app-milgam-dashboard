@@ -1,4 +1,5 @@
 function activity(value) {
+  if (typeof value === "string") value = value.trim().toLowerCase();
   if ([true, 1, "1", "true"].includes(value)) return "פעיל";
   if ([false, 0, "0", "false"].includes(value)) return "לא פעיל";
   return "לא ידוע";
@@ -17,11 +18,13 @@ function recordedMonth(value) {
 }
 
 export function equipmentBreakdowns(facts) {
+  const nextMonth = row => recordedMonth(row.NextTreatmentDate);
+  const lastMonth = row => recordedMonth(row.LastTreatmentDate);
   const groups = [
     ["מצב פעילות רשום", row => activity(row.IsActive)],
     ["סוג ציוד לפי מזהה", row => row.EquipmentTypeId == null || row.EquipmentTypeId === "" ? "ללא מזהה סוג" : String(row.EquipmentTypeId)],
-    ["חודש הטיפול הבא הרשום", row => recordedMonth(row.NextTreatmentDate)],
-    ["חודש הטיפול האחרון הרשום", row => recordedMonth(row.LastTreatmentDate)]
+    ["חודש הטיפול הבא הרשום", nextMonth],
+    ["חודש הטיפול האחרון הרשום", lastMonth]
   ];
   return groups.map(([title, label]) => {
     const counts = new Map();
@@ -29,6 +32,10 @@ export function equipmentBreakdowns(facts) {
       const key = label(row);
       counts.set(key, (counts.get(key) || 0) + 1);
     }
-    return { title, rows: [...counts].sort(([a], [b]) => a.localeCompare(b, "he", { numeric: true })) };
+    const rows = [...counts].sort(([a], [b]) => a.localeCompare(b, "he", { numeric: true }));
+    if (label === nextMonth || label === lastMonth) {
+      for (const row of rows) row[0] = row[0].replace(/^(\d{4})-(\d{2})$/, "$2/$1");
+    }
+    return { title, rows };
   });
 }
