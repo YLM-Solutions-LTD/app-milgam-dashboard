@@ -1,5 +1,6 @@
 :root {
   color-scheme: light;
+  --app-gutter: 1rem;
   --page: #f2f5fc;
   --surface: #ffffff;
   --surface-soft: #f8faff;
@@ -38,10 +39,9 @@ body {
   body { min-inline-size: 0; }
 }
 
-.release-footer {
-  inline-size: min(calc(100% - 2rem), 1280px);
-  max-inline-size: calc(100% - 2rem);
-  margin-inline: auto;
+body > .release-footer {
+  inline-size: 100%;
+  padding-inline: var(--app-gutter);
 }
 
 .release-footer dl,
@@ -88,8 +88,8 @@ input {
 
 .header-inner,
 .page-shell {
-  inline-size: min(100% - 2rem, 1280px);
-  margin-inline: auto;
+  inline-size: 100%;
+  padding-inline: var(--app-gutter);
 }
 
 .header-inner {
@@ -613,9 +613,8 @@ th:last-child {
 }
 
 @media (max-width: 760px) {
-  .header-inner,
-  .page-shell {
-    inline-size: min(100% - 1rem, 1280px);
+  :root {
+    --app-gutter: .5rem;
   }
 
   .header-inner {
