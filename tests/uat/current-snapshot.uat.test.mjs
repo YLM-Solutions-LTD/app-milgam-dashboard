@@ -1,3 +1,4 @@
+import { permitReport } from "../permit-fixture.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -50,9 +51,7 @@ const eventsEnvelope = { Items: [
   { ScopeKey: "headquarters", TotalCount: 4, OpenCount: 2, AsOf: "2026-09-23T09:15:00" },
   { ScopeKey: "branches", TotalCount: 8, OpenCount: 3, AsOf: "2026-09-23T09:15:00" }
 ], TotalCount: 3 };
-const permitsEnvelope = { Items: [
-  { ValidCount: 7, MissingCount: 3, OverdueCount: 2, AsOf: "raw-as-of", ValueDate: "raw-value-date" }
-], TotalCount: 1 };
+const permitsEnvelope = permitReport(7, 3, 2);
 const equipmentEnvelope = { Items: [
   { EquipmentId: 101, IsActive: false, TreatmentDaysInterval: null, LastTreatmentDate: null, AsOf: "raw-equipment-date" }
 ], TotalCount: 1 };
@@ -69,7 +68,7 @@ function makeSyntheticClientCapture(overrides = {}, responseGate = null) {
   const calls = [];
   const context = acceptedContext();
   assert.ok(context, "synthetic postMessage context must be accepted");
-  const fixtures = { CurrentEvents: eventsEnvelope, CurrentPermits: permitsEnvelope, CurrentEquipment: equipmentEnvelope, ...overrides };
+  const fixtures = { CurrentEvents: eventsEnvelope, permitsDashboard: permitsEnvelope, CurrentEquipment: equipmentEnvelope, ...overrides };
   const client = createApiClient(context, { fetchImpl: async (url, options) => {
     calls.push({ url, options, at: performance.now() });
     const fixtureKey = Object.keys(fixtures).find((key) => url.includes(key));
@@ -100,11 +99,11 @@ test("UAT-201 authenticated entry loads one coherent three-report snapshot", asy
   assert.deepEqual(calls.map((call) => new URL(call.url).pathname).sort(), [
     "/api/Entity/MilgamDashboardCurrentEquipment/Search",
     "/api/Entity/MilgamDashboardCurrentEvents/Search",
-    "/api/Entity/MilgamDashboardCurrentPermits/Search"
+    "/api/EventStatistics/permitsDashboard"
   ]);
-  assert.ok(calls.every(({ options }) => options.method === "POST" && options.body === "{}"));
+  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]), [["POST", "{}"], ["GET", undefined], ["POST", "{}"]]);
   assert.equal(snapshot.events.overall.total, 12);
-  assert.deepEqual(snapshot.permits, { valid: 7, missing: 3, overdue: 2, asOf: "raw-as-of", valueDate: "raw-value-date" });
+  assert.deepEqual(snapshot.permits, { valid: 7, missing: 3, overdue: 2, approaching: 0, expired: 2, veryLate: 0, total: 12, asOf: "2026-10-25", valueDate: "2026-10-25" });
   assert.deepEqual({ total: snapshot.equipment.total, classification: snapshot.equipment.classification }, { total: 1, classification: "unavailable" });
 });
 
@@ -131,7 +130,7 @@ test("UAT-204 exact semantics distinguish validated zero, separate units, raw da
 test("UAT-202 analytical period requests remain distinct from current snapshot requests", async () => {
   const { client, calls } = makeSyntheticClientCapture();
   await loadCurrentSnapshot(client);
-  assert.ok(calls.every(({ options }) => options.body === "{}"));
+  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]), [["POST", "{}"], ["GET", undefined], ["POST", "{}"]]);
   const apiSource = await readFile(new URL("../../site/api-client.js", import.meta.url), "utf8");
   assert.match(apiSource, /Use requestCurrent for current snapshot datasets/);
   assert.match(apiSource, /buildSearchBody\(range\)/);

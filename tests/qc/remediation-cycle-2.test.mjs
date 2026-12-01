@@ -78,7 +78,7 @@ test("T-305: app-owned narrow-width rules contain footer fields without modifyin
     readFile(new URL("../../site/assets/release-footer.css", import.meta.url), "utf8")
   ]);
   assert.match(css, /@media \(max-width:\s*320px\)[\s\S]*body\s*\{\s*min-inline-size:\s*0/);
-  assert.match(css, /\.release-footer\s*\{[\s\S]*inline-size:\s*min\(calc\(100% - 2rem\),\s*1280px\)/);
+  assert.match(css, /\.release-footer\s*\{[^}]*inline-size:\s*100%/);
   assert.match(css, /\.release-footer bdi[\s\S]*min-inline-size:\s*0[\s\S]*overflow-wrap:\s*anywhere/);
   assert.equal((html.match(/data-simplyvibe-release/g) || []).length, 1);
   assert.doesNotMatch(footerCss, /@media \(max-width:\s*320px\)/);

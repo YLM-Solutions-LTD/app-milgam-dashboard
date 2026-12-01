@@ -12,8 +12,8 @@ test("T-401/T-402/T-403/T-404: exposes three semantic dashboards and truthful ga
   assert.equal((html.match(/role="tabpanel"/g) || []).length, 3);
   assert.match(html, /data-dashboard-tab="management"[\s\S]*data-dashboard-tab="equipment"[\s\S]*data-dashboard-tab="approvals"/);
   assert.match(html, /מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות/);
-  assert.match(html, /סיווג טיפולים[\s\S]*רק לאחר אישור חוזה הדוח/);
-  assert.match(html, /כיסוי לפי סניף וסוג יוצג רק לאחר אישור/);
+  assert.match(html, /id="equipment-breakdowns"/);
+  assert.match(html, /id="permit-details"/);
   assert.match(app, /ArrowLeft[\s\S]*ArrowRight[\s\S]*Home[\s\S]*End/);
   assert.match(app, /panel\.hidden = panel\.dataset\.dashboardPanel !== key/);
   assert.match(css, /\[role="tab"\][\s\S]*min-block-size:\s*44px/);

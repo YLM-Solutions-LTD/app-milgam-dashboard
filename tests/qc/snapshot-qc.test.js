@@ -1,3 +1,4 @@
+import { permitReport } from "../permit-fixture.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -33,7 +34,7 @@ const events = { Items: [
   { ScopeKey: "headquarters", TotalCount: 4, OpenCount: 1, AsOf: "2026-09-23T08:00:00" },
   { ScopeKey: "branches", TotalCount: 5, OpenCount: 3, AsOf: "2026-09-23T08:00:00" }
 ], TotalCount: 3 };
-const permits = { Items: [{ ValidCount: 7, MissingCount: 2, OverdueCount: 1, AsOf: "raw-asof", ValueDate: "raw-value" }], TotalCount: 1 };
+const permits = permitReport(7, 2, 1);
 const oneEquipment = { Items: [{ EquipmentId: "EQP-1", IsActive: false, NextTreatmentDate: null, AsOf: "raw" }], TotalCount: 1 };
 
 function response(value, status = 200) {
@@ -51,7 +52,7 @@ test("T-201/T-203: accepted synthetic postMessage context fans out exactly three
   const calls = [];
   const client = createApiClient(context, { fetchImpl: async (url, options) => {
     calls.push({ url, options, at: performance.now() });
-    const fixture = url.includes("CurrentEvents") ? events : url.includes("CurrentPermits") ? permits : oneEquipment;
+    const fixture = url.includes("CurrentEvents") ? events : url.endsWith("/permitsDashboard") ? permits : oneEquipment;
     return response(fixture);
   }});
   const mapped = await loadCurrentSnapshot(client);
@@ -59,13 +60,13 @@ test("T-201/T-203: accepted synthetic postMessage context fans out exactly three
   assert.deepEqual(calls.map(({ url }) => new URL(url).pathname).sort(), [
     "/api/Entity/MilgamDashboardCurrentEquipment/Search",
     "/api/Entity/MilgamDashboardCurrentEvents/Search",
-    "/api/Entity/MilgamDashboardCurrentPermits/Search"
+    "/api/EventStatistics/permitsDashboard"
   ]);
   assert.ok(Math.max(...calls.map((call) => call.at)) - Math.min(...calls.map((call) => call.at)) < 50);
-  assert.ok(calls.every(({ options }) => options.method === "POST" && options.body === "{}"));
+  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]), [["POST", "{}"], ["GET", undefined], ["POST", "{}"]]);
   assert.ok(calls.every(({ options }) => options.headers.Authorization === `Bearer ${TOKEN}`));
   assert.equal(mapped.events.overall.total, 9);
-  assert.deepEqual(mapped.permits, { valid: 7, missing: 2, overdue: 1, asOf: "raw-asof", valueDate: "raw-value" });
+  assert.deepEqual(mapped.permits, { valid: 7, missing: 2, overdue: 1, approaching: 0, expired: 1, veryLate: 0, total: 10, asOf: "2026-10-25", valueDate: "2026-10-25" });
   assert.equal(mapped.equipment.classification, "unavailable");
 });
 
@@ -358,9 +359,9 @@ test("T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid
     throw Object.assign(new Error("timed out"), { name: "AbortError" });
   }});
   await assert.rejects(aborted.requestCurrent("currentEvents", { signal: abortController.signal }), (error) => error.kind === "aborted");
-  const zeroPermits = createApiClient(acceptedContext(), { fetchImpl: async () => response({ Items: [{ ValidCount: 0, MissingCount: 0, OverdueCount: 0, AsOf: "raw", ValueDate: "raw" }], TotalCount: 1 }) });
+  const zeroPermits = createApiClient(acceptedContext(), { fetchImpl: async () => response(permitReport(0, 0, 0)) });
   const envelope = await zeroPermits.requestCurrent("currentPermits");
-  assert.equal(envelope.Items[0].ValidCount, 0);
+  assert.equal(mapCurrentPermits(envelope).total, 0);
 });
 
 test("T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order", async () => {
@@ -441,7 +442,7 @@ test("T-201/T-204: analytical body builder and snapshot transport remain isolate
   ]);
   assert.match(api, /if \(CURRENT_DATASET_KEYS\.includes\(datasetKey\)\) throw new TypeError\("Use requestCurrent/);
   assert.match(api, /const requestBody = buildSearchBody\(range\)/);
-  assert.match(api, /async function requestCurrent[\s\S]*body: "\{\}"/);
+  assert.match(api, /async function requestCurrent[\s\S]*body: datasetKey === "currentPermits" \? undefined : "\{\}"/);
   assert.doesNotMatch(dateRange, /currentEvents|currentPermits|currentEquipment/);
 });
 

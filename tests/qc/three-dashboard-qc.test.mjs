@@ -53,7 +53,7 @@ test("T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthfu
   assert.match(html, /מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות/);
   assert.match(html, /id="equipment-breakdowns"/);
   assert.match(app, /equipmentBreakdowns\(equipment\.facts\)/);
-  assert.match(html, /נתוני הכיסוי המפורטים אינם זמינים עדיין/);
+  assert.match(html, /id="permit-details"/);
   assert.match(app, /panel\.hidden = panel\.dataset\.dashboardPanel !== key/);
 });
 
@@ -122,8 +122,8 @@ test("T-404/T-405/T-407: approvals use exact single-flight verified Navigate and
 test("T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping", async () => {
   const { html, app } = await files();
   assert.match(html, /לאחר אישור חוזה הדוחות/);
-  assert.match(html, /לאחר אישור חוזה הדוח וכללי התאריכים/);
-  assert.match(html, /לאחר אישור אוכלוסיית הסניפים, מטריצת הדרישות וכללי התוקף/);
+  assert.match(html, /id="equipment-breakdowns"/);
+  assert.match(html, /id="permit-details"/);
   assert.match(app, /escapeHtml\(row\.label\)/);
   assert.match(app, /escapeAttribute\(`/);
   assert.match(app, /replaceAll\("&", "&amp;"\)/);
