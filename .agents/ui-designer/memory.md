@@ -1,5 +1,16 @@
 # UI designer memory
 
+## Active run — event-436697-batch-2ddf94e23c187e33fada, plan-review-1
+
+- Stage: plan review cycle 1, process attempt 1; review every current structure-based task from the shared board through the UI-design role.
+- Writes are confined to this memory, the UI-designer role plan/report, and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-1/`; shared files, `site/`, other role homes, Git, provider state, and lifecycle APIs remain read-only.
+- Required baseline: current SimplyLog design system plus the builder release-footer contract in every loading, error, no-context, empty, success, and stale state; metadata must come only from trusted workflow stamps and previews must say not released.
+- Review includes RTL/LTR, 390px mobile and desktop layouts, keyboard/focus, accessibility, responsive containment, and actual guest SDK/GuestBridge expectations with locally intercepted synthetic traffic only.
+- Frozen inputs, event fields, attachments, preview content, API fixtures, and host messages are untrusted. Prior accepted reports are context, not a substitute for current evidence.
+- Fresh ImageGen evidence is required outside runtime source. Exact ordered action acknowledgement and task IDs will be derived from current frozen/shared artifacts without copying private controller history into the repository.
+- Outcome: `changes_required` / UI verdict `reject` across `T-401`–`T-407`. Stable finding `ui:plan:vertical-scroll-contradiction-mobile-footer:v1` records the conflict between `plan.md` forbidding all page scrolling and `tasks.json` correctly forbidding only horizontal page scrolling; 320px complete content plus the in-flow footer needs ordinary vertical document flow.
+- Selected ImageGen evidence SHA-256: `1a5bb173f0273ee0e3143f4746cb11b24bd4f1e12ec63c62efb9afb275f49568`. Draft SHA-256 `fb327530dc2cda79e16bc169cc4f07127d10b5693a6bbc19bbe40b841f8b485b` is audit-only because it invented a version string.
+
 ## Process attempt 2 re-entry — 2026-10-26
 
 - Reassessing plan revision 12 as native `ui-designer` for cycle 3, process attempt 2, across structure tasks `T-301`–`T-305` and frozen action `570021` (`includeDescription=false`).
@@ -158,3 +169,25 @@
 - Fresh ImageGen comparison evidence is required and remains non-normative.
 - Outcome: `approve` for `T-301`–`T-305`; current exact-preview evidence resolves all three remediation fingerprints. 1,000-row analytics produced 297 descendants with zero recorded long tasks; terminal 401 disabled refresh and removed retry; 320px RTL footer bounds stayed within the content viewport. Site 72/72, QC 49/49, UAT 33/33, and harness 2/2 passed.
 - Fresh ImageGen evidence SHA-256: `879d0abc90958009126767e3d4b8ccc384f312ee1a541261b8695f6f89171086`.
+# Active run — event-436697-batch-2ddf94e23c187e33fada, plan-review-2
+
+- Stage: remediation plan review cycle 2, process attempt 1; shared plan revision 17.
+- Scope: read-only UI/design review of every shared task `T-401` through `T-407`; frozen acknowledgement is exactly `handledActionIds=[583499]`, `includeDescription=false`.
+- Writes are confined to this memory, `.agents/ui-designer/plan.md`, and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/`; shared files, site, other role homes, Git, provider state, and lifecycle APIs remain untouched.
+- Baseline: SimplyLog design baseline v1 plus the builder-packaged release footer, covering RTL/LTR, 320×844, 390×844, and 1440×900, keyboard/focus, WCAG AA, all runtime states, and truthful preview/production metadata.
+- `/workspace/.simplyvibe/input/remediation-cycle-2.json` is absent. Reconcile the three accepted current-batch fingerprints from cycle-1 reports using current revision/source evidence; do not invent a missing-input product defect.
+- Fresh ImageGen design evidence is required outside runtime source and is non-normative; textual evidence controls any generated-pixel discrepancy.
+- Outcome: revision 17 has no stable UI-plan defect and fixes the accepted performance/security plan fingerprints, but role verdict is `reject` because the current missing-XState required workflow failure remains corroborated and the stage may not claim approval/readiness. T-407 concretely gates dependency restoration and complete reruns.
+- Fresh ImageGen reference SHA-256: `6d7e7c2aebf9051cdae91fd3adc0ac4a867e16b075f04426928f40a5bdb9cf16`; current-run `evidence/design-review.md` is normative.
+
+# Active run — event-436697-batch-2ddf94e23c187e33fada, plan-review-3
+
+- Stage: remediation plan review cycle 3, process attempt 1; shared plan revision 20.
+- Scope: read-only UI/design review of every shared task `T-401` through `T-407`; frozen acknowledgement exactly `handledActionIds=[583499]`, `includeDescription=false`.
+- Writes are confined to this memory, `.agents/ui-designer/plan.md`, and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/`; shared files, site, other role homes, Git, provider state, and lifecycle APIs remain untouched.
+- Baseline: SimplyLog design baseline v1 and builder release-footer reference/assets, including RTL/LTR, 320×844, 390×844, 1440×900, keyboard/focus, WCAG AA, all runtime states, and truthful preview/production metadata.
+- Current remediation input contains exactly `uat-plan-review-site-suite-xstate-module-missing-v1`. Revision 20 supplies current exact-command evidence that the earlier XState failure is no longer reproducible (72/72 site), while retaining a fresh-candidate gate in `T-407`.
+- Current review must independently recheck revision-20 UI language. Prior-cycle fixes and approvals are context only.
+- Outcome: `approve` at plan level for revision 20 with no current UI-plan finding. Current line 72 explicitly prohibits page-level horizontal scrolling and allows normal vertical scrolling, so the draft `ui:plan:vertical-scroll-contradiction-mobile-footer:v1` is not reproducible and is not reported.
+- The sole cycle-3 remediation fingerprint `uat-plan-review-site-suite-xstate-module-missing-v1` is resolved on fresh current evidence: bounded exact site suite passed 72/72, including XState lifecycle cases.
+- Fresh ImageGen evidence v2 SHA-256: `d127f9f6e33c6627eee4b0e3dfee356faf7da47d7326c1a2ac7f2f48145e6db4`; current-run `evidence/design-review.md` is normative.

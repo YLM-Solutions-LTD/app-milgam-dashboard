@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "outcome": "changes_required",
+  "summary": "Security review requires one revision-15 plan change across T-401 through T-407. The plan correctly gates unknown report contracts, requires fixed endpoints, atomic validation, bounded diagnostics, terminal authorization handling, strict CSP, same-origin assets, the actual SDK/intercepted GuestBridge, exact Navigate behavior, complete test inventory, and truthful controller-stamped all-state footer metadata. But it relies on inherited accepted behavior instead of explicitly requiring negative acceptance evidence for parent/source/origin and approved HTTPS API-origin binding, same-channel command replies, zero authenticated or privileged effects in direct/fallback/rejected contexts, and inert rendering of hostile report labels. Current source contains these host/API controls, but this redesign plan does not make their preservation testable for the new candidate. No implementation, suite, preview, tenant, release, or controller-completion claim is made.",
+  "handledActionIds": [583499],
+  "includeDescription": false,
+  "roles": [
+    {
+      "role": "security-reviewer",
+      "verdict": "changes_required",
+      "taskIds": ["T-401", "T-402", "T-403", "T-404", "T-405", "T-406", "T-407"],
+      "evidence": [
+        ".agents/security-reviewer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-1/review-plan.md",
+        ".agents/security-reviewer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-1/evidence.md",
+        ".agents/shared/plan.md",
+        ".agents/shared/tasks.json",
+        "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+        "site/host-context.js:61",
+        "site/host-context.js:119",
+        "site/host-bootstrap.js:49"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "fingerprint": "simplyvibe:plan:trust-boundary-negative-acceptance-coverage:v1",
+      "severity": "medium",
+      "confidence": "high",
+      "taskIds": ["T-401", "T-402", "T-403", "T-404", "T-405", "T-407"],
+      "status": "open",
+      "evidence": "Shared plan lines 88-95 preserve fixed endpoints, lifecycle and CSP, while lines 106-119 require actual-SDK lifecycle and Navigate verification; neither section nor the task-board acceptance criteria explicitly rejects non-parent/mismatched-origin messages, unapproved or non-HTTPS API origins, mismatched command replies, direct/fallback authenticated effects, or executable hostile labels. Current source demonstrates these cases are concrete and testable at site/host-context.js:61-71,119-139 and site/host-bootstrap.js:49-53.",
+      "recommendation": "Add explicit T-405/T-407 requirements and negative tests: accept host/bootstrap and replies only from window.parent and the expected approved HTTPS origin; normalize and restrict ApiAddress to the host-mapped approved HTTPS SimplyLog API origin; bind Navigate replies to the same live SDK session/source/origin and reject late/revoked replies; prove direct, no-context, timeout, fallback, malformed, and rejected contexts issue zero authenticated fetches and zero privileged commands; render hostile labels as inert text with no injected nodes, handlers, script, CSS, or navigation. Make failure of any assertion block readiness."
+    }
+  ],
+  "limitations": [
+    "Plan-only review; implementation and exact-preview verification remain later controller stages.",
+    "Synthetic fixture permissions do not prove deployed-tenant authorization.",
+    "No suite pass or release readiness is claimed."
+  ]
+}

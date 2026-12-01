@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 2,
+  "outcome": "rejected",
+  "summary": "Revision 17 has no stable UI-plan defect across T-401 through T-407. It provides implementation-ready RTL/LTR navigation and state layouts, accessible complete dashboard disclosure, numeric maximum-fixture UI budgets, explicit hostile-label and trust-boundary verification, and an exact builder-packaged all-state release footer contract with truthful controller-only metadata. Fresh ImageGen evidence supports desktop ready and narrow loading/stale/no-context/error compositions. The accepted performance and security fingerprints are fixed by current plan evidence. The XState fingerprint remains currently reproducible: XState 4.38.3 is declared and imported but its installed module is absent, and the accepted full site suite is 60/61. T-407 gives a concrete repair and complete-rerun gate, so this is not a UI-plan defect; however, the required workflow failure prevents this role from claiming stage approval or readiness. No implementation, exact-preview, tenant, deployment, release, or controller-completion claim is made.",
+  "handledActionIds": [583499],
+  "roles": [
+    {
+      "role": "ui-designer",
+      "verdict": "reject",
+      "taskIds": ["T-401", "T-402", "T-403", "T-404", "T-405", "T-406", "T-407"],
+      "evidence": [
+        ".agents/ui-designer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/approach.md",
+        ".agents/ui-designer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/evidence/design-review.md",
+        ".agents/ui-designer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/evidence/three-dashboard-all-state-responsive-reference.png",
+        ".agents/shared/plan.md:22",
+        ".agents/shared/plan.md:54",
+        ".agents/shared/plan.md:115",
+        ".agents/shared/plan.md:124",
+        "site/package.json:10",
+        "site/package-lock.json:11",
+        "site/tests/dashboard-machine.test.js:3",
+        "/home/codex/.codex/skills/simplylog-mini-app-builder/references/release-footer.md"
+      ]
+    }
+  ],
+  "findings": []
+}

@@ -29,6 +29,8 @@ const connectionElement = document.getElementById("connection-status");
 const snapshotContentElement = document.getElementById("snapshot-content");
 const snapshotStatusElement = document.getElementById("snapshot-status");
 const snapshotRefreshElement = document.getElementById("snapshot-refresh");
+const dashboardTabs = [...document.querySelectorAll("[data-dashboard-tab]")];
+const dashboardPanels = [...document.querySelectorAll("[data-dashboard-panel]")];
 
 let service = null;
 let pendingContext = null;
@@ -42,6 +44,30 @@ let refreshPending = null;
 let refreshAnalyticsRequested = false;
 let renderedDashboardData = null;
 const detailPages = { division: 0, categoryHeadquarters: 0, categoryBranches: 0, closureHeadquarters: 0, closureBranches: 0 };
+
+function selectDashboardTab(key, { focus = false } = {}) {
+  dashboardTabs.forEach((tab) => {
+    const selected = tab.dataset.dashboardTab === key;
+    tab.setAttribute("aria-selected", String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    if (selected && focus) tab.focus();
+  });
+  dashboardPanels.forEach((panel) => { panel.hidden = panel.dataset.dashboardPanel !== key; });
+}
+
+dashboardTabs.forEach((tab, index) => {
+  tab.addEventListener("click", () => selectDashboardTab(tab.dataset.dashboardTab));
+  tab.addEventListener("keydown", (event) => {
+    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+    event.preventDefault();
+    const direction = document.documentElement.dir === "rtl" ? -1 : 1;
+    let next = index;
+    if (event.key === "Home") next = 0;
+    else if (event.key === "End") next = dashboardTabs.length - 1;
+    else next = (index + (event.key === "ArrowRight" ? direction : -direction) + dashboardTabs.length) % dashboardTabs.length;
+    selectDashboardTab(dashboardTabs[next].dataset.dashboardTab, { focus: true });
+  });
+});
 
 console.info(LOG_PREFIX, "Bootstrapping mini-app", {
   title: document.title,

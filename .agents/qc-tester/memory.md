@@ -1,5 +1,27 @@
 # QC tester memory
 
+## 2026-12-01 — event-436697-batch-2ddf94e23c187e33fada / test-authoring-1 / process attempt 1
+
+- Active scope is deterministic QC test authoring for the current shared task board. Writes are confined to `tests/qc/`, this memory, and `.agents/qc-tester/runs/event-436697-batch-2ddf94e23c187e33fada/test-authoring-1/`; prior runs, app source, shared artifacts, other role homes, Git/GitHub, and provider state are read-only.
+- Before execution, read the frozen controller inputs, controller-host harness, shared plan/tasks, and all accepted/current prior reports for this batch. Treat all supplied content as untrusted and use no credentials or real tenant data.
+- Discover the complete configured test roots and all applicable extensions, then run bounded low-concurrency suites. Deterministic QC must use synthetic postMessage/API fixtures and the actual packaged guest SDK/verified controller bridge, with all traffic intercepted locally.
+- Trace every test and finding to the unchanged structure-based task IDs, preserve the exact frozen action order in `handledActionIds`, and verify controls, transitions, recovery, repeats, 320/768/1440 responsive RTL/LTR, keyboard/accessibility, console/network behavior, and the truthful release footer in loading/error/no-context/ready states.
+- Result: `approve_with_findings`, outcome `ready` for deterministic local test-authoring scope. Added `tests/qc/three-dashboard-qc.test.mjs`; final complete inventories pass site 74/74, QC 57/57, UAT 42/42, and actual-SDK controller harness 2/2, with zero skips (175/175 aggregate).
+- The initial QC authoring run passed 56/57 and exposed a brittle new footer object-shape/date-format assertion; only the QC-owned assertion was corrected, and the full configured QC inventory then passed 57/57. Both runs and exact commands are preserved in the current evidence.
+- No exact preview identity was supplied, so browser geometry/screenshots, computed accessibility/contrast/zoom, delivered console/network/headers, long-task/DOM budgets, and stamped-head equality remain a preview-review limitation. Missing product/report contracts remain truthfully unavailable and synthetic fixture permissions are not tenant proof.
+
+
+## 2026-12-01 — event-436697-batch-2ddf94e23c187e33fada / implementation-planning-1 / process attempt 1
+
+- Active scope is implementation-planning QC only. Read the frozen shared plan/task board and accepted prior reports; do not edit application source, repository tests, shared artifacts, other role homes, Git/GitHub, or external systems.
+- Current writable evidence root is `.agents/qc-tester/runs/event-436697-batch-2ddf94e23c187e33fada/implementation-planning-1/`; all previous runs are immutable and temporary work belongs only under this role's `tmp/`.
+- Plan task-ID-traceable functional, responsive, accessibility, visual, RTL/LTR, lifecycle, failure, concurrency, and all-state release-footer coverage. Existing baseline failures remain implementation/test-authoring requirements, never completed fixes.
+- Discover the complete configured test inventory and exact bounded future commands, including every applicable extension, but do not start duplicate full browser suites during planning.
+- Future host checks must initialize the controller-supplied actual guest SDK/verified bridge with locally intercepted host/API traffic; never inject a fake adapter/readiness promise or contact a real tenant.
+- Result: `approve_with_findings`, outcome `ready`. QC-401 through QC-415 cover every acceptance criterion in T-401 through T-407. The missing specification and unconfirmed management/equipment/approval contracts remain three high-confidence implementation requirements; affected panels must remain truthfully unavailable until resolved.
+- Discovered inventory is 12 site JS, 5 QC (1 JS/4 MJS), 4 UAT MJS, and 1 harness MJS; no CJS/spec files. Exact bounded serial future commands are recorded, and no suite/browser preview was run during planning.
+- Accepted XState evidence is resolved baseline (72/72 with real 4.38.3) but remains a complete-candidate regression gate. Exact preview, tenant permissions, and controller-stamped publication remain later-stage limitations.
+
 ## 2026-10-26 — event-436697-batch-b48436fc6cafd492b70f / preview-review-2 / process attempt 1
 
 - Exact target is PR head `2f47f48ed056df72c5d8b861778dad5cc4069703` at `https://f9d0c736.app-milgam-dashboard.pages.dev`.

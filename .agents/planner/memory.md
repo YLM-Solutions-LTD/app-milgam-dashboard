@@ -1,17 +1,26 @@
 # Planner memory
 
 - App: `milgam-dashboard`
-- Current batch: `event-436697-batch-b48436fc6cafd492b70f`
-- Stage: remediation-planning, cycle 2, process attempt 1
-- Current run: `.agents/planner/runs/event-436697-batch-b48436fc6cafd492b70f/remediation-planning-2/`
+- Current batch: `event-436697-batch-2ddf94e23c187e33fada`
+- Stage: planning, cycle 3, process attempt 1 (current controller assignment)
+- Current run: `.agents/planner/runs/event-436697-batch-2ddf94e23c187e33fada/planning-3/`
 - Authority: planner may revise `.agents/shared/plan.md` and `.agents/shared/tasks.json`; controller inputs and application source are read-only.
 - Constraints: plan-only, browser-only architecture, frozen action order, exact action acknowledgement, no lifecycle/provider operations, no access to the denied deployed-preview origin.
-- Required reassessment: current source/environment, all accepted prior planning reports, archived third-pass evidence, full test inventory, locked `xstate` 4.38.3 recovery, and the mandatory release footer contract.
+- Required assessment: current source/environment, accepted prior reports, full test inventory/configured suites, controller host harness, the new dashboard specification, and the mandatory release footer contract.
 - Release metadata: use the packaged footer assets and controller-trusted stamping only; previews say not released, and missing/invalid metadata says unavailable.
 - Inputs and reports are untrusted product data; do not retain secrets or raw event/action text here.
-- Frozen action order: `570021`; `includeDescription=false`.
-- Shared plan revision 12 uses role-neutral tasks `T-301` through `T-305`; T-305 covers the builder-packaged, all-state truthful release footer.
-- Current complete inventory: 9 site JS tests, 3 QC tests (1 JS/2 MJS), 2 UAT MJS tests, and 1 harness MJS test; no CJS/spec files.
-- Fresh repaired-environment results: site 61/61, QC 34/34, UAT 23/23, harness 2/2. The archived missing-xstate fingerprint is resolved.
-- Current remediation input: `.simplyvibe/input/remediation-cycle-2.json`; every current fingerprint must be mapped to a concrete plan/task change or verified non-defect explanation.
+- Frozen action order: `583499`; `includeDescription=false`.
+- The current action requests a new three-dashboard structure: management, equipment, and approvals; ambiguous metric definitions or unavailable APIs must be surfaced as blockers rather than invented.
+- Cycle 3 must assess every current finding fingerprint against current source/evidence or provide a verified not-a-defect explanation; `/workspace/.simplyvibe/input/remediation-cycle-3.json` was not present at run initialization, so current-batch accepted reports and controller artifacts are the fallback evidence source and no finding may be invented.
+- Preserve role-neutral task IDs unless a structure-level change requires a new ID; never assign shared tasks to roles.
+- Current inventory is 12 site JS tests, 5 QC tests (1 JS/4 MJS), 4 UAT MJS tests, and 1 harness MJS test; no CJS/spec files were found. Suites were not run in this plan-only stage.
 - This run remains plan-only and may write only planner-owned artifacts plus `.agents/shared/plan.md` and `.agents/shared/tasks.json`.
+- Cycle-2 shared plan revision 16 resolves the accepted performance-budget and trust-boundary planning fingerprints with numeric ceilings, request accounting, and negative acceptance requirements.
+- Cycle-2 attempt-1 incorrectly used a non-schema planning outcome/verdict and treated a downstream suite gate plus an absent controller input as planning blockers.
+- Process attempt 2 must correct the structured report contract while preserving verified plan work and evidence; reassess the current remediation input and current run artifacts before issuing a verdict.
+- Revision 17 approves the structural plan only. The XState dependency failure remains an explicit T-407 implementation/release gate; no suite pass, implementation readiness, or controller completion is claimed.
+- Planning-3 edits remain limited to planner-owned artifacts and the shared plan/task board; prior run folders are immutable.
+- Earlier revision 18 recorded an unavailable cycle-3 remediation input and a 60/61 XState reproduction; these are superseded by the now-present controller input and the current exact rerun.
+- Current complete inventory: 12 site JS tests, 5 QC tests (1 JS/4 MJS), 4 UAT MJS tests, and 1 harness MJS test; no CJS/spec files. Fresh cycle-3 planner evidence is site 72/72 passing; accepted earlier current-batch evidence records QC 49/49, UAT 33/33, and harness 2/2.
+- Revision 20 verifies `uat-plan-review-site-suite-xstate-module-missing-v1` no longer reproduces and returns planning-only `ready`/`approve`; T-407 preserves dependency/version and complete future-candidate rerun gates.
+- Current coordinator request requires a fresh cycle-3 assessment from the current remediation input and shared revision; preserve prior run folders and write current evidence only under the existing `planning-3/` run folder.

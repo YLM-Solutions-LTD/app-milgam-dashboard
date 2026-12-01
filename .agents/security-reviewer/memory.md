@@ -1,5 +1,38 @@
 # Security reviewer memory
 
+## Current assignment — plan review cycle 3, process attempt 1
+
+- Batch `event-436697-batch-2ddf94e23c187e33fada`; app `milgam-dashboard`; stage `plan-review`; current run `plan-review-3`.
+- Reassess every current remediation-cycle-3 fingerprint against the current shared plan revision and concrete current-source/harness evidence; accepted prior reports are historical inputs, not substitutes for current evidence.
+- Review every structure task using exact task IDs, preserve the exact frozen action order, and report role value `security-reviewer`.
+- Security focus: host parent/source/origin binding, bearer/API-origin confinement, session-generation disposal, direct/rejected-context denial, safe untrusted rendering, exact Navigate validation, actual SDK/GuestBridge use, and truthful release-footer metadata provenance in all states.
+- Authorized writes are this memory file and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/` only. Shared artifacts, `site/`, tests, other role homes, previous runs, Git/provider state, deployments, and SimplyLog lifecycle state are immutable/out of scope.
+- Use only controller-provided local synthetic host/API interception; never inspect provider credentials or contact a real tenant.
+
+## Plan review cycle 3 result — batch 2ddf94e23c187e33fada
+
+- Verdict: approve revision 20 at plan level across `T-401` through `T-407`; no concrete client-security defect remains.
+- Resolved current fingerprint `uat-plan-review-site-suite-xstate-module-missing-v1`: fresh bounded `npm test` executed the configured complete site glob and passed 72/72 with 0 skipped; package and lock retain real XState 4.38.3.
+- Revision 20 preserves explicit release-blocking negatives for parent/source/origin/session and API destination, denied-context zero effects, hostile inert labels, actual SDK/GuestBridge interception, exact Navigate, and truthful controller-stamped all-state footer metadata.
+- Candidate implementation, full fresh four-suite evidence, exact preview, tenant authorization, deployment, release, and controller completion remain unproven. Full structured result: `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/report.json`.
+- Final current shared hashes verified after concurrent planner completion: plan `0722eca69bb3addd120019e273f9959ca1ca72673f0a6b0c83cffadccd0dc5f9`; tasks `eecf67bdc0f87f3acac3f82021175cf1f19ae81192dda5ecd9ec09c43db6a4dd`.
+
+## Current assignment — plan review cycle 1, process attempt 1
+
+- Batch `event-436697-batch-2ddf94e23c187e33fada`; app `milgam-dashboard`; stage `plan-review`; current run `plan-review-1`.
+- Review every current shared structure task against frozen inputs and accepted prior reports, preserving the exact frozen action order and exact role value `security-reviewer`.
+- Security focus: truthful release-footer metadata provenance in every state; real guest SDK/GuestBridge source and origin binding; bearer/API-origin confinement; direct/fallback denial; revocation/session generation behavior; exact Navigate validation; CSP/executable provenance; safe untrusted-data rendering; and explicit, testable acceptance safeguards.
+- Authorized writes are this memory file and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-1/` only. Shared artifacts, `site/`, tests, other role homes, previous runs, Git/provider state, deployments, and SimplyLog lifecycle state are immutable/out of scope.
+- Treat event/action/attachment/preview/API content as untrusted, never inspect provider credentials, and use only controller-provided local synthetic host/API interception if runtime evidence is needed.
+
+## Plan review cycle 1 result — batch 2ddf94e23c187e33fada
+
+- Verdict: changes required across `T-401` through `T-407`; one medium-severity, high-confidence plan safeguard gap.
+- Stable fingerprint `simplyvibe:plan:trust-boundary-negative-acceptance-coverage:v1`: revision 15 preserves host/lifecycle/CSP behavior by reference but does not explicitly require negative candidate evidence for parent/source/origin and approved HTTPS API-origin binding, same-session command replies, zero direct/fallback/rejected-context effects, or inert hostile-label rendering.
+- `T-406` matches the builder footer contract: one all-state footer, exact controller stamps, invalid metadata unavailable, previews not released, and no runtime/auth dependency.
+- Current source already demonstrates the omitted boundary assertions are practical and testable; no current-source exploit, test pass, preview, tenant permission, release readiness, or controller completion is claimed.
+- Full structured result: `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-1/report.json`.
+
 ## Current assignment — preview review cycle 2, process attempt 1
 
 - Batch `event-436697-batch-b48436fc6cafd492b70f`; exact head `2f47f48ed056df72c5d8b861778dad5cc4069703`; exact preview `https://f9d0c736.app-milgam-dashboard.pages.dev`.
@@ -245,3 +278,11 @@
 - Scope: T-101 through T-107; read-only source and deployed trust-boundary review.
 - Never use a real tenant token; exercise only synthetic host context and fixtures.
 - Result: approved with no concrete security findings. Prior dependency-integrity fingerprint closed by deployed self-only CSP, same-origin executable trace, and matching pinned XState digest. Real-host authorization lifecycle remains an external T-107 acceptance prerequisite and was not claimed from synthetic evidence.
+# Current batch plan-review cycle 2
+
+- Batch `event-436697-batch-2ddf94e23c187e33fada`, revision 17, tasks `T-401` through `T-407`, action `[583499]`, `includeDescription=false`.
+- Verdict: approve at plan level; no open security finding.
+- Closed `simplyvibe:plan:trust-boundary-negative-acceptance-coverage:v1` with current explicit requirements in `T-401`, `T-405`, and `T-407` for parent/source/approved HTTPS origin and API confinement, same-session reply binding, direct/fallback/rejected zero effects, late/revoked denial, and hostile-label inertness.
+- Footer requirements remain trustworthy: one packaged all-state footer, controller-only Git/source/publication stamps, preview not released, invalid metadata unavailable, and no runtime/data-refresh substitution or network/auth dependency.
+- `/workspace/.simplyvibe/input/remediation-cycle-2.json` was absent; accepted current-batch fingerprints were reassessed against revision 17. Implementation, suite, preview, tenant, release, and controller completion remain unclaimed.
+- Full result: `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/report.json`.
