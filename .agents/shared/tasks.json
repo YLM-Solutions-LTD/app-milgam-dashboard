@@ -1,184 +1,193 @@
 {
   "schemaVersion": 1,
-  "batchKey": "event-436697-batch-b48436fc6cafd492b70f",
+  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
   "appName": "milgam-dashboard",
-  "planRevision": 13,
-  "summary": "Remediate bounded analytical rendering, terminal snapshot authorization recovery, and 320px RTL footer containment while preserving the accepted range, count, host, metadata, accessibility, and controller-owned release contracts.",
-  "source": {"includeDescription": false, "actionIds": [570021]},
+  "planRevision": 20,
+  "summary": "Cycle-3 remediation plan for three gated dashboards with numeric safety and request budgets, explicit trust-boundary negative acceptance, truthful all-state release metadata, and an inventory-aware verification gate; the sole cycle-3 XState finding is verified no longer reproducible by the exact complete site command, which now passes 72/72.",
+  "source": {"includeDescription": false, "actionIds": [583499]},
   "assumptions": [
-    "Existing endpoints and inclusive SQL datetime comparison are unchanged; no database or backend change is required.",
-    "The attachment and prior preview are source evidence, not independent review, tenant proof, or approval.",
-    "Accepted host, snapshot lifecycle, CSP, chart, permit, and equipment-classification contracts remain mandatory.",
-    "Production release and tenant verification remain controller-owned and require fresh review and authorization.",
-    "Release metadata is stamped only by the trusted controller workflow; generated source cannot infer or invent it."
+    "The textual action is the only new specification available because sanitized input contains no referenced new attachment.",
+    "Existing verified host, lifecycle, CSP, navigation, responsive, and footer contracts remain mandatory.",
+    "Missing metrics require backend-owned entity reports or confirmation of equivalent existing reports.",
+    "Release metadata and external effects remain controller-owned.",
+    "The cycle-3 remediation input contains exactly the XState module-resolution fingerprint mapped to T-407; no additional finding is invented.",
+    "The earlier XState module-resolution failure is no longer reproducible: the exact bounded complete site command passes 72/72; T-407 still requires version 4.38.3 and a fresh complete candidate rerun."
   ],
   "tasks": [
     {
-      "id": "T-301",
-      "title": "Add inclusive From/To calendar controls and range contract",
-      "component": "Analytical filter UI and date-range utilities",
-      "objective": "Replace month-only selection with an accessible explicit calendar range whose validated timezone-less SQL datetime bounds drive analytics without discovered-period restrictions.",
+      "id": "T-401",
+      "title": "Create shared three-dashboard navigation and isolated state",
+      "component": "Authenticated shell, navigation, and state machine",
+      "objective": "Provide accessible management, equipment, and approvals views with independent request generations and complete runtime states.",
       "dependsOn": [],
       "requirements": [
-        "Provide native From and To date inputs plus Apply; discovery may seed but never constrain the range.",
-        "Replace the current month-only construction and controls rooted in site/date-range.js and the dashboard selection lifecycle; do not retain 23:59:59 month bounds as the applied range path.",
-        "Accept real YYYY-MM-DD dates in years 1753 through 9999 with From not after To; invalid input issues zero requests.",
-        "Convert exactly to FromDate T00:00:00 and inclusive ToDate T23:59:59.997 without a timezone suffix.",
-        "Support one-day, cross-month/year, and out-of-discovery ranges, including empty discovery.",
-        "Keep draft edits separate and retain the applied range across refresh and fresh authorized re-entry.",
-        "Use Hebrew labels/errors, aria-invalid and useful focus; preserve keyboard use, 44px targets, RTL/LTR, and responsive fit.",
-        "Ten draft edits must initiate zero analytical or snapshot requests; the subsequent accepted Apply initiates exactly four analytical and zero snapshot requests."
+        "Expose three stable Hebrew-first dashboards with semantic selection, arrow-key behavior, visible focus, headings, and 44px targets.",
+        "Keep loading, empty, error, stale, ready, and cached data isolated per dashboard; abort or ignore stale generations.",
+        "Show host-waiting, no-context, loading, empty, recoverable error, terminal authorization, stale, and ready states without speculative hidden-dashboard calls.",
+        "Fit 320x844, 390x844, and 1440x900 in RTL and LTR without page-level horizontal scrolling.",
+        "Coalesce identical pending dashboard/range/authorization/report-set work; hidden, no-context, timeout, fallback, rejected, and denied generations issue zero authenticated requests or privileged commands; perform zero automatic retries."
       ],
       "acceptanceCriteria": [
-        "Valid one-day and cross-year submissions expose exact inclusive bounds including .997 and no Z.",
-        "Missing, impossible, reversed, pre-1753, and post-9999 input announces an inline error, focuses an input, and produces zero API effects.",
-        "A valid range absent from discovery applies after both non-empty and empty discovery.",
-        "Controls remain labeled, keyboard operable, and overflow-free at 390x844 and 1440x900 in RTL and LTR.",
-        "At each required viewport/direction, record the accepted Apply request counts and post-response render time; render completes under 50 ms with no app-attributable task lasting 50 ms or more."
+        "Keyboard and pointer users can select every dashboard and identify the active panel with predictable focus.",
+        "Late results never replace another dashboard or newer generation, and hidden panels cause no unauthorized effects.",
+        "Every required state is visible, localized, and recoverable where safe.",
+        "Repeated identical pending selection or refresh adds zero requests; a user retry creates one new safe-read generation only when recovery is allowed."
       ],
       "validationScenarios": [
-        "Exercise leap/non-leap dates, both year bounds, reversed dates, one day, and December-to-January.",
-        "Edit without applying, refresh, then apply; verify only Apply changes requests and re-entry retains the range.",
-        "Return no periods, enter an arbitrary valid range, and verify Apply remains usable."
+        "Rapidly alternate all dashboards while resolving held requests out of order.",
+        "Exercise every state, both directions, and all required viewports.",
+        "Hold requests while repeating identical selection/refresh and assert single-flight accounting and zero hidden-context effects."
       ]
     },
     {
-      "id": "T-302",
-      "title": "Drive analytics through one generation-bound applied range",
-      "component": "Analytical data loader and XState lifecycle",
-      "objective": "Load all four analytical reports concurrently with identical applied bounds and prevent stale request or authorization generations from committing.",
-      "dependsOn": ["T-301"],
+      "id": "T-402",
+      "title": "Define and present the management dashboard",
+      "component": "Management metrics, charts, and report contracts",
+      "objective": "Present the requested call-management KPIs and distributions from confirmed, reconcilable reports.",
+      "dependsOn": ["T-401"],
       "requirements": [
-        "Store selectedRange independently from periods and pass it to division, summary, category, and closure.",
-        "Separate analytical Apply/REFRESH from the coupled authorization-refresh path currently visible in site/app.js so analytics never triggers the snapshot controller.",
-        "Start exactly four concurrent analytical requests per accepted Apply or analytical refresh.",
-        "Abort superseded work and ignore stale request IDs and out-of-order authorization/apply generations.",
-        "Refresh ready/empty analytics through REFRESH; reserve RETRY for recoverable error states.",
-        "Preserve aggregation, charts, CSP, sanitization, errors, and host authorization.",
-        "Keep analytical operations isolated from the enabled three-report current snapshot.",
-        "Measure 0, 1, and 1,000 rows per report, including duplicate-heavy and malformed boundaries; record decoded bytes, warmed mapping/render time, peak concurrency, long tasks, and dashboard descendants.",
-        "Bound the 1,000-row-per-report case to 4,000 combined rows and 4 MiB decoded, warmed aggregate mapping under 100 ms, post-response render under 50 ms, no app-attributable task of 50 ms or more, and at most 600 dashboard descendants.",
-        "Replace per-row eager analytical markup with accessible deterministic pagination, windowing, or equivalent progressive disclosure; full validated data continues to drive totals while only a bounded detail window enters the DOM.",
-        "Expose localized visible-range and total-count text plus keyboard-operable previous/next controls, keep stable source order, and reset or clamp the window when the applied data changes.",
-        "Detail navigation must issue zero API calls, avoid full-payload remapping, preserve headings/table semantics, announce the visible range, and retain focus predictably."
+        "Show total calls, open calls, SLA compliance, average closure time, scope distribution, full division volume, monthly scope trend, and maintenance SLA by category excluding alerts and deliveries.",
+        "Confirm open-status, SLA, closure, scope, maintenance/exclusion/category, period, and snapshot-versus-range definitions before implementation.",
+        "Confirm fixed browser-callable endpoints with exact request, grain, fields, types, nullability, scoping, completeness, and reconciliation contracts.",
+        "Use accessible text/table equivalents and deterministic paging or disclosure without silent truncation.",
+        "Enforce hard maxima of 8 requests/generation, peak concurrency 4, 8 pages and 10000 rows/report, 5 MiB decoded aggregate payload, 500 divisions/categories, and 120 months; register exact N-management at contract approval."
       ],
       "acceptanceCriteria": [
-        "All four request bodies carry identical FromDate and ToDate for the applied range.",
-        "Ten rapid applications initiate exactly 40 analytical and zero snapshot requests with peak active analytical concurrency at most four; only the newest four may complete and commit, while the prior 36 are aborted or settle ignored.",
-        "Refresh reloads the displayed applied range in ready and empty states.",
-        "Analytics creates no extra snapshot call and changes no snapshot facts or timestamp.",
-        "Evidence records analytical initiated, aborted, completed, and committed totals plus decoded bytes, mapping/render samples, peak concurrency, descendant count, and long-task count.",
-        "At 1,000 division, category, and closure rows, complete totals remain correct, every detail row is reachable exactly once in stable order, page/window changes make zero API calls, dashboard descendants stay at or below 600, and no app-attributable task lasts 50 ms or more."
+        "Every value states period and unit, uses confirmed definitions, and distinguishes null/unavailable from zero.",
+        "Compatible totals reconcile before atomic display; invalid or incomplete data yields a bounded dataset error.",
+        "All divisions/categories are reachable in stable order and color is not the sole information carrier.",
+        "Initial load, refresh, and fresh re-entry each issue exactly registered N-management requests unless coalesced; a ceiling excess fails atomically without truncation."
       ],
       "validationScenarios": [
-        "Resolve delayed old and new ranges out of order and verify only new data renders.",
-        "Refresh an empty result and verify four requests retain the applied range.",
-        "Observe snapshot calls, facts, and timestamp across multiple analytical applies.",
-        "Navigate every analytical detail page/window with keyboard controls at 1,000-row volume and reconcile visible IDs, totals, API count, live status, focus, DOM cardinality, and long tasks."
+        "Test zero, null, boundary SLA, mixed scope, exclusions, duplicates, incomplete pages, and reconciliation mismatch.",
+        "Test long series at all hard maxima with keyboard paging, zero API calls on page changes, and exact request/concurrency/byte accounting."
       ]
     },
     {
-      "id": "T-303",
-      "title": "Normalize snapshot aggregate strings and bound recovery guidance",
-      "component": "Current snapshot adapters, lifecycle, and error UI",
-      "objective": "Accept legitimate decimal-string event/permit aggregates without weakening invariants and present report-specific recovery guidance without disclosing untrusted content.",
+      "id": "T-403",
+      "title": "Define and present the equipment dashboard",
+      "component": "Equipment KPIs, classifications, trends, and report contracts",
+      "objective": "Present equipment population and treatment status by overall state, type, division, and month using approved definitions.",
+      "dependsOn": ["T-401"],
+      "requirements": [
+        "Show total equipment, overdue treatments, due within 30 days, future-planned treatments, status distribution, status by type, quantity/status by parent division, and planned treatments by month.",
+        "Confirm population, identifier, active rule, treatment dates/timezone, precedence, boundaries, future-planned meaning, type, division, horizon, and count grain.",
+        "Confirm browser-callable reports for all requested views; never infer absent fields from the current total-only snapshot.",
+        "Classify each approved denominator exactly once unless overlapping metrics are explicitly approved.",
+        "Enforce hard maxima of 6 requests/generation, peak concurrency 4, 10 pages and 20000 rows/report, 8 MiB decoded aggregate payload, 500 types, 500 divisions, and 120 months; register exact N-equipment."
+      ],
+      "acceptanceCriteria": [
+        "Status buckets follow approved precedence and reconcile, including missing date and inactive cases.",
+        "Type, division, and month totals use explicit unknown labels and do not fabricate values.",
+        "Large series remain bounded, keyboard accessible, and complete through paging/disclosure.",
+        "Each load/refresh/re-entry issues exactly N-equipment requests unless coalesced and any maximum excess fails the dataset atomically."
+      ],
+      "validationScenarios": [
+        "Exercise yesterday, today, day 30, day 31, rollover, missing date, and inactive equipment.",
+        "Exercise duplicate identifiers, unknown types/divisions, zero denominators, incomplete pages, mismatches, and every hard maximum with request/byte/concurrency accounting."
+      ]
+    },
+    {
+      "id": "T-404",
+      "title": "Define and present the approvals dashboard",
+      "component": "Approval KPIs, status/type coverage, and report contracts",
+      "objective": "Present branch approval completion, gaps, status, and per-type coverage from explicit requirements and denominators.",
+      "dependsOn": ["T-401"],
+      "requirements": [
+        "Show total branches, branches with approval, completion, missing-or-expired gaps, status distribution, coverage by type, and status composition by type.",
+        "Confirm branch denominator, required matrix, deduplication, precedence, permanent validity, expiry boundaries, and percentage denominators.",
+        "Confirm browser-callable branch/type reports; never derive these views from current global permit counts.",
+        "If retained, invoke exactly Navigate with Url #/Permits/Dashboard after activation through the verified bridge only.",
+        "Enforce hard maxima of 6 requests/generation, peak concurrency 4, 10 pages and 20000 rows/report, 8 MiB decoded aggregate payload, 20000 branches, 500 types, and 100000 requirement cells; register exact N-approvals and single-flight Navigate."
+      ],
+      "acceptanceCriteria": [
+        "Counts and percentages reconcile to explicit denominators, including zero-denominator and missing-requirement cases.",
+        "Expired, expiring, permanent, valid, and missing follow approved precedence and boundaries.",
+        "Navigation issues no command before readiness and no late or revoked effect.",
+        "Each load/refresh/re-entry issues exactly N-approvals requests unless coalesced, each activation emits at most one command, and ceiling excess fails atomically."
+      ],
+      "validationScenarios": [
+        "Exercise no requirements, no approvals, duplicates, permanent approvals, today/day 30/day 31, and mixed types.",
+        "Hold Navigate, revoke, release, and verify zero effect until fresh re-entry; exercise every approval maximum and exact request/command accounting."
+      ]
+    },
+    {
+      "id": "T-405",
+      "title": "Enforce validated lifecycle, disclosure, and performance budgets",
+      "component": "API client, mapping, request generations, errors, and rendering",
+      "objective": "Load confirmed reports securely and atomically while keeping recovery, disclosure, concurrency, and rendering bounded.",
+      "dependsOn": ["T-402", "T-403", "T-404"],
+      "requirements": [
+        "Call fixed entity endpoints through the host-token client and validate complete envelopes, safe values, dates, labels, uniqueness, categories, and reconciliation before commit.",
+        "Load active-dashboard reports concurrently, abort superseded work, ignore late generations, and preserve other dashboard state.",
+        "Expose bounded localized error guidance without response bodies, API addresses, tokens, or arbitrary exceptions.",
+        "Treat 401/403/revocation as terminal for the generation, retain safe stale facts, block effects, and recover only after distinct verified re-entry.",
+        "At each registered hard maximum target warmed mapping under 100ms, render under 50ms, no app task at or above 50ms, and at most 600 dashboard descendants.",
+        "Accept context/protocol/replies only from window.parent, the independently established approved HTTPS host origin, and the same live SDK client/session/source/origin; normalize ApiAddress to the host-mapped approved HTTPS API origin.",
+        "Render all API-controlled labels and diagnostics as inert text with no injected node, handler, CSS, executable request, or navigation.",
+        "Issue zero automatic retries, peak at four requests, issue zero calls for local paging, and record exact ten-activation initiated/aborted/completed/committed accounting against registered N values."
+      ],
+      "acceptanceCriteria": [
+        "Invalid, incomplete, unreconciled, or stale-generation data never partially commits.",
+        "Terminal authorization causes zero further old-generation API or host effects; ordinary errors remain safely retryable.",
+        "Measured bytes, rows, pages, cardinalities, request totals, concurrency, timings, long tasks, and descendants satisfy registered budgets.",
+        "Wrong source/origin/API destination/session, late reply, malformed context, direct access, fallback, and rejected states cause zero authenticated fetches and privileged commands.",
+        "Hostile HTML, SVG, script, style, URL, and event-handler labels remain literal inert text and cause zero executable effects."
+      ],
+      "validationScenarios": [
+        "Burst refresh and dashboard selection while pending; reconcile initiated, aborted, completed, and committed totals.",
+        "Test each safe error class, disclosure probes, hard-maximum fixtures, long and hostile labels, duplicates, and malformed boundaries.",
+        "Run a deterministic ten-activation sequence: every initiated request ends once as aborted or completed, only latest live generations commit, coalesced activations add zero calls, and totals equal registered N values."
+      ]
+    },
+    {
+      "id": "T-406",
+      "title": "Preserve the truthful all-state release footer",
+      "component": "Shared shell and packaged release assets",
+      "objective": "Keep one responsive footer with Version, Last update, and Release date using only controller-stamped metadata.",
       "dependsOn": [],
       "requirements": [
-        "Normalize safe non-negative integer numbers and trimmed digit-only strings for event/permit aggregate fields.",
-        "Replace only the number-only field guard currently used by site/current-snapshot.js event/permit adapters; retain numeric envelope TotalCount and equipment population behavior.",
-        "Keep envelope TotalCount numeric, equipment unchanged, and all reconciliation, distinct permit, required-date, and no-fabrication invariants.",
-        "Reject missing, empty, signed, fractional, exponent, negative, unsafe, malformed, and unreconciled values.",
-        "Preserve dataset and bounded HTTP status/error class through invalidation and show report-specific Hebrew guidance.",
-        "Expose only fixed endpoint paths and bounded classifications; never body text, arbitrary errors, API addresses, markers, tokens, or credentials.",
-        "Retain stale last-good facts and disable retry for 401/403/revocation until fresh re-entry; ordinary failures remain retryable.",
-        "Classify safe authorization-revoked errors and bounded HTTP 401/403 as terminal for the current verified host generation; do not derive terminal status from response body text.",
-        "Persist terminal denial in snapshot controller state so refresh short-circuits with zero API effects until acceptHostContext supplies a distinct verified context/client generation.",
-        "In terminal stale/error UI disable #snapshot-refresh, omit or disable [data-snapshot-retry], and announce concise re-entry guidance; retain last-good data and timestamp without presenting ordinary try-again copy.",
-        "Keep CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED true and exactly three concurrent calls per snapshot load/refresh.",
-        "Measure 0, 1, 1,000, and 10,000 equipment rows with valid aggregate fixtures; record decoded bytes, warmed mapping/render time, peak concurrency, long tasks, and snapshot descendants.",
-        "Bound the 10,000-row snapshot to 2.5 MiB decoded, warmed mapping under 100 ms, render under 50 ms, no app-attributable task of 50 ms or more, and at most 80 snapshot descendants at both viewports/directions."
+        "Keep exactly one packaged semantic footer outside state content and load unchanged JS/CSS from same-origin paths.",
+        "Show localized unavailable values for absent/malformed metadata and explicit Preview plus Not released for previews.",
+        "Reserve Git version, latest site-source commit time, and frozen publication time for controller stamping; never substitute runtime times.",
+        "Keep it in flow, bidi-isolated, visible and unclipped at all required RTL/LTR viewports with no network/auth call."
       ],
       "acceptanceCriteria": [
-        "HTTP 200 with numeric envelope counts and decimal-string event/permit aggregates renders correct numeric, separately categorized facts.",
-        "Malformed/unsafe variants fail without fabricated values or partial commit.",
-        "Known failures identify the report and expose only fixed endpoint/status diagnostics; private response data never reaches DOM/logs.",
-        "401/403 after good data retains stale facts, disables toolbar refresh, exposes no enabled retry control or ordinary retry guidance, issues no old-generation effect, and recovers only after fresh verified re-entry.",
-        "Ten refresh/retry activations while pending coalesce to exactly three initiated requests, peak concurrency three, and one commit; after terminal denial the same burst initiates zero until fresh re-entry.",
-        "Very long digit strings and 9007199254740992 reject without partial render or nonlinear work."
+        "The same footer remains visible through every state/dashboard with all labels and honest values.",
+        "Unavailable, malformed, preview, and production synthetic variants localize without invention.",
+        "Footer bounds stay in viewport, text wraps, and it differs from data refresh timestamps."
       ],
       "validationScenarios": [
-        "Test whitespace/leading-zero strings, then empty, signed, decimal, exponent, unsafe, and negative values.",
-        "Simulate equipment 500, permit 403, network, invalid response, and initial failure; verify ordinary retry only for recoverable failures and re-entry-only guidance for terminal authorization.",
-        "Burst refresh/retry while pending; verify one bounded three-request chain and no disabled-flag regression."
+        "Exercise every state/dashboard, language changes, metadata variants, zoom, and viewports.",
+        "Instrument network and host-command paths; assert zero footer effects."
       ]
     },
     {
-      "id": "T-304",
-      "title": "Run complete suites and prepare the reviewed release candidate",
-      "component": "Automated tests, intercepted host preview, and controller release gate",
-      "objective": "Prove the exact candidate satisfies new and preserved contracts with inventory-aware evidence for fresh controller reviews and authorization.",
-      "dependsOn": ["T-301", "T-302", "T-303", "T-305"],
+      "id": "T-407",
+      "title": "Verify the complete candidate through the intercepted real host bridge",
+      "component": "Automated suites, browser acceptance, and release gate",
+      "objective": "Prove the exact candidate with complete inventory-aware suites and real-SDK fixture behavior without claiming tenant or release authority.",
+      "dependsOn": ["T-401", "T-405", "T-406"],
       "requirements": [
-        "Rediscover all applicable JS/MJS/CJS test and spec files; record exact commands, failures, skips, and totals.",
-        "Keep the repaired locked xstate 4.38.3 dependency available and rerun the unchanged configured site command; never omit dashboard-machine.test.js or rely only on the archived missing-dependency failure.",
-        "Run configured site plus complete QC JS+MJS, UAT MJS, and controller harness suites without partial-glob pass claims.",
-        "Cover dates, four exact bodies, latest generation, string-count transport-to-render, rejection variants, disclosure, and lifecycle isolation.",
-        "Use actual packaged guest SDK and intercepted GuestBridge at https://milgam.ylm.co.il/controller-host-fixture/; block real tenant traffic and fake adapters.",
-        "Verify exact certificate Navigate, strict CSP/no page errors, RTL/LTR responsiveness/accessibility, and authorization/re-entry behavior.",
-        "Keep snapshots enabled in the exact candidate and require fresh reviews/approval; never reuse prior approval or synthetic permissions.",
-        "For all performance cases record browser/version, candidate identity, viewport/direction, row counts, decoded bytes, request lifecycle totals, peak concurrency, warmed mapping/render samples, descendant counts, long tasks, and third-party executable requests.",
-        "Verify the T-305 footer through source and intercepted browser checks in host-waiting/loading, no-context, empty, error, stale, and ready states, with no deployed-origin access.",
-        "Reproduce each remediation-cycle-2 fingerprint before the change and verify its corrected behavior after the change using the locally intercepted actual-SDK harness; preserve exact observations and do not substitute earlier-cycle evidence.",
-        "Before running, rediscover all *.test.{js,mjs,cjs} and *.spec.{js,mjs,cjs}; current inventory is 11 site JS, 4 QC (1 JS/3 MJS), 3 UAT MJS, and 1 harness MJS with no CJS/spec files.",
-        "Run exactly cd site && npm test; node --test tests/qc/*.test.js tests/qc/*.test.mjs; node --test tests/uat/*.test.mjs; and node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs, preserving failures, totals, skips, and environment details."
+        "Rediscover all test/spec JS, MJS, and CJS files; current inventory is 12 site JS, 5 QC, 4 UAT, and 1 harness test, including cycle-2 QC/UAT remediation files.",
+        "Run cd site && npm test; node --test tests/qc/*.test.js tests/qc/*.test.mjs; node --test tests/uat/*.test.mjs; and node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs, preserving all evidence.",
+        "Cover formulas, boundaries, reconciliation, dashboard isolation, errors/re-entry, accessibility, responsiveness, disclosure, performance, footer states, and Navigate.",
+        "Use the actual packaged SDK at fully intercepted https://milgam.ylm.co.il/controller-host-fixture/ and abort real traffic; never inject a fake adapter/readiness promise.",
+        "Require fresh controller reviews and authorization; synthetic permissions and prior approvals are not tenant/release evidence.",
+        "Verify declared and locked xstate 4.38.3 before testing; if resolution regresses, restore it only from the existing package/lock contract, and never replace its test with a fake adapter or omit the file.",
+        "Add negative coverage for parent/source/origin/API destination and SDK reply session binding, zero effects in direct/fallback/rejected states, hostile inert labels, all hard maxima, and deterministic ten-activation accounting."
       ],
       "acceptanceCriteria": [
-        "Evidence lists the complete inventory and exact commands; all required suites pass with zero unexplained failures, while any failure blocks readiness.",
-        "Required 390x844 and 1440x900 viewports pass intercepted range, snapshot, navigation, responsive, CSP, disclosure, and no-page-error checks in RTL and LTR; supplemental 320x844 RTL passes footer containment.",
-        "The 0/1/1,000 analytical and 0/1/1,000/10,000 equipment fixtures satisfy the T-302/T-303 byte, timing, concurrency, DOM, long-task, and burst ceilings; third-party executable requests equal zero.",
-        "Changed runtime and verified SDK artifact identity is established and the candidate flag remains true.",
-        "Fresh reviews have no critical high-confidence issue or required workflow failure; release remains pending new authorized controller approval.",
-        "Footer evidence proves exactly one marker, all three labels/values, truthful unstamped/preview/production variants, language-direction behavior, responsive wrapping, and zero footer network/authentication calls."
+        "Evidence lists complete inventory and exact commands; any failure or omitted extension blocks readiness.",
+        "Required RTL/LTR viewports pass functional, keyboard, focus, overflow, CSP, no-page-error, performance, lifecycle, Navigate, and footer checks.",
+        "No critical high-confidence issue or required workflow failure remains; release stays controller-owned.",
+        "The complete site suite passes with declared xstate 4.38.3; cycle-3 planner evidence is 72/72 site from the exact bounded command, while accepted earlier current-batch evidence records 49/49 QC, 33/33 UAT, and 2/2 harness without claiming fresh cycle-3 execution.",
+        "Every trust-boundary negative assertion and numeric budget passes; any skip, failure, omitted extension, wrong candidate, or budget excess blocks readiness."
       ],
       "validationScenarios": [
-        "Inventory and run site, QC, UAT, and harness suites across every existing applicable extension and reconcile counts.",
-        "Exercise required viewports/directions plus supplemental 320x844 RTL, valid/invalid ranges, string aggregates, terminal 401/403, ordinary error classes, re-entry, bursts, detail paging, and navigation with all traffic intercepted.",
-        "Attempt release gating with only attachment claims, old approval, or synthetic permission and verify refusal with limitations reported.",
-        "Inject explicit synthetic footer attributes locally to test unavailable, malformed, preview, and production rendering without presenting fixtures as actual release metadata."
-      ]
-    },
-    {
-      "id": "T-305",
-      "title": "Add a truthful all-state release footer",
-      "component": "Shared document shell and packaged release metadata assets",
-      "objective": "Expose Version, Last update, and Release date in one accessible responsive footer that remains visible in every application state and renders only trusted controller-stamped metadata.",
-      "dependsOn": [],
-      "requirements": [
-        "Copy the builder skill's packaged release-footer.js and release-footer.css unchanged into site/assets and load them from relative same-origin paths.",
-        "Place exactly one packaged footer[data-simplyvibe-release] with its semantic dl and data-release-label/data-release-value hooks outside state-dependent main content in site/index.html.",
-        "Keep the footer in normal document flow and visible during host waiting, loading, no-context, empty, error, stale, and ready states.",
-        "Render localized Hebrew/English Version, Last update, and Release date labels and values based on document language, preserving bdi isolation and RTL/LTR behavior.",
-        "Treat missing or malformed metadata as Unavailable; previews explicitly identify Preview and show Not released; only valid production stamps show a release date.",
-        "Accept only a 12-character lowercase hexadecimal releaseVersion and valid UTC timestamps; format timestamps in the viewer timezone without using viewer current time.",
-        "Reserve stamping for the trusted controller workflow: Git version, latest site-source commit time, and frozen production publication time must never be inferred from data refresh, event, page-open, or hand-maintained values.",
-        "Make no footer network or authentication request and include no user, tenant, token, credential, or controller-internal metadata.",
-        "Keep the release footer visually distinct from data-refresh timestamps, responsive without overlap or horizontal overflow at supplemental 320x844 and required 390x844 and 1440x900, and accessible under zoom in RTL and LTR.",
-        "Preserve the packaged release-footer.js and release-footer.css bytes; place any narrow-width fix in app-owned layout/CSS and account for the footer border box, shrinkable flex children, wrapping bdi values, and body min-width/overflow interaction.",
-        "Do not treat overflow-x:hidden as success: at 320px RTL the footer bounding box and each field must remain within the viewport and all text must be recoverable without horizontal scrolling."
-      ],
-      "acceptanceCriteria": [
-        "Every runtime state retains one visible footer with all three labels and values; state transitions never remove or duplicate it.",
-        "Unstamped and invalid synthetic metadata render localized Unavailable values and never synthesize a timestamp or version.",
-        "Synthetic preview metadata renders the validated 12-character version with an explicit Preview label, valid Last update, and Not released for Release date.",
-        "Synthetic production metadata renders the validated version and both valid frozen timestamps; changing document language relocalizes labels and values.",
-        "At supplemental 320x844 RTL and both required viewports/directions the footer remains in flow, its bounding box stays within 0..innerWidth, every field wraps without clipping or content obstruction, and it remains distinguishable from dashboard last-refresh copy.",
-        "Static and browser evidence records exactly one footer marker, same-origin asset loads, zero footer fetch/auth calls, and the absence of sensitive metadata."
-      ],
-      "validationScenarios": [
-        "Render host-waiting/loading, missing-context, empty, recoverable error, terminal authorization error with stale data, and ready states; assert the same single footer remains visible.",
-        "Exercise absent attributes, malformed version/timestamps, valid preview attributes with empty release time, and valid production attributes using explicit local synthetic fixtures.",
-        "Switch html lang and dir between Hebrew RTL and English LTR, resize to 320x844, 390x844, and 1440x900, and inspect bounding boxes, wrapping, bdi isolation, labels, values, clipping, and scroll width.",
-        "Instrument fetch and host-command paths while rendering and changing language; assert the footer initiates no request or authentication operation."
+        "Reconcile discovered file counts against executed tests and reject partial-glob pass claims.",
+        "Run intercepted readiness, held effects, revocation, API 401, stale display, fresh re-entry, source/origin/session rejection, hostile labels, and hard maxima with external traffic blocked.",
+        "Run the exact complete suite commands with xstate 4.38.3 and preserve command, environment, totals, skips, and failures; a recurrence of module-resolution failure blocks readiness."
       ]
     }
   ]

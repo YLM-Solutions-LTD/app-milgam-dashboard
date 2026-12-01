@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 3,
+  "processAttempt": 1,
+  "outcome": "approved",
+  "summary": "Security approves shared plan revision 20 at plan level across T-401 through T-407. The sole current remediation fingerprint, uat-plan-review-site-suite-xstate-module-missing-v1, is not reproducible on the current tree: a fresh bounded execution of the exact configured complete site suite exits 0 with 72/72 passing, 0 skipped, while package and lock retain real XState 4.38.3. Revision 20 preserves fail-closed candidate reruns and explicit safeguards for parent/source/approved-HTTPS-origin and live-session binding, bearer/API-origin confinement, terminal generation disposal, zero effects in denied contexts, inert hostile labels, exact Navigate, actual intercepted SDK/GuestBridge use, and truthful controller-stamped all-state footer metadata. This does not approve an implementation, future candidate, exact preview, tenant permissions, deployment, release, or controller completion.",
+  "handledActionIds": [583499],
+  "includeDescription": false,
+  "roles": [
+    {
+      "role": "security-reviewer",
+      "verdict": "approve",
+      "taskIds": ["T-401", "T-402", "T-403", "T-404", "T-405", "T-406", "T-407"],
+      "evidence": [
+        ".agents/security-reviewer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/review-plan.md",
+        ".agents/security-reviewer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/evidence.md",
+        ".agents/shared/plan.md (revision 20; SHA-256 0722eca69bb3addd120019e273f9959ca1ca72673f0a6b0c83cffadccd0dc5f9)",
+        ".agents/shared/tasks.json (revision 20; SHA-256 eecf67bdc0f87f3acac3f82021175cf1f19ae81192dda5ecd9ec09c43db6a4dd)",
+        "/workspace/.simplyvibe/input/remediation-cycle-3.json",
+        "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+        "site/package.json:7",
+        "site/package-lock.json:11",
+        "site/host-bootstrap.js:49",
+        "site/host-context.js:61"
+      ]
+    }
+  ],
+  "findings": [],
+  "resolvedFindings": [
+    {
+      "fingerprint": "uat-plan-review-site-suite-xstate-module-missing-v1",
+      "taskIds": ["T-407"],
+      "evidence": "Fresh current-revision execution from site using `timeout 120s npm test` exited 0 and the configured complete `node --test tests/*.test.js` suite reported 72/72 passing, 0 failed, 0 skipped, including dashboard-machine XState lifecycle tests. site/package.json and site/package-lock.json both retain exact XState 4.38.3. Revision 20 still requires a complete inventory-aware rerun against the eventual candidate and blocks readiness on recurrence."
+    }
+  ],
+  "limitations": [
+    "Plan-only review; candidate implementation, all four fresh candidate suites, and exact-preview behavior remain later controller gates.",
+    "The referenced new specification attachment and required report definitions/contracts are absent and remain explicit implementation decision gates.",
+    "Synthetic fixture permission decisions do not prove deployed-tenant authorization; no deployment, release readiness, or controller completion is claimed."
+  ]
+}

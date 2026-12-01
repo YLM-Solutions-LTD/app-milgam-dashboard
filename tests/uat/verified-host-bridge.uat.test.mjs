@@ -1,3 +1,4 @@
+import { permitReport } from "../permit-fixture.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -185,9 +186,7 @@ test("UAT-208 fresh bridge re-entry automatically starts all three snapshot rout
           { ScopeKey: "headquarters", TotalCount: 1, OpenCount: 0, AsOf: "2026-10-25" },
           { ScopeKey: "branches", TotalCount: 2, OpenCount: 1, AsOf: "2026-10-25" }
         ], TotalCount: 3 }));
-        if (url.includes("CurrentPermits")) return new Response(JSON.stringify({ Items: [
-          { ValidCount: 2, MissingCount: 1, OverdueCount: 0, AsOf: "2026-10-25", ValueDate: "2026-10-25" }
-        ], TotalCount: 1 }));
+        if (url.endsWith("/permitsDashboard")) return new Response(JSON.stringify(permitReport(2, 1, 0)));
         return new Response(JSON.stringify({ Items: [{ EquipmentId: 1 }], TotalCount: 1 }));
       }
     }));
@@ -204,7 +203,7 @@ test("UAT-208 fresh bridge re-entry automatically starts all three snapshot rout
     assert.deepEqual(paths.slice(3).sort(), [
       "/api/Entity/MilgamDashboardCurrentEquipment/Search",
       "/api/Entity/MilgamDashboardCurrentEvents/Search",
-      "/api/Entity/MilgamDashboardCurrentPermits/Search"
+      "/api/EventStatistics/permitsDashboard"
     ]);
   } finally {
     bootstrap?.dispose();
@@ -232,9 +231,7 @@ test("UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot 
               { ScopeKey: "headquarters", TotalCount: 1, OpenCount: 0, AsOf: "2026-10-25" },
               { ScopeKey: "branches", TotalCount: 2, OpenCount: 1, AsOf: "2026-10-25" }
             ], TotalCount: 3 }));
-            if (url.includes("CurrentPermits")) return new Response(JSON.stringify({ Items: [
-              { ValidCount: 2, MissingCount: 1, OverdueCount: 0, AsOf: "2026-10-25", ValueDate: "2026-10-25" }
-            ], TotalCount: 1 }));
+            if (url.endsWith("/permitsDashboard")) return new Response(JSON.stringify(permitReport(2, 1, 0)));
             return new Response(JSON.stringify({ Items: [{ EquipmentId: 1 }], TotalCount: 1 }));
           }
         }));
@@ -252,7 +249,7 @@ test("UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot 
     assert.deepEqual(newest.paths.sort(), [
       "/api/Entity/MilgamDashboardCurrentEquipment/Search",
       "/api/Entity/MilgamDashboardCurrentEvents/Search",
-      "/api/Entity/MilgamDashboardCurrentPermits/Search"
+      "/api/EventStatistics/permitsDashboard"
     ]);
     await tick();
     assert.deepEqual(unhandled, [], "overlapping re-entry must not leak a disposed handshake rejection");

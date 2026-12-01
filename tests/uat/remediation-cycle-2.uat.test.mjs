@@ -73,7 +73,7 @@ test("UAT-309 supplemental 320px RTL footer fix preserves packaged assets and re
   assert.equal(footerCss, packagedFooterCss);
   assert.equal(footerJs, packagedFooterJs);
   assert.match(appCss, /@media \(max-width: 320px\)[\s\S]*body\s*\{\s*min-inline-size:\s*0/);
-  assert.match(appCss, /\.release-footer\s*\{[\s\S]*max-inline-size:\s*calc\(100% - 2rem\)/);
+  assert.match(appCss, /\.release-footer\s*\{[^}]*inline-size:\s*100%/);
   assert.match(appCss, /\.release-footer bdi[\s\S]*min-inline-size:\s*0[\s\S]*overflow-wrap:\s*anywhere/);
   assert.doesNotMatch(appCss, /\.release-footer[^{]*\{[^}]*overflow-x:\s*hidden/);
 });

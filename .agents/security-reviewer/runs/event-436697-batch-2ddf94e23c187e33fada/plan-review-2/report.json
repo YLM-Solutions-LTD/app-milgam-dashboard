@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 2,
+  "processAttempt": 1,
+  "outcome": "approved",
+  "summary": "Security approves shared plan revision 17 at plan level across T-401 through T-407. The current revision closes simplyvibe:plan:trust-boundary-negative-acceptance-coverage:v1 with explicit, release-blocking negative acceptance for parent/source/approved-HTTPS-origin and API-destination confinement, same-live-SDK-session reply binding, late/revoked denial, zero authenticated or privileged effects in direct/fallback/rejected states, and inert rendering of hostile report labels. It also preserves fixed endpoints, atomic validation, terminal authorization handling, bounded diagnostics, strict CSP and same-origin execution, actual intercepted GuestBridge/SDK verification, exact Navigate semantics, and truthful controller-stamped all-state footer metadata. This is not implementation, suite, exact-preview, tenant-permission, deployment, release, or controller-completion approval.",
+  "handledActionIds": [583499],
+  "includeDescription": false,
+  "roles": [
+    {
+      "role": "security-reviewer",
+      "verdict": "approve",
+      "taskIds": ["T-401", "T-402", "T-403", "T-404", "T-405", "T-406", "T-407"],
+      "evidence": [
+        ".agents/security-reviewer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/review-plan.md",
+        ".agents/security-reviewer/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/evidence.md",
+        ".agents/shared/plan.md (revision 17; SHA-256 f1fdc306e7e957a93ebc0e69af3eb8fa4ea23c26f54ef116a29080024e40a343)",
+        ".agents/shared/tasks.json (SHA-256 b05592d1b4eaed82499849a1de9d3eba982f2b94f34419a1468cdbab0ee1543f)",
+        "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+        "site/host-context.js:61",
+        "site/host-context.js:119",
+        "site/host-bootstrap.js:49"
+      ]
+    }
+  ],
+  "findings": [],
+  "limitations": [
+    "Plan-only review; candidate implementation, configured suites, and exact-preview behavior remain later controller gates.",
+    "The referenced specification and required report definitions/contracts are absent and remain explicit implementation decision gates.",
+    "Synthetic fixture permission decisions do not prove deployed-tenant authorization; no release readiness or controller completion is claimed."
+  ]
+}

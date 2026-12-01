@@ -16,17 +16,24 @@ const events = { Items: [
 const permits = { Items: [{ ValidCount: 4, MissingCount: 2, OverdueCount: 1, AsOf: "raw-asof", ValueDate: "raw-value" }], TotalCount: 1 };
 const equipment = { Items: [{ EquipmentId: 1, IsActive: false, LastTreatmentDate: null, AsOf: "raw" }], TotalCount: 1 };
 
-test("snapshot transport issues exactly three concurrent empty-body searches", async () => {
+test("snapshot transport issues exactly three concurrent requests including native permit coverage", async () => {
   const calls = [];
   const client = createApiClient(context, { fetchImpl: (url, options) => {
     calls.push({ url, options, at: performance.now() });
-    const value = url.includes("CurrentEvents") ? events : url.includes("CurrentPermits") ? permits : equipment;
+    const value = url.includes("CurrentEvents") ? events : url.endsWith("/api/EventStatistics/permitsDashboard") ? {
+      EvaluationDate: "2026-12-01", Totals: { Required: 7 }, Charts: {
+        CoverageGauge: { Data: [{ Key: "Requirements", Values: [{Key:"InEffect",Value:4},{Key:"Uncovered",Value:3}] }] },
+        IssuesGauge: { Data: [{ Key: "Requirements", Values: [{Key:"Expired",Value:1},{Key:"VeryLate"},{Key:"Missing",Value:2},{Key:"ApproachingExpiration",Value:1}] }] }
+      }
+    } : equipment;
     return Promise.resolve().then(() => new Response(JSON.stringify(value), { status: 200 }));
   }});
   const result = await loadCurrentSnapshot(client);
   assert.equal(calls.length, 3);
   assert.ok(Math.max(...calls.map((x) => x.at)) - Math.min(...calls.map((x) => x.at)) < 50);
-  assert.ok(calls.every((x) => x.options.body === "{}"));
+  assert.deepEqual(calls.map(x => x.options.method), ["POST", "GET", "POST"]);
+  assert.deepEqual(calls.map(x => x.options.body), ["{}", undefined, "{}"]);
+  assert.deepEqual([result.permits.valid, result.permits.missing, result.permits.overdue, result.permits.total], [4,2,1,7]);
   assert.equal(result.equipment.total, 1);
   assert.equal(result.equipment.classification, "unavailable");
 });

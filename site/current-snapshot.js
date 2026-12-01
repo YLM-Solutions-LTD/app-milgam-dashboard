@@ -45,6 +45,27 @@ export function mapCurrentEvents(envelope) {
 }
 
 export function mapCurrentPermits(envelope) {
+  if (envelope?.Charts) {
+    const dataset = "PermitsDashboard";
+    function bucket(chart, key) {
+      const values = envelope.Charts[chart]?.Data?.find(row => row.Key === "Requirements")?.Values;
+      const entry = values?.find(item => item.Key === key);
+      if (!entry) invalid(dataset, "Missing status " + key);
+      // SimplyLog omits Value when a gauge entry is zero.
+      return count(entry.Value === undefined ? 0 : entry.Value, key, dataset, 0);
+    }
+    const valid = bucket("CoverageGauge", "InEffect");
+    const missing = bucket("IssuesGauge", "Missing");
+    const expired = bucket("IssuesGauge", "Expired");
+    const veryLate = bucket("IssuesGauge", "VeryLate");
+    const approaching = bucket("IssuesGauge", "ApproachingExpiration");
+    const overdue = expired + veryLate;
+    const total = count(envelope.Totals?.Required ?? 0, "Required", dataset, 0);
+    if (valid + missing + overdue !== total || approaching > valid ||
+        bucket("CoverageGauge", "Uncovered") !== missing + overdue) invalid(dataset, "Status totals disagree");
+    const valueDate = requiredValue(envelope.EvaluationDate, "EvaluationDate", dataset, 0);
+    return { valid, missing, overdue, expired, veryLate, approaching, total, valueDate, asOf: valueDate };
+  }
   requireEnvelope(envelope, "MilgamDashboardCurrentPermits", 1);
   const row = envelope.Items[0];
   requireRow(row, "MilgamDashboardCurrentPermits", 0);

@@ -1,5 +1,37 @@
 # UAT tester memory
 
+## Active assignment — batch 2ddf94 test authoring cycle 1, process attempt 1
+
+- Apply deterministic UAT to every shared structure-based task for `event-436697-batch-2ddf94e23c187e33fada`, using only the controller-owned actual GuestBridge/packaged SDK and synthetic postMessage/API fixtures.
+- Authorized writes are limited to this memory, `tests/uat/`, `.agents/uat-tester/tmp/`, and `runs/event-436697-batch-2ddf94e23c187e33fada/test-authoring-1/`; app/shared/prior runs/other role homes/Git/provider state remain read-only.
+- Discover all configured test roots and applicable extensions, execute complete bounded inventories, and preserve exact commands, counts, failures, footer-state coverage, lifecycle/Navigate coverage, and honest exact-preview/deployed-tenant limitations.
+- Frozen handled action IDs will be acknowledged exactly in source order; no real tenant token, traffic, credentials, or raw tenant data is authorized.
+- Result: `approve_with_findings`. Fresh complete suites pass site 74/74, QC 57/57, UAT 42/42, and harness 2/2. `UAT-401`–`UAT-408` cover all `T-401`–`T-407`; exact-preview geometry/identity and deployed-tenant permissions remain later-stage limitations.
+
+## Active assignment — batch 2ddf94 plan review cycle 3, process attempt 1
+
+- Review shared revision 20 and tasks `T-401`–`T-407` read-only, preserving frozen action order `[583499]` with `includeDescription=false`.
+- Authorized writes are only this memory and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/`; app source/tests, shared artifacts, previous runs, other role homes, Git/provider/deployment/controller state remain read-only.
+- Reconcile cycle-3 fingerprint `uat-plan-review-site-suite-xstate-module-missing-v1` against current sources and fresh complete-suite evidence, not prior-cycle pass claims.
+- Final-preview execution remains a later gate through the actual packaged SDK/controller GuestBridge with fully intercepted traffic; synthetic fixture permissions are not deployed-tenant proof.
+- Result: `reject`. The cycle-3 XState fingerprint is verified resolved by the fresh complete site run (72/72), but the complete configured UAT suite fails 31/33 because `site/assets/release-footer.css` differs from the required builder-packaged asset. Stable finding: `uat-plan-review-release-footer-packaged-css-drift-v1` (`T-406`, `T-407`).
+
+## Active assignment — batch 2ddf94 plan review cycle 2, process attempt 1
+
+- Review shared revision 17 and tasks `T-401`–`T-407` read-only, preserving frozen action order `[583499]` with `includeDescription=false`.
+- Authorized writes are only this memory and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/`; app source/tests, shared artifacts, previous runs, other role homes, Git/provider/deployment/controller state remain read-only.
+- Reconcile every accepted cycle-1 fingerprint against current plan text and current complete-suite evidence. The named `/workspace/.simplyvibe/input/remediation-cycle-2.json` is absent, so no unknown fingerprint will be invented.
+- Final-preview execution remains a later gate through the actual packaged SDK/controller GuestBridge with fully intercepted traffic; synthetic fixture permissions are not deployed-tenant proof.
+- Result: `reject`. Revision 17 structurally resolves the performance and security fingerprints and makes the XState repair explicit, but the current complete site workflow still fails 60/61 because declared `xstate` 4.38.3 is not installed. QC passes 49/49, UAT 33/33, and harness 2/2. Stable finding `uat-plan-review-site-suite-xstate-module-missing-v1` remains reproducible and blocks readiness.
+
+## Active assignment — batch 2ddf94 plan review cycle 1, process attempt 1
+
+- Review the shared plan and every structure-based task read-only for batch `event-436697-batch-2ddf94e23c187e33fada`, preserving frozen action IDs exactly and in source order.
+- Authorized writes are only this memory and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-1/`; shared artifacts, app source/tests, prior runs, other role homes, Git/provider/deployment/controller state remain read-only.
+- Design full user workflows covering entry, actual packaged guest SDK/controller GuestBridge initialization, locally intercepted API traffic, lifecycle and Navigate, RTL/LTR, negative/recovery paths, and the visible all-state release footer with trusted stamps and preview `not released` semantics.
+- Read all accepted prior role reports and discover the complete existing test inventory/extensions. Plan-review evidence may include read-only diagnostic suite execution, but no exact-preview or tenant-permission pass will be claimed without the later controller-authorized preview and host evidence.
+- Result: `reject`. UAT-401–UAT-410 cover all tasks `T-401`–`T-407`, the missing specification/report contracts remain explicit acceptance preconditions, and footer/actual-bridge/RTL-LTR/negative/recovery workflows are designed. Required baseline execution failed site 60/61 because `dashboard-machine.test.js` could not resolve `xstate`; QC 49/49, UAT 33/33, and harness 2/2 passed. Stable finding: `uat-plan-review-site-suite-xstate-module-missing-v1`.
+
 ## Active assignment — batch b48436 preview review cycle 2, process attempt 1
 
 - Review exact head `2f47f48ed056df72c5d8b861778dad5cc4069703` at authorized preview `https://f9d0c736.app-milgam-dashboard.pages.dev`, applying UAT to every shared structure-based task and every cycle-2 remediation fingerprint.
@@ -136,6 +168,13 @@
 - Preserve stable acceptance IDs `UAT-001` through `UAT-012` across plan revisions; extend their steps rather than renumbering them.
 - Final review must record the numeric evidence introduced in plan revision 2: three-call start spread, 0/1/1,000/10,000-row mapper measurements and decoded bytes, 10-refresh newest-generation behavior, 20-activation command count, snapshot DOM cardinality, and phone/desktop render timings.
 - Trust-boundary acceptance requires negative proof that non-parent, HTTP, unapproved API, direct, timeout, fallback, malformed, and mismatched-response contexts cause zero authenticated requests and privileged commands.
+
+## Current assignment — plan review cycle 3, process attempt 1
+
+- Batch `event-436697-batch-2ddf94e23c187e33fada`; shared revision 20; tasks `T-401` through `T-407`; frozen action order `[583499]` with `includeDescription=false`.
+- Reconcile cycle-3 fingerprint `uat-plan-review-site-suite-xstate-module-missing-v1` using current source and fresh bounded complete-suite evidence, not prior-cycle results.
+- Design UAT for every shared task, including the actual packaged SDK/controller GuestBridge, explicit trust-boundary negatives, numeric maximum/request accounting, and the truthful builder-packaged all-state release footer.
+- Authorized writes are confined to this memory and `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/`; shared plan, app source, tests, Git, provider, deployment, and lifecycle state remain read-only.
 # Current assignment
 
 - Batch `event-436697-batch-7b4c276304a7e351ea41`; stage `preview-review`, cycle 3, process attempt 1.

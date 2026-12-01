@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 3,
+  "processAttempt": 1,
+  "outcome": "approved",
+  "handledActionIds": [583499],
+  "includeDescription": false,
+  "roles": [{
+    "role": "uat-tester",
+    "verdict": "approve",
+    "taskIds": ["T-401", "T-402", "T-403", "T-404", "T-405", "T-406", "T-407"],
+    "evidence": [
+      ".agents/uat-tester/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/approach.md",
+      ".agents/uat-tester/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/cases.md",
+      ".agents/uat-tester/runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-3/evidence.md"
+    ]
+  }],
+  "summary": "Revision 20 is approved at plan-review scope: UAT-401 through UAT-408 trace every shared task and cover the decision-gated dashboard contracts, actual SDK/GuestBridge lifecycle, trust-boundary negatives, numeric budgets, complete inventory, and truthful all-state footer. The sole cycle-3 XState fingerprint is verified resolved by a fresh complete 72/72 site run; fresh QC is 49/49, UAT is 33/33, and harness is 2/2. This does not claim exact-preview, tenant-permission, release, or controller completion.",
+  "findings": [],
+  "resolvedFindings": [{
+    "fingerprint": "uat-plan-review-site-suite-xstate-module-missing-v1",
+    "evidence": "Current package and lock declare xstate 4.38.3 and fresh `cd site && timeout 120s npm test` exits 0 with 72/72 passing, including dashboard-machine.test.js."
+  }, {
+    "fingerprint": "uat-plan-review-release-footer-packaged-css-drift-v1",
+    "evidence": "A current complete UAT rerun exits 0 with 33/33 passing; UAT-305 and UAT-309 pass, and current site/assets/release-footer.css is byte-identical to the builder asset at SHA-256 a04263fd3ad1da0a36ea4ca010dd4700b6d3a32ec550dfcb9dea5c7fe3a0cab1. The earlier observation is no longer reproducible and is not an open current finding."
+  }],
+  "limitations": [
+    "No exact authorized preview/digest/head was supplied, so browser workflows are designed rather than executed.",
+    "Management, equipment, and approvals report definitions/contracts remain explicit product/API preconditions.",
+    "Synthetic harness permissions do not prove deployed-tenant permissions or live server contracts."
+  ]
+}

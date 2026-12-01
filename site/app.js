@@ -1,9 +1,11 @@
+import { israelDate } from "./israel-date.js";
 import { ALLOWED_HOST_ORIGINS, CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED, DATASETS } from "./constants.js";
 import { createApiClient } from "./api-client.js";
 import { createDashboardMachine } from "./dashboard-machine.js";
 import { buildInclusiveRange } from "./date-range.js";
 import { applyRuntimeLocale, onHostContextRevoked, summarizeContext } from "./host-context.js";
 import { createSnapshotController } from "./current-snapshot.js";
+import { equipmentBreakdowns } from "./equipment-breakdowns.js";
 import { createHostServices } from "./host-services.js";
 import { createHostBootstrap } from "./host-bootstrap.js";
 import { pageWindow } from "./pagination.js";
@@ -29,6 +31,8 @@ const connectionElement = document.getElementById("connection-status");
 const snapshotContentElement = document.getElementById("snapshot-content");
 const snapshotStatusElement = document.getElementById("snapshot-status");
 const snapshotRefreshElement = document.getElementById("snapshot-refresh");
+const dashboardTabs = [...document.querySelectorAll("[data-dashboard-tab]")];
+const dashboardPanels = [...document.querySelectorAll("[data-dashboard-panel]")];
 
 let service = null;
 let pendingContext = null;
@@ -42,6 +46,30 @@ let refreshPending = null;
 let refreshAnalyticsRequested = false;
 let renderedDashboardData = null;
 const detailPages = { division: 0, categoryHeadquarters: 0, categoryBranches: 0, closureHeadquarters: 0, closureBranches: 0 };
+
+function selectDashboardTab(key, { focus = false } = {}) {
+  dashboardTabs.forEach((tab) => {
+    const selected = tab.dataset.dashboardTab === key;
+    tab.setAttribute("aria-selected", String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    if (selected && focus) tab.focus();
+  });
+  dashboardPanels.forEach((panel) => { panel.hidden = panel.dataset.dashboardPanel !== key; });
+}
+
+dashboardTabs.forEach((tab, index) => {
+  tab.addEventListener("click", () => selectDashboardTab(tab.dataset.dashboardTab));
+  tab.addEventListener("keydown", (event) => {
+    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+    event.preventDefault();
+    const direction = document.documentElement.dir === "rtl" ? -1 : 1;
+    let next = index;
+    if (event.key === "Home") next = 0;
+    else if (event.key === "End") next = dashboardTabs.length - 1;
+    else next = (index + (event.key === "ArrowRight" ? direction : -direction) + dashboardTabs.length) % dashboardTabs.length;
+    selectDashboardTab(dashboardTabs[next].dataset.dashboardTab, { focus: true });
+  });
+});
 
 console.info(LOG_PREFIX, "Bootstrapping mini-app", {
   title: document.title,
@@ -280,6 +308,8 @@ function renderControls(state) {
 }
 
 function renderSnapshot(state) {
+  renderEquipmentBreakdowns(state);
+  renderPermitDetails(state);
   const terminal = state.terminalAuthorization === true;
   snapshotRefreshElement.disabled = Boolean(refreshPending) || state.status === "loading" || state.status === "disabled" || terminal;
   if (state.status === "disabled") {
@@ -306,10 +336,51 @@ function renderSnapshot(state) {
     ? (terminal
       ? "הנתונים המוצגים הם העדכון התקין האחרון. ההרשאה פגה; יש להיכנס מחדש דרך SimplyLog כדי לרענן."
       : 'הנתונים המוצגים הם העדכון התקין האחרון. הרענון נכשל. <button class="link-button" data-snapshot-retry type="button">נסו שוב</button>')
-    : `עודכן: ${escapeHtml(hostServices?.toDisplayDate(state.data.events.asOf) || String(state.data.events.asOf))}`;
+    : `עודכן: ${escapeHtml(israelDate(state.data.events.asOf, true))}`;
   snapshotContentElement.innerHTML = renderSnapshotContent(state.data);
   snapshotStatusElement.querySelector("[data-snapshot-retry]")?.addEventListener("click", () => { void refreshSnapshot(); });
   snapshotContentElement.querySelectorAll("[data-permit]").forEach((button) => button.addEventListener("click", navigateToPermits));
+}
+
+function renderPermitDetails(state) {
+  const panel = document.getElementById("permit-details");
+  if (!panel) return;
+  const permits = state.data?.permits;
+  if (state.terminalAuthorization || permits?.total == null) {
+    panel.textContent = state.status === "loading" ? "טוען נתוני אישורים…" : "נתוני האישורים אינם זמינים כעת.";
+    return;
+  }
+  const rows = [
+    ["בתוקף", permits.valid - permits.approaching], ["לקראת פקיעה", permits.approaching],
+    ["פג תוקף", permits.expired], ["פג תוקף זמן רב", permits.veryLate], ["חסר", permits.missing]
+  ];
+  const status = state.status === "stale" ? "נתונים מהעדכון התקין האחרון · " : "";
+  panel.innerHTML = `<p>${status}נכון לתאריך <bdi>${israelDate(permits.valueDate)}</bdi></p>
+    <h3>כיסוי אישורים: ${formatInteger(permits.valid)} מתוך ${formatInteger(permits.total)} (${formatPercent(permits.valid, permits.total)})</h3>
+    <table><thead><tr><th scope="col">מצב האישור</th><th scope="col">מספר דרישות</th></tr></thead><tbody>
+    ${rows.map(([label, value]) => `<tr><th scope="row">${label}</th><td>${formatInteger(value)}</td></tr>`).join("")}
+    </tbody></table><button class="link-button" type="button" data-permit="all">פתיחת לוח האישורים</button>`;
+  panel.querySelector("[data-permit]").addEventListener("click", navigateToPermits);
+}
+
+function renderEquipmentBreakdowns(state) {
+  const grid = document.getElementById("equipment-breakdowns");
+  const description = document.getElementById("equipment-description");
+  if (!grid || !description) return;
+  const equipment = state.data?.equipment;
+  if (state.terminalAuthorization || !equipment || !Array.isArray(equipment.facts)) {
+    grid.replaceChildren();
+    description.textContent = state.status === "loading" ? "טוען נתוני ציוד…" : "נתוני הציוד אינם זמינים כעת.";
+    return;
+  }
+  const prefix = state.status === "stale" ? "נתונים מהעדכון התקין האחרון. " : "";
+  description.textContent = prefix + (equipment.total
+    ? `בכל פילוח נספרים אותם ${formatInteger(equipment.total)} פריטי ציוד פעם אחת. התאריכים הם התאריכים הרשומים בכרטיס הציוד.`
+    : "לא נמצאו פריטי ציוד.");
+  grid.innerHTML = equipment.total ? equipmentBreakdowns(equipment.facts).map(({ title, rows }) =>
+    `<article class="panel"><h3>${escapeHtml(title)}</h3><table><thead><tr><th scope="col">קבוצה</th><th scope="col">פריטי ציוד</th></tr></thead><tbody>${rows.map(([label, count]) =>
+      `<tr><th scope="row">${escapeHtml(label)}</th><td>${formatInteger(count)}</td></tr>`).join("")}</tbody></table></article>`
+  ).join("") : "";
 }
 
 function renderSnapshotContent(data) {
@@ -317,7 +388,7 @@ function renderSnapshotContent(data) {
   const permit = (key, label, value) => `<button class="permit-metric" type="button" data-permit="${key}" aria-label="${label}: ${formatInteger(value)}; פתיחת לוח האישורים"><span>${label}</span><strong>${formatInteger(value)}</strong><small>פתיחת לוח האישורים</small></button>`;
   return `<div class="snapshot-grid">
     <article class="snapshot-card"><h3>אירועים בכל התקופות</h3>${eventRow("כלל האתרים", data.events.overall)}${eventRow("מטה", data.events.headquarters)}${eventRow("סניפים", data.events.branches)}</article>
-    <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">תאריך ערך: ${escapeHtml(hostServices?.toDisplayDate(data.permits.valueDate) || String(data.permits.valueDate))}</p></article>
+    <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">תאריך ערך: ${escapeHtml(israelDate(data.permits.valueDate))}</p></article>
     <article class="snapshot-card"><h3>ציוד</h3><p class="equipment-total"><strong>${formatInteger(data.equipment.total)}</strong> פריטי ציוד</p><p>סיווג טיפול בתוקף / באיחור: <strong>לא זמין</strong></p></article>
   </div>`;
 }
@@ -616,7 +687,7 @@ function formatAverage(value, includeUnit) {
 }
 
 function formatDateTime(date) {
-  return new Intl.DateTimeFormat(currentLocale(), { dateStyle: "short", timeStyle: "short" }).format(date);
+  return israelDate(date, true);
 }
 
 function currentLocale() {

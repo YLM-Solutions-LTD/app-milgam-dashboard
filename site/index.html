@@ -34,9 +34,29 @@
         <div id="snapshot-status" class="snapshot-status" role="status" aria-live="polite" aria-atomic="false"></div>
         <div id="snapshot-content"></div>
       </section>
-      <section id="controls" class="controls-card" aria-label="בחירת תקופה"></section>
-      <section id="state-region" class="state-region" aria-live="polite" aria-atomic="true"></section>
-      <div id="dashboard" class="dashboard" aria-live="polite"></div>
+      <nav class="dashboard-tabs" aria-label="בחירת דשבורד">
+        <div role="tablist" aria-orientation="horizontal">
+          <button id="tab-management" role="tab" type="button" aria-selected="true" aria-controls="panel-management" tabindex="0" data-dashboard-tab="management">הנהלה</button>
+          <button id="tab-equipment" role="tab" type="button" aria-selected="false" aria-controls="panel-equipment" tabindex="-1" data-dashboard-tab="equipment">ציוד</button>
+          <button id="tab-approvals" role="tab" type="button" aria-selected="false" aria-controls="panel-approvals" tabindex="-1" data-dashboard-tab="approvals">אישורים</button>
+        </div>
+      </nav>
+      <section id="panel-management" class="dashboard-panel" role="tabpanel" aria-labelledby="tab-management" data-dashboard-panel="management">
+        <h2 class="dashboard-panel-title">דשבורד הנהלה</h2>
+        <p class="dashboard-panel-note">מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.</p>
+        <section id="controls" class="controls-card" aria-label="בחירת תקופה"></section>
+        <section id="state-region" class="state-region" aria-live="polite" aria-atomic="true"></section>
+        <div id="dashboard" class="dashboard" aria-live="polite"></div>
+      </section>
+      <section id="panel-equipment" class="dashboard-panel" role="tabpanel" aria-labelledby="tab-equipment" data-dashboard-panel="equipment" hidden>
+        <h2 class="dashboard-panel-title">דשבורד ציוד</h2>
+        <p id="equipment-description" class="dashboard-panel-note">ממתינים לתמונת הציוד מ־SimplyLog.</p>
+        <div id="equipment-breakdowns" class="dashboard-grid"></div>
+      </section>
+      <section id="panel-approvals" class="dashboard-panel" role="tabpanel" aria-labelledby="tab-approvals" data-dashboard-panel="approvals" hidden>
+        <h2 class="dashboard-panel-title">דשבורד אישורים</h2>
+        <div id="permit-details" class="snapshot-card" aria-live="polite">טוען נתוני אישורים…</div>
+      </section>
     </main>
 
     <footer class="release-footer" data-simplyvibe-release aria-label="פרטי גרסה">
@@ -49,7 +69,7 @@
 
     <script src="./assets/xstate-4.38.3.js"></script>
     <script src="./assets/simplyvibe-client.js"></script>
-    <script type="module" src="./app.js"></script>
+    <script type="module" src="./app.js?v=permits-il-3"></script>
     <script type="module" src="./assets/release-footer.js"></script>
   </body>
 </html>

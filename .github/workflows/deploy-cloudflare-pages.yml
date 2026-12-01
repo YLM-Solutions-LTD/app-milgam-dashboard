@@ -10,15 +10,23 @@ on:
 permissions:
   contents: read
 
+defaults:
+  run:
+    shell: bash
+
 jobs:
   deploy-preview:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.SIMPLYVIBE_RUNNER || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
+      - name: Select Git Bash on Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
       - name: Validate public site
         run: test -f site/index.html
       - name: Stamp release footer
@@ -29,6 +37,59 @@ jobs:
           import fs from 'node:fs';
           import path from 'node:path';
           import { execFileSync } from 'node:child_process';
+          import { createHash } from 'node:crypto';
+
+          // Work only with files discovered inside the public artifact. URL resolution
+          // handles nested pages, root-relative links, and an optional HTML base URL.
+          const artifactOrigin = 'https://simplyvibe.invalid';
+          const revisionParam = 'sv-css';
+
+          function versionUrl(value, base, styles, revision, separator) {
+            if (!value || /^(?:[a-z][a-z\d+.-]*:|\/\/|#)/i.test(value)) return value;
+            let target;
+            try {
+              const url = new URL(value, base);
+              if (url.origin !== artifactOrigin) return value;
+              target = decodeURIComponent(url.pathname);
+            } catch { return value; }
+            if (!styles.has(target)) return value;
+            const fragmentAt = value.indexOf('#');
+            const before = fragmentAt < 0 ? value : value.slice(0, fragmentAt);
+            const fragment = value.slice(before.length);
+            const clean = before.replace(/(?:\?|&amp;|&)sv-css=[a-f0-9]{16}$/i, '');
+            return clean + (clean.includes('?') ? separator : '?') + revisionParam + '=' + revision + fragment;
+          }
+
+          const htmlToken = /<!--[\s\S]*?-->|<(script|style|textarea|title)\b(?:[^>"']|"[^"]*"|'[^']*')*>[\s\S]*?<\/\1\s*>|<[a-z][\w:-]*\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi;
+          const attribute = /([^\s"'=<>/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'<>]+)))?/g;
+
+          function attributes(tag) {
+            return [...tag.matchAll(attribute)].slice(1).map(m => ({
+              name: m[1].toLowerCase(), value: m[2] ?? m[3] ?? m[4] ?? '',
+              end: m.index + m[0].length - (m[2] !== undefined || m[3] !== undefined ? 1 : 0)
+            }));
+          }
+
+          function versionLinks(html, page, styles, revision) {
+            const tags = [...html.matchAll(htmlToken)];
+            let base = page;
+            for (const [tag] of tags) {
+              if (!/^<base\b/i.test(tag)) continue;
+              const href = attributes(tag).find(a => a.name === 'href');
+              if (href) { try { base = new URL(href.value, page); } catch {} break; }
+            }
+            return html.replace(htmlToken, tag => {
+              if (!/^<link\b/i.test(tag)) return tag;
+              const attrs = attributes(tag);
+              const get = name => attrs.find(a => a.name === name)?.value.toLowerCase();
+              const rel = (get('rel') ?? '').split(/\s+/);
+              if (!rel.includes('stylesheet') && !(rel.includes('preload') && get('as') === 'style')) return tag;
+              const href = attrs.find(a => a.name === 'href');
+              if (!href?.value) return tag;
+              const url = versionUrl(href.value, base, styles, revision, '&amp;');
+              return tag.slice(0, href.end - href.value.length) + url + tag.slice(href.end);
+            });
+          }
 
           // Trusted workflow code. Never execute a script supplied by the generated app.
           export function stampRelease({ root = process.cwd(), environment = process.env.SIMPLYVIBE_RELEASE_ENVIRONMENT, now = new Date() } = {}) {
@@ -47,24 +108,49 @@ jobs:
               releasedAt: environment === 'production' ? now.toISOString() : null
             };
             const files = [];
+            const site = path.join(root, 'site');
+            const styles = new Map();
+            const publicPath = file => '/' + path.relative(site, file).split(path.sep).join('/');
             const visit = directory => {
               for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
                 if (entry.isSymbolicLink()) throw new Error('Symbolic links are not allowed in the public artifact.');
                 const file = path.join(directory, entry.name);
                 if (entry.isDirectory()) {
                   if (!['node_modules', '.git', '.agents'].includes(entry.name)) visit(file);
-                } else if (entry.name.endsWith('.html')) files.push(file);
+                } else if (/\.html?$/i.test(entry.name)) files.push(file);
+                else if (/\.css$/i.test(entry.name)) styles.set(publicPath(file), fs.readFileSync(file, 'utf8'));
               }
             };
-            visit(path.join(root, 'site'));
+            visit(site);
+            const hash = createHash('sha256');
+            const importRule = /(\/\*[\s\S]*?\*\/|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|(@import\s+(?:url\(\s*)?)(?:"([^"]+)"|'([^']+)'|([^\s);]+))/gi;
+            function rewriteImports(css, rewrite) {
+              return css.replace(importRule, (match, literal, prefix, double, single, bare) => {
+                if (literal) return match;
+                const url = double ?? single ?? bare;
+                const quote = double !== undefined ? '"' : single !== undefined ? "'" : '';
+                return prefix + quote + rewrite(url) + quote;
+              });
+            }
+            for (const name of [...styles.keys()].sort()) {
+              // Ignore our previous stamp when the same artifact is stamped again.
+              const css = rewriteImports(styles.get(name), url => url.replace(/[?&]sv-css=[a-f0-9]{16}(?=#|$)/g, ''));
+              hash.update(JSON.stringify([name, css]));
+            }
+            const revision = hash.digest('hex').slice(0, 16);
             const marker = /<footer\b(?=[^>]*\bdata-simplyvibe-release(?:\s|=|>))[^>]*>/gi;
             const updates = [];
+            for (const [name, css] of styles) {
+              const base = new URL(name.split('/').map(encodeURIComponent).join('/'), artifactOrigin);
+              const updated = rewriteImports(css, url => versionUrl(url, base, styles, revision, '&'));
+              if (updated !== css) updates.push([path.join(site, name), updated]);
+            }
             for (const file of files) {
               const html = fs.readFileSync(file, 'utf8');
               const matches = [...html.matchAll(marker)];
               if (path.basename(file) === 'index.html' && matches.length !== 1) throw new Error('Each app index.html must contain exactly one release footer.');
-              if (!matches.length) continue;
-              const stamped = html.replace(marker, tag => {
+              const page = new URL(publicPath(file).split('/').map(encodeURIComponent).join('/'), artifactOrigin);
+              const stamped = versionLinks(html, page, styles, revision).replace(marker, tag => {
                 const clean = tag.replace(/\sdata-release-(?:version|updated-at|released-at|environment)\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '');
                 return clean.slice(0, -1) + ` data-release-version="${metadata.version}" data-release-updated-at="${metadata.updatedAt}" data-release-released-at="${metadata.releasedAt ?? ''}" data-release-environment="${environment}">`;
               });
@@ -87,11 +173,15 @@ jobs:
 
   deploy-production:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.SIMPLYVIBE_RUNNER || 'ubuntu-latest' }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Select Git Bash on Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
       - name: Validate public site
         run: test -f site/index.html
       - name: Stamp release footer
@@ -102,6 +192,59 @@ jobs:
           import fs from 'node:fs';
           import path from 'node:path';
           import { execFileSync } from 'node:child_process';
+          import { createHash } from 'node:crypto';
+
+          // Work only with files discovered inside the public artifact. URL resolution
+          // handles nested pages, root-relative links, and an optional HTML base URL.
+          const artifactOrigin = 'https://simplyvibe.invalid';
+          const revisionParam = 'sv-css';
+
+          function versionUrl(value, base, styles, revision, separator) {
+            if (!value || /^(?:[a-z][a-z\d+.-]*:|\/\/|#)/i.test(value)) return value;
+            let target;
+            try {
+              const url = new URL(value, base);
+              if (url.origin !== artifactOrigin) return value;
+              target = decodeURIComponent(url.pathname);
+            } catch { return value; }
+            if (!styles.has(target)) return value;
+            const fragmentAt = value.indexOf('#');
+            const before = fragmentAt < 0 ? value : value.slice(0, fragmentAt);
+            const fragment = value.slice(before.length);
+            const clean = before.replace(/(?:\?|&amp;|&)sv-css=[a-f0-9]{16}$/i, '');
+            return clean + (clean.includes('?') ? separator : '?') + revisionParam + '=' + revision + fragment;
+          }
+
+          const htmlToken = /<!--[\s\S]*?-->|<(script|style|textarea|title)\b(?:[^>"']|"[^"]*"|'[^']*')*>[\s\S]*?<\/\1\s*>|<[a-z][\w:-]*\b(?:[^>"']|"[^"]*"|'[^']*')*>/gi;
+          const attribute = /([^\s"'=<>/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'<>]+)))?/g;
+
+          function attributes(tag) {
+            return [...tag.matchAll(attribute)].slice(1).map(m => ({
+              name: m[1].toLowerCase(), value: m[2] ?? m[3] ?? m[4] ?? '',
+              end: m.index + m[0].length - (m[2] !== undefined || m[3] !== undefined ? 1 : 0)
+            }));
+          }
+
+          function versionLinks(html, page, styles, revision) {
+            const tags = [...html.matchAll(htmlToken)];
+            let base = page;
+            for (const [tag] of tags) {
+              if (!/^<base\b/i.test(tag)) continue;
+              const href = attributes(tag).find(a => a.name === 'href');
+              if (href) { try { base = new URL(href.value, page); } catch {} break; }
+            }
+            return html.replace(htmlToken, tag => {
+              if (!/^<link\b/i.test(tag)) return tag;
+              const attrs = attributes(tag);
+              const get = name => attrs.find(a => a.name === name)?.value.toLowerCase();
+              const rel = (get('rel') ?? '').split(/\s+/);
+              if (!rel.includes('stylesheet') && !(rel.includes('preload') && get('as') === 'style')) return tag;
+              const href = attrs.find(a => a.name === 'href');
+              if (!href?.value) return tag;
+              const url = versionUrl(href.value, base, styles, revision, '&amp;');
+              return tag.slice(0, href.end - href.value.length) + url + tag.slice(href.end);
+            });
+          }
 
           // Trusted workflow code. Never execute a script supplied by the generated app.
           export function stampRelease({ root = process.cwd(), environment = process.env.SIMPLYVIBE_RELEASE_ENVIRONMENT, now = new Date() } = {}) {
@@ -120,24 +263,49 @@ jobs:
               releasedAt: environment === 'production' ? now.toISOString() : null
             };
             const files = [];
+            const site = path.join(root, 'site');
+            const styles = new Map();
+            const publicPath = file => '/' + path.relative(site, file).split(path.sep).join('/');
             const visit = directory => {
               for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
                 if (entry.isSymbolicLink()) throw new Error('Symbolic links are not allowed in the public artifact.');
                 const file = path.join(directory, entry.name);
                 if (entry.isDirectory()) {
                   if (!['node_modules', '.git', '.agents'].includes(entry.name)) visit(file);
-                } else if (entry.name.endsWith('.html')) files.push(file);
+                } else if (/\.html?$/i.test(entry.name)) files.push(file);
+                else if (/\.css$/i.test(entry.name)) styles.set(publicPath(file), fs.readFileSync(file, 'utf8'));
               }
             };
-            visit(path.join(root, 'site'));
+            visit(site);
+            const hash = createHash('sha256');
+            const importRule = /(\/\*[\s\S]*?\*\/|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*')|(@import\s+(?:url\(\s*)?)(?:"([^"]+)"|'([^']+)'|([^\s);]+))/gi;
+            function rewriteImports(css, rewrite) {
+              return css.replace(importRule, (match, literal, prefix, double, single, bare) => {
+                if (literal) return match;
+                const url = double ?? single ?? bare;
+                const quote = double !== undefined ? '"' : single !== undefined ? "'" : '';
+                return prefix + quote + rewrite(url) + quote;
+              });
+            }
+            for (const name of [...styles.keys()].sort()) {
+              // Ignore our previous stamp when the same artifact is stamped again.
+              const css = rewriteImports(styles.get(name), url => url.replace(/[?&]sv-css=[a-f0-9]{16}(?=#|$)/g, ''));
+              hash.update(JSON.stringify([name, css]));
+            }
+            const revision = hash.digest('hex').slice(0, 16);
             const marker = /<footer\b(?=[^>]*\bdata-simplyvibe-release(?:\s|=|>))[^>]*>/gi;
             const updates = [];
+            for (const [name, css] of styles) {
+              const base = new URL(name.split('/').map(encodeURIComponent).join('/'), artifactOrigin);
+              const updated = rewriteImports(css, url => versionUrl(url, base, styles, revision, '&'));
+              if (updated !== css) updates.push([path.join(site, name), updated]);
+            }
             for (const file of files) {
               const html = fs.readFileSync(file, 'utf8');
               const matches = [...html.matchAll(marker)];
               if (path.basename(file) === 'index.html' && matches.length !== 1) throw new Error('Each app index.html must contain exactly one release footer.');
-              if (!matches.length) continue;
-              const stamped = html.replace(marker, tag => {
+              const page = new URL(publicPath(file).split('/').map(encodeURIComponent).join('/'), artifactOrigin);
+              const stamped = versionLinks(html, page, styles, revision).replace(marker, tag => {
                 const clean = tag.replace(/\sdata-release-(?:version|updated-at|released-at|environment)\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)/gi, '');
                 return clean.slice(0, -1) + ` data-release-version="${metadata.version}" data-release-updated-at="${metadata.updatedAt}" data-release-released-at="${metadata.releasedAt ?? ''}" data-release-environment="${environment}">`;
               });
