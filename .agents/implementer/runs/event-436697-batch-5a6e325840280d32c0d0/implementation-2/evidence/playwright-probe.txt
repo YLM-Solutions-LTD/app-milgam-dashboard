@@ -1,0 +1,4 @@
+/usr/local/bin/playwright
+Version 1.55.0
+/usr/local/lib/node_modules
+TITLE=local browser smoke check

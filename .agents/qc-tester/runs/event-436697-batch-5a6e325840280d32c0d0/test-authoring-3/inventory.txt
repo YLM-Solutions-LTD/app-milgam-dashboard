@@ -1,0 +1,28 @@
+Repository root: /workspace/src/apps/milgam-dashboard
+Resolved authorized test roots:
+- site tests: /workspace/src/apps/milgam-dashboard/site/tests/*.test.js (site package command discovers tests/*.test.js)
+- QC tests: /workspace/src/apps/milgam-dashboard/tests/qc/*.test.js and *.test.mjs
+- UAT tests: /workspace/src/apps/milgam-dashboard/tests/uat/*.test.mjs
+- controller fixture: /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs
+
+QC inventory:
+- tests/qc/app-page-analytics-negative.test.mjs
+- tests/qc/app-page-browser-matrix.test.mjs
+- tests/qc/current-batch-qc.test.mjs
+- tests/qc/operator-reentry-race.test.mjs
+- tests/qc/range-footer-qc.test.mjs
+- tests/qc/remediation-cycle-2.test.mjs
+- tests/qc/sdk-bridge-qc.test.mjs
+- tests/qc/snapshot-qc.test.js
+- tests/qc/three-dashboard-qc.test.mjs
+
+UAT inventory:
+- tests/uat/app-page-browser.uat.test.mjs
+- tests/uat/current-snapshot.uat.test.mjs
+- tests/uat/native-permits-workflows.test.mjs
+- tests/uat/range-footer.uat.test.mjs
+- tests/uat/remediation-cycle-2.uat.test.mjs
+- tests/uat/three-dashboard.uat.test.mjs
+- tests/uat/verified-host-bridge.uat.test.mjs
+
+site/tests exists as an existing source-owned directory; no site/tests path was created by QC.

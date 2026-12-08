@@ -1,0 +1,51 @@
+{
+  "width": 320,
+  "direction": "ltr",
+  "title": "דשבורד קריאות מילגם",
+  "footer": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+  "overflow": {
+    "width": 304,
+    "viewport": 304
+  },
+  "consoleErrors": [
+    "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DatasetValidationError, errorKind: invalid-response, errorStatus: null}"
+  ],
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search"
+    }
+  ],
+  "performance": {
+    "dom": 139,
+    "longTasks": 0
+  }
+}

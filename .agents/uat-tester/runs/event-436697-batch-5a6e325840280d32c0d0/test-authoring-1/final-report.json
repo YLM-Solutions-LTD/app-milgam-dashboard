@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "attempt": 1,
+  "verdict": "block",
+  "role": "uat-tester",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "evidence": [
+    "final-inventory.md",
+    "final-commands.txt",
+    "final-report.md",
+    "browser-evidence-rerun/",
+    "/workspace/src/apps/milgam-dashboard/tests/uat/native-permit-fixture.mjs"
+  ],
+  "counts": {
+    "site": {"passed": 74, "failed": 0, "skipped": 0},
+    "completeUat": {"passed": 47, "failed": 0, "skipped": 0},
+    "completeQc": {"passed": 66, "failed": 0, "skipped": 0},
+    "realSdkHarness": {"passed": 2, "failed": 0, "skipped": 0},
+    "boundedBrowserSmoke": {"passed": 6, "failed": 0, "skipped": 0},
+    "unavailableRequiredCommands": 2,
+    "unsupported": 0
+  },
+  "findings": [
+    {"fingerprint": "uat-qc-command-path-mismatch-event436697-attempt2-v1", "severity": "high", "confidence": "high", "taskIds": ["T-501", "T-505"]},
+    {"fingerprint": "uat-local-browser-matrix-unavailable-event436697-attempt2-v1", "severity": "high", "confidence": "high", "taskIds": ["T-504", "T-505"]}
+  ],
+  "summary": "Complete explicit UAT/QC inventories, site tests, real SDK harness, and bounded shell smoke pass with synthetic inputs. The stage remains blocked by two required site-relative commands that resolve to absent paths and by the unavailable full app browser matrix. Preview identity is deferred to preview-review."
+}

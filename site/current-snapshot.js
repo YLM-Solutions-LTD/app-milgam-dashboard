@@ -2,6 +2,7 @@ import { DatasetValidationError } from "./data-mappers.js";
 
 const EQUIPMENT_FIELDS = [
   "EquipmentId", "LocationEntityId", "LocationEntityType", "LocationPath", "EquipmentTypeId", "IsActive",
+  "EquipmentTypeName",
   "TreatmentDaysInterval", "NextTreatmentDate", "LastTreatmentEventId", "LastTreatmentDate",
   "LastTreatmentSeverityId", "LastTreatmentStatus", "TreatmentCategoryId", "ValidTreatmentSeverityId", "AsOf"
 ];
@@ -9,7 +10,7 @@ const EQUIPMENT_FIELDS = [
 export async function loadCurrentSnapshot(client, { signal } = {}) {
   const [events, permits, equipment] = await Promise.all([
     client.requestCurrent("currentEvents", { signal }),
-    client.requestCurrent("currentPermits", { signal }),
+    client.requestPermitCoverage({ signal }),
     client.requestCurrent("currentEquipment", { signal })
   ]);
   return mapCurrentSnapshot({ events, permits, equipment });
@@ -45,47 +46,62 @@ export function mapCurrentEvents(envelope) {
 }
 
 export function mapCurrentPermits(envelope) {
-  if (envelope?.Charts) {
-    const dataset = "PermitsDashboard";
-    function bucket(chart, key) {
-      const values = envelope.Charts[chart]?.Data?.find(row => row.Key === "Requirements")?.Values;
-      const entry = values?.find(item => item.Key === key);
-      if (!entry) invalid(dataset, "Missing status " + key);
-      // SimplyLog omits Value when a gauge entry is zero.
-      return count(entry.Value === undefined ? 0 : entry.Value, key, dataset, 0);
-    }
-    const valid = bucket("CoverageGauge", "InEffect");
-    const missing = bucket("IssuesGauge", "Missing");
-    const expired = bucket("IssuesGauge", "Expired");
-    const veryLate = bucket("IssuesGauge", "VeryLate");
-    const approaching = bucket("IssuesGauge", "ApproachingExpiration");
-    const overdue = expired + veryLate;
-    const total = count(envelope.Totals?.Required ?? 0, "Required", dataset, 0);
-    if (valid + missing + overdue !== total || approaching > valid ||
-        bucket("CoverageGauge", "Uncovered") !== missing + overdue) invalid(dataset, "Status totals disagree");
-    const valueDate = requiredValue(envelope.EvaluationDate, "EvaluationDate", dataset, 0);
-    return { valid, missing, overdue, expired, veryLate, approaching, total, valueDate, asOf: valueDate };
+  const dataset = "permitsDashboard";
+  if (!envelope || typeof envelope !== "object" || Array.isArray(envelope)) invalid(dataset, "Invalid native permit response");
+  const evaluationDate = requiredValue(envelope.EvaluationDate, "EvaluationDate", dataset, 0);
+  const total = count(envelope.Totals?.Required, "Totals.Required", dataset, 0);
+  const coverage = readRequirementSeries(envelope.Charts?.CoverageGauge, ["InEffect", "Uncovered"], dataset);
+  const issues = readRequirementSeries(envelope.Charts?.IssuesGauge, ["ApproachingExpiration", "Expired", "VeryLate", "Missing"], dataset);
+  const approaching = issues.ApproachingExpiration;
+  const expired = issues.Expired;
+  const veryLate = issues.VeryLate;
+  const missing = issues.Missing;
+  if (coverage.InEffect + expired + veryLate + missing !== total
+    || coverage.Uncovered !== expired + veryLate + missing) {
+    invalid(dataset, "Permit counts do not reconcile to Required");
   }
-  requireEnvelope(envelope, "MilgamDashboardCurrentPermits", 1);
-  const row = envelope.Items[0];
-  requireRow(row, "MilgamDashboardCurrentPermits", 0);
   return {
-    valid: count(row.ValidCount, "ValidCount", "MilgamDashboardCurrentPermits", 0),
-    missing: count(row.MissingCount, "MissingCount", "MilgamDashboardCurrentPermits", 0),
-    overdue: count(row.OverdueCount, "OverdueCount", "MilgamDashboardCurrentPermits", 0),
-    asOf: requiredValue(row.AsOf, "AsOf", "MilgamDashboardCurrentPermits", 0),
-    valueDate: requiredValue(row.ValueDate, "ValueDate", "MilgamDashboardCurrentPermits", 0)
+    valid: coverage.InEffect,
+    total,
+    approaching,
+    expired,
+    veryLate,
+    missing,
+    overdue: expired + veryLate,
+    asOf: evaluationDate,
+    valueDate: evaluationDate
   };
+}
+
+function readRequirementSeries(chart, keys, dataset) {
+  if (!chart || !Array.isArray(chart.Data)) invalid(dataset, "Missing chart data");
+  const groups = chart.Data.filter((entry) => entry && entry.Key === "Requirements");
+  if (groups.length !== 1 || !Array.isArray(groups[0].Values)) invalid(dataset, "Missing Requirements series");
+  const values = new Map();
+  for (const entry of groups[0].Values) {
+    if (!entry || typeof entry.Key !== "string" || values.has(entry.Key) || !keys.includes(entry.Key)) invalid(dataset, "Invalid or duplicate permit series key");
+    values.set(entry.Key, entry.Value === undefined ? 0 : count(entry.Value, `Charts.${entry.Key}`, dataset, 0));
+  }
+  if (values.size !== keys.length || keys.some((key) => !values.has(key))) invalid(dataset, "Incomplete permit series");
+  return Object.fromEntries(keys.map((key) => [key, values.get(key)]));
 }
 
 export function mapCurrentEquipment(envelope) {
   requireEnvelope(envelope, "MilgamDashboardCurrentEquipment");
   const facts = new Map();
+  const typeNames = new Map();
   for (const [index, row] of envelope.Items.entries()) {
     requireRow(row, "MilgamDashboardCurrentEquipment", index);
     const id = requiredValue(row.EquipmentId, "EquipmentId", "MilgamDashboardCurrentEquipment", index);
     const fact = Object.fromEntries(EQUIPMENT_FIELDS.map((field) => [field, row[field] ?? null]));
     fact.EquipmentId = id;
+    const typeId = row.EquipmentTypeId == null || row.EquipmentTypeId === "" ? null : String(row.EquipmentTypeId);
+    const typeName = typeof row.EquipmentTypeName === "string" ? row.EquipmentTypeName.trim() : "";
+    if (typeId && typeName) {
+      const priorName = typeNames.get(typeId);
+      if (priorName && priorName !== typeName) invalid("MilgamDashboardCurrentEquipment", "Conflicting EquipmentTypeName");
+      typeNames.set(typeId, typeName);
+    }
     const prior = facts.get(String(id));
     if (prior && JSON.stringify(prior) !== JSON.stringify(fact)) invalid("MilgamDashboardCurrentEquipment", "Conflicting duplicate EquipmentId");
     facts.set(String(id), fact);

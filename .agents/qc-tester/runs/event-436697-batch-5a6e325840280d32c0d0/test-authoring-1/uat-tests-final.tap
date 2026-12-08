@@ -1,0 +1,63 @@
+TAP version 13
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: UAT-501/503/505: current dashboard enters through the native permit contract
+ok 1 - UAT-501/503/505: current dashboard enters through the native permit contract
+  ---
+  duration_ms: 29.6995
+  ...
+# Subtest: UAT-503: keyed omitted values are zero, while missing or malformed series stays unavailable
+ok 2 - UAT-503: keyed omitted values are zero, while missing or malformed series stays unavailable
+  ---
+  duration_ms: 0.5911
+  ...
+# Subtest: UAT-501/503/504: native 401/403 and revocation stop subsequent data effects
+ok 3 - UAT-501/503/504: native 401/403 and revocation stop subsequent data effects
+  ---
+  duration_ms: 1.8299
+  ...
+# Subtest: UAT-502/504/505: refresh generations retain last-good data and reject stale work
+ok 4 - UAT-502/504/505: refresh generations retain last-good data and reject stale work
+  ---
+  duration_ms: 0.5918
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 92.186399
+EXIT=0

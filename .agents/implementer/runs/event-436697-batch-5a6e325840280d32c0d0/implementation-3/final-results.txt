@@ -1,0 +1,111 @@
+=== site-npm-test ===
+cwd=/workspace/src/apps/milgam-dashboard/site
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3-final/site-uat SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3-final/site-artifacts node --test tests/api-client.test.js tests/current-snapshot.test.js tests/dashboard-data.test.js tests/dashboard-machine.test.js tests/data-mappers.test.js tests/date-range.test.js tests/host-bootstrap.test.js tests/host-context.test.js tests/host-services.test.js tests/pagination.test.js tests/release-footer.test.js tests/three-dashboard-shell.test.js tests/ui-contract.test.js
+exit=1
+  ...
+# Subtest: production source contains no forbidden endpoint or data fallback
+ok 70 - production source contains no forbidden endpoint or data fallback
+  ---
+  duration_ms: 2.4429
+  ...
+# Subtest: release footer is same-origin, unique, semantic, and defaults to unavailable
+ok 71 - release footer is same-origin, unique, semantic, and defaults to unavailable
+  ---
+  duration_ms: 1.933
+  ...
+# Subtest: analytical detail is bounded by accessible paging and terminal snapshot copy omits retry
+ok 72 - analytical detail is bounded by accessible paging and terminal snapshot copy omits retry
+  ---
+  duration_ms: 1.6288
+  ...
+1..72
+# tests 74
+# suites 0
+# pass 73
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 321.201003
+=== qc-tests ===
+cwd=/workspace/src/apps/milgam-dashboard
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3-final/qc-uat SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3-final/qc-artifacts SIMPLYVIBE_QC_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3-final/qc-browser node --test tests/qc/snapshot-qc.test.js tests/qc/app-page-browser-matrix.test.mjs tests/qc/current-batch-qc.test.mjs tests/qc/operator-reentry-race.test.mjs tests/qc/range-footer-qc.test.mjs tests/qc/remediation-cycle-2.test.mjs tests/qc/sdk-bridge-qc.test.mjs tests/qc/three-dashboard-qc.test.mjs
+exit=1
+  ...
+# Subtest: T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+ok 65 - T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+  ---
+  duration_ms: 2.3658
+  ...
+# Subtest: T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+ok 66 - T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+  ---
+  duration_ms: 2.7702
+  ...
+# Subtest: T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+ok 67 - T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+  ---
+  duration_ms: 17.1454
+  ...
+1..67
+# tests 67
+# suites 0
+# pass 65
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 39811.692545
+=== uat-tests ===
+cwd=/workspace/src/apps/milgam-dashboard
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3-final/uat-evidence SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3-final/uat-artifacts UAT_RUN_DIR=/tmp/milgam-dashboard-implementation-3-final/uat-run node --test tests/uat/app-page-browser.uat.test.mjs tests/uat/current-snapshot.uat.test.mjs tests/uat/native-permits-workflows.test.mjs tests/uat/range-footer.uat.test.mjs tests/uat/remediation-cycle-2.uat.test.mjs tests/uat/three-dashboard.uat.test.mjs tests/uat/verified-host-bridge.uat.test.mjs
+exit=1
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: { fromDate: '2026-01-01T00:00:00', toDate: '2026-01-31T23:59:59' }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 500,
+#   ok: false,
+#   bodyBytes: 80
+# }
+# Subtest: UAT-205 synthetic API error bodies stay out of logs and serialized errors
+ok 48 - UAT-205 synthetic API error bodies stay out of logs and serialized errors
+  ---
+  duration_ms: 4.2982
+  ...
+1..48
+# tests 48
+# suites 0
+# pass 47
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8202.30031
+=== host-harness ===
+cwd=/workspace/src/apps/milgam-dashboard
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3-final/harness-evidence SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3-final/harness-artifacts node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs
+exit=0
+TAP version 13
+# Subtest: real SDK and bridge handshake and parent Navigate command
+ok 1 - real SDK and bridge handshake and parent Navigate command
+  ---
+  duration_ms: 5.329302
+  ...
+# Subtest: revocation and new bridge session reject old pending command without effects
+ok 2 - revocation and new bridge session reject old pending command without effects
+  ---
+  duration_ms: 23.546609
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 76.333928

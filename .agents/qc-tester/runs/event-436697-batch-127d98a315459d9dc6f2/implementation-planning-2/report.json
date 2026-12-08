@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "implementation-planning",
+  "cycle": 2,
+  "attempt": 1,
+  "outcome": "ready",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "includeDescription": false,
+  "roles": [{
+    "role": "qc-tester",
+    "verdict": "approve_with_findings",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      ".agents/shared/plan.md (revision 7)",
+      ".agents/shared/tasks.json (revision 7)",
+      ".agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-2/cases.md",
+      ".agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-2/evidence.md",
+      "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+      "site/current-snapshot.js:3-16,27-69,83-104",
+      "site/equipment-breakdowns.js:20-55",
+      "site/host-bootstrap.js:18-153",
+      "site/index.html:62-73",
+      "site/assets/release-footer.js:6-40",
+      "tests/uat/three-dashboard.uat.test.mjs:44-75",
+      "tests/qc/current-batch-qc.test.mjs:45-69"
+    ]
+  }],
+  "summary": "The implementation-ready QC plan covers every shared acceptance criterion and the complete supported test inventory with exact sequential commands, real-SDK synthetic-fixture requirements, responsive/accessibility/visual/footer/lifecycle checks, and source/test traceability. The exact future controller preview identity is absent and is deferred to final preview-review; no local blocker is inferred from that absence.",
+  "findings": [{
+    "fingerprint": "qc-preview-identity-unavailable-cycle2",
+    "role": "qc-tester",
+    "title": "Exact controller-published preview identity is unavailable",
+    "severity": "high",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-505"],
+    "status": "deferred_preview_review",
+    "evidence": "Current frozen inputs contain no exact preview URL, candidate/PR head, asset/runtime identity, or capture timestamp. Local synthetic host/API fixtures cannot substitute for deployed-preview identity.",
+    "reproduction": "At final preview-review, require and verify the controller-supplied exact URL/identity, candidate binding, asset/runtime stamp, and capture timestamp before RTL/LTR browser checks; if absent or mismatched, block only that final gate and make no preview-readiness claim."
+  }, {
+    "fingerprint": "performance-plan-equipment-approval-performance-budgets-undefined-v1",
+    "role": "qc-tester",
+    "title": "Controller-approved performance maxima are not yet supplied",
+    "severity": "medium",
+    "confidence": "high",
+    "taskIds": ["T-502", "T-503", "T-505"],
+    "status": "open_test-authoring_requirement",
+    "evidence": "Shared plan.md requires request/bytes/concurrency/render/DOM/long-task measurements and says controller-approved numeric maxima must be registered before judging; no numeric maxima are present in the current frozen planning input.",
+    "reproduction": "During test-authoring, record the controller-approved maxima before evaluating zero/one/high-volume equipment and permit fixtures; missing maxima must leave the performance gate unresolved rather than be treated as pass."
+  }],
+  "limitations": [
+    "Planning stage: no tests, browser suites, preview, tenant, provider, lifecycle, deployment, Git, or release state were accessed.",
+    "Accepted prior local pass counts are cited as baseline evidence only; they were not rerun in this planning stage.",
+    "Synthetic permissions and intercepted API responses are not evidence of deployed tenant permissions or live API contracts."
+  ]
+}

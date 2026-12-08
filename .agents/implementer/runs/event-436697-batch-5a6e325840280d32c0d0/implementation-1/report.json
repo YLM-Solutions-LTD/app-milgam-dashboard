@@ -1,0 +1,25 @@
+{
+  "verdict": "approve_with_findings",
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "implementation",
+  "cycle": 1,
+  "attempt": 1,
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "commands": [
+    {"command": "cd /workspace/src/apps/milgam-dashboard/site && npm test", "result": "PASS 74/74, 0 skipped"},
+    {"command": "cd /workspace/src/apps/milgam-dashboard && node --test tests/qc/*.test.js tests/qc/*.test.mjs", "result": "FAIL 59/66, 7 failed, 0 skipped; obsolete CurrentPermits fixtures/assertions"},
+    {"command": "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/*.test.mjs", "result": "FAIL 37/43, 6 failed, 0 skipped; obsolete CurrentPermits fixtures/assertions"},
+    {"command": "node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs", "result": "PASS 2/2, 0 skipped"},
+    {"command": "command -v playwright && playwright --version && npm root -g && node -e '...Chromium smoke...' ", "result": "PASS Playwright 1.55.0; one worker; synthetic-only; teardown confirmed"},
+    {"command": "for f in site/*.js; do node --check \"$f\"; done", "result": "PASS"}
+  ],
+  "changedFiles": ["site/constants.js", "site/api-client.js", "site/current-snapshot.js", "site/app.js", "site/tests/current-snapshot.test.js", "site/tests/ui-contract.test.js"],
+  "findings": [
+    {"fingerprint": "obsolete-legacy-permit-transport-assertions-cycle2", "status": "test-obsolete", "taskIds": ["T-501", "T-503", "T-505"]},
+    {"fingerprint": "qc-preview-identity-unavailable-event436697-v2", "status": "deferred", "taskIds": ["T-501", "T-505"]},
+    {"fingerprint": "performance-plan-equipment-approval-performance-budgets-undefined-v1", "status": "unresolved", "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"]}
+  ],
+  "handoff": "Reconcile read-only QC/UAT permit fixtures to the approved native GET contract, then perform controller-bound exact-preview and tenant verification."
+}

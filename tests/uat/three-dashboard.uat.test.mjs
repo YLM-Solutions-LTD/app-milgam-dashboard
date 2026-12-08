@@ -5,21 +5,21 @@ import { readFile } from "node:fs/promises";
 import { releaseFields, renderReleaseFooters } from "../../site/assets/release-footer.js";
 
 const TRACE = Object.freeze({
-  "UAT-401": ["T-401", "T-405", "T-407"],
-  "UAT-402": ["T-402", "T-405", "T-407"],
-  "UAT-403": ["T-403", "T-405", "T-407"],
-  "UAT-404": ["T-404", "T-405", "T-407"],
-  "UAT-405": ["T-401", "T-405", "T-407"],
-  "UAT-406": ["T-404", "T-405", "T-407"],
-  "UAT-407": ["T-401", "T-406", "T-407"],
-  "UAT-408": ["T-405", "T-407"]
+  "UAT-401": ["T-501", "T-504", "T-505"],
+  "UAT-402": ["T-501", "T-504", "T-505"],
+  "UAT-403": ["T-502", "T-504", "T-505"],
+  "UAT-404": ["T-503", "T-504", "T-505"],
+  "UAT-405": ["T-501", "T-504", "T-505"],
+  "UAT-406": ["T-503", "T-504", "T-505"],
+  "UAT-407": ["T-501", "T-504", "T-505"],
+  "UAT-408": ["T-505"]
 });
 
 const readSite = (name) => readFile(new URL(`../../site/${name}`, import.meta.url), "utf8");
 
 test("UAT-401 through UAT-408 trace every shared structure task", () => {
   assert.deepEqual(Object.keys(TRACE), Array.from({ length: 8 }, (_, index) => `UAT-${401 + index}`));
-  assert.deepEqual([...new Set(Object.values(TRACE).flat())].sort(), ["T-401", "T-402", "T-403", "T-404", "T-405", "T-406", "T-407"]);
+  assert.deepEqual([...new Set(Object.values(TRACE).flat())].sort(), ["T-501", "T-502", "T-503", "T-504", "T-505"]);
 });
 
 test("UAT-401 keyboard and pointer users receive three isolated semantic dashboard panels", async () => {
@@ -45,14 +45,34 @@ test("UAT-403 each equipment breakdown counts the same population including miss
   const html = await readSite("index.html");
   assert.match(html, /id="equipment-breakdowns"/);
   const { equipmentBreakdowns } = await import("../../site/equipment-breakdowns.js");
-  const groups = equipmentBreakdowns([{ IsActive: false, EquipmentTypeId: 3, NextTreatmentDate: "2026-12-01" }, { IsActive: "True", EquipmentTypeId: 3 }]);
+  const groups = equipmentBreakdowns([
+    { IsActive: false, EquipmentTypeId: 3, EquipmentTypeName: "משאבה", NextTreatmentDate: "2026-12-01" },
+    { IsActive: "True", EquipmentTypeId: 3, EquipmentTypeName: "משאבה" },
+    { IsActive: true, EquipmentTypeId: 9, NextTreatmentDate: null }
+  ]);
   assert.equal(groups.length, 4);
-  for (const { rows } of groups) assert.equal(rows.reduce((n, [, count]) => n + count, 0), 2);
-  assert.equal(new Map(groups[0].rows).get("פעיל"), 1);
-  assert.deepEqual(groups[1].rows, [["3", 2]]);
+  for (const { rows } of groups) assert.equal(rows.reduce((n, [, count]) => n + count, 0), 3);
+  assert.equal(new Map(groups[0].rows).get("פעיל"), 2);
+  assert.equal(new Map(groups[1].rows).get("משאבה"), 2);
+  assert.equal(new Map(groups[1].rows).get("סוג ציוד לא זמין"), 1);
+  assert.equal(groups[1].rows.some(([label]) => label === "9"), false);
   assert.equal(new Map(groups[0].rows).get("לא פעיל"), 1);
-  assert.equal(new Map(groups[2].rows).get("ללא תאריך רשום"), 1);
+  assert.equal(new Map(groups[2].rows).get("ללא תאריך רשום"), 2);
   assert.equal(new Map(groups[2].rows).get("12/2026"), 1);
+});
+
+test("UAT-403 equipment identity conflicts and incomplete populations fail closed with bounded diagnostics", async () => {
+  const { equipmentBreakdowns } = await import("../../site/equipment-breakdowns.js");
+  assert.throws(() => equipmentBreakdowns([
+    { EquipmentTypeId: 3, EquipmentTypeName: "משאבה" },
+    { EquipmentTypeId: 3, EquipmentTypeName: "גנרטור" }
+  ]), /Conflicting equipment type names/);
+  const { mapCurrentEquipment } = await import("../../site/current-snapshot.js");
+  assert.throws(() => mapCurrentEquipment({ TotalCount: 1, Items: [{ EquipmentId: "" }] }), error => {
+    assert.equal(error.name, "DatasetValidationError");
+    assert.doesNotMatch(error.message, /\b(EquipmentId|token|https?:\/\/|response body)\b/i);
+    return true;
+  });
 });
 
 test("UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable", async () => {

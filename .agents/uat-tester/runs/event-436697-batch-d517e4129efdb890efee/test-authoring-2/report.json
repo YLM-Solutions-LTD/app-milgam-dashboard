@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-d517e4129efdb890efee",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "processAttempt": 1,
+  "outcome": "approve",
+  "handledActionIds": [583618, 584366, 584470],
+  "includeDescription": false,
+  "roles": [{
+    "role": "uat-tester",
+    "verdict": "approve",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "passCount": 43,
+    "failCount": 0,
+    "skipCount": 0,
+    "evidence": [
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/approach.md",
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/cases.md",
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/evidence/inventory-and-results.md",
+      "tests/uat/three-dashboard.uat.test.mjs:44-75"
+    ]
+  }],
+  "summary": "Cycle-2 UAT authoring retires the raw equipment-ID expectation and asserts validated names or the explicit localized unknown label while retaining population and bounded validation protections. All four exact configured commands pass with zero skips: site 74/74, QC 66/66, UAT 43/43, controller harness 2/2.",
+  "findings": [],
+  "remediation": [
+    {"fingerprint": "uat-403-equipment-breakdown-raw-id-expectation-v1", "status": "resolved-in-test-authoring", "evidence": "tests/uat/three-dashboard.uat.test.mjs:44-62"},
+    {"fingerprint": "qc-403-equipment-id-detail-assertion-v1", "status": "resolved-in-test-authoring", "evidence": "tests/qc/current-batch-qc.test.mjs:45-69; tests/uat/three-dashboard.uat.test.mjs:64-75"}
+  ],
+  "limitations": [
+    "Exact authorized preview URL/asset digest, deployed tenant permissions, and browser viewport/RTL/LTR screenshots are not supplied in test-authoring; final preview review remains controller-owned.",
+    "No source, site, shared artifact, other role folder, Git, provider, deployment, production, or lifecycle state was changed."
+  ]
+}

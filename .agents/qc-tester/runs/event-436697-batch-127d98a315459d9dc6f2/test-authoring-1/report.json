@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "outcome": "blocked",
+  "summary": "Complete deterministic local gates pass: site 74/74, QC 66/66, UAT 43/43, controller host fixture 2/2, and local browser smoke 6/6, all with zero skips. Exact controller-published preview identity was not supplied, so final preview browser and release-readiness verification remains blocked and deferred to preview-review.",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "roles": [{
+    "role": "qc-tester",
+    "verdict": "blocked",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      ".agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-1/evidence.md",
+      ".agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-1/report.md",
+      ".agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-1/browser-qc.mjs"
+    ]
+  }],
+  "findings": [{
+    "fingerprint": "qc-preview-identity-unavailable-cycle2",
+    "role": "qc-tester",
+    "title": "Required exact-preview browser verification unavailable",
+    "severity": "high",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-504", "T-505"],
+    "evidence": "All four deterministic commands and the local six-cell browser smoke pass, but no controller-supplied exact preview URL, candidate/head binding, runtime stamp, or capture timestamp was available.",
+    "reproduction": "Run the four exact commands recorded in evidence.md, then provide the new controller preview identity and rerun browser checks at 320×844, 390×844, and 1440×900 in RTL/LTR against that exact preview."
+  }]
+}

@@ -1,0 +1,522 @@
+TAP version 13
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# Subtest: UAT traceability covers every current structure task T-501 through T-505
+ok 1 - UAT traceability covers every current structure task T-501 through T-505
+  ---
+  duration_ms: 37.6761
+  ...
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# Subtest: UAT-201 authenticated entry loads one coherent three-report snapshot
+ok 2 - UAT-201 authenticated entry loads one coherent three-report snapshot
+  ---
+  duration_ms: 36.9783
+  ...
+# Subtest: UAT-204 exact semantics distinguish validated zero, separate units, raw dates, and unavailable classification
+ok 3 - UAT-204 exact semantics distinguish validated zero, separate units, raw dates, and unavailable classification
+  ---
+  duration_ms: 1.1075
+  ...
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'http://localhost:5500',
+#   allowedOrigins: [ 'https://localhost:5500' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'http://localhost:5500' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Failed to parse host message payload
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# Subtest: UAT-202 analytical period requests remain distinct from current snapshot requests
+ok 4 - UAT-202 analytical period requests remain distinct from current snapshot requests
+  ---
+  duration_ms: 3.6093
+  ...
+# Subtest: UAT-205 superseded slow responses cannot replace generation ten
+ok 5 - UAT-205 superseded slow responses cannot replace generation ten
+  ---
+  duration_ms: 0.9937
+  ...
+# Subtest: UAT-205 malformed, permission, and invalid JSON failures stay explicit without fabricated metrics
+ok 6 - UAT-205 malformed, permission, and invalid JSON failures stay explicit without fabricated metrics
+  ---
+  duration_ms: 3.4164
+  ...
+# Subtest: UAT-208 trust boundary supports revocation, late-result denial, and fresh synthetic re-entry
+ok 7 - UAT-208 trust boundary supports revocation, late-result denial, and fresh synthetic re-entry
+  ---
+  duration_ms: 2.301
+  ...
+# Subtest: UAT-205 failed refresh retains the complete last-good snapshot
+ok 8 - UAT-205 failed refresh retains the complete last-good snapshot
+  ---
+  duration_ms: 0.3611
+  ...
+# Subtest: UAT-205/UAT-208 HTTP 500 and 401 refreshes retain last-good data and timestamp
+ok 9 - UAT-205/UAT-208 HTTP 500 and 401 refreshes retain last-good data and timestamp
+  ---
+  duration_ms: 0.8326
+  ...
+# Subtest: UAT-208 a 401 terminally denies the rejected synthetic generation
+ok 10 - UAT-208 a 401 terminally denies the rejected synthetic generation
+  ---
+  duration_ms: 3.568
+  ...
+# Subtest: UAT-206 permit host chain uses exact unfiltered navigation and is structurally busy-locked
+ok 11 - UAT-206 permit host chain uses exact unfiltered navigation and is structurally busy-locked
+  ---
+  duration_ms: 4.4742
+  ...
+# Subtest: UAT-209 host navigation failure path preserves data and clears busy state by contract
+ok 12 - UAT-209 host navigation failure path preserves data and clears busy state by contract
+  ---
+  duration_ms: 1.3739
+  ...
+# UAT_PERFORMANCE [{"rows":0,"decodedBytes":27,"durationMs":0.005,"unique":0},{"rows":1,"decodedBytes":127,"durationMs":0.018,"unique":1},{"rows":1000,"decodedBytes":103422,"durationMs":3.576,"unique":1000},{"rows":10000,"decodedBytes":1043924,"durationMs":29.384,"unique":10000}]
+# Subtest: UAT-207 responsive bidi and accessible snapshot shell contracts are present
+ok 13 - UAT-207 responsive bidi and accessible snapshot shell contracts are present
+  ---
+  duration_ms: 1.9734
+  ...
+# Subtest: UAT-204 strict contracts and representative volumes remain within mapper budget
+ok 14 - UAT-204 strict contracts and representative volumes remain within mapper budget
+  ---
+  duration_ms: 83.8956
+  ...
+# Subtest: UAT-203 and UAT-210 delivery is enabled, CSP-safe, locally pinned, and synthetic
+ok 15 - UAT-203 and UAT-210 delivery is enabled, CSP-safe, locally pinned, and synthetic
+  ---
+  duration_ms: 5.0159
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: UAT-501/503/505: current dashboard enters through the native permit contract
+ok 16 - UAT-501/503/505: current dashboard enters through the native permit contract
+  ---
+  duration_ms: 69.1142
+  ...
+# Subtest: UAT-503: keyed omitted values are zero, while missing or malformed series stays unavailable
+ok 17 - UAT-503: keyed omitted values are zero, while missing or malformed series stays unavailable
+  ---
+  duration_ms: 0.6367
+  ...
+# Subtest: UAT-501/503/504: native 401/403 and revocation stop subsequent data effects
+ok 18 - UAT-501/503/504: native 401/403 and revocation stop subsequent data effects
+  ---
+  duration_ms: 1.7198
+  ...
+# Subtest: UAT-502/504/505: refresh generations retain last-good data and reject stale work
+ok 19 - UAT-502/504/505: refresh generations retain last-good data and reject stale work
+  ---
+  duration_ms: 0.6085
+  ...
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# Subtest: UAT-301 through UAT-305 trace every revision-12 task
+ok 20 - UAT-301 through UAT-305 trace every revision-12 task
+  ---
+  duration_ms: 2.2348
+  ...
+# Subtest: UAT-301 accepts inclusive boundary, leap-day, one-day, and cross-year ranges
+ok 21 - UAT-301 accepts inclusive boundary, leap-day, one-day, and cross-year ranges
+  ---
+  duration_ms: 32.2279
+  ...
+# Subtest: UAT-302 empty discovery seeds a usable default and an Apply loads exactly four identical bodies
+ok 22 - UAT-302 empty discovery seeds a usable default and an Apply loads exactly four identical bodies
+  ---
+  duration_ms: 2.775
+  ...
+# Subtest: UAT-303 HTTP-200 decimal strings normalize end-to-end while unsafe forms fail closed
+ok 23 - UAT-303 HTTP-200 decimal strings normalize end-to-end while unsafe forms fail closed
+  ---
+  duration_ms: 1.434
+  ...
+# Subtest: UAT-304 source preserves analytics/snapshot isolation, enabled live calls, and exact Navigate
+ok 24 - UAT-304 source preserves analytics/snapshot isolation, enabled live calls, and exact Navigate
+  ---
+  duration_ms: 10.9917
+  ...
+# Subtest: UAT-305 release footer is singular, external to main, packaged unchanged, and network independent
+ok 25 - UAT-305 release footer is singular, external to main, packaged unchanged, and network independent
+  ---
+  duration_ms: 18.7324
+  ...
+# Subtest: UAT-306 cycle-2 remediation fingerprints trace every affected structure task
+ok 26 - UAT-306 cycle-2 remediation fingerprints trace every affected structure task
+  ---
+  duration_ms: 2.3501
+  ...
+# Subtest: UAT-307 representative 1,000-row analytical detail stays in bounded ten-item windows
+ok 27 - UAT-307 representative 1,000-row analytical detail stays in bounded ten-item windows
+  ---
+  duration_ms: 1.5615
+  ...
+# Subtest: UAT-308 terminal 401 retains last-good data and admits no retry in the rejected generation
+ok 28 - UAT-308 terminal 401 retains last-good data and admits no retry in the rejected generation
+  ---
+  duration_ms: 38.4692
+  ...
+# Subtest: UAT-309 supplemental 320px RTL footer fix preserves packaged assets and recoverable wrapping
+ok 29 - UAT-309 supplemental 320px RTL footer fix preserves packaged assets and recoverable wrapping
+  ---
+  duration_ms: 3.1002
+  ...
+# Subtest: UAT-401 through UAT-408 trace every shared structure task
+ok 30 - UAT-401 through UAT-408 trace every shared structure task
+  ---
+  duration_ms: 2.3553
+  ...
+# Subtest: UAT-401 keyboard and pointer users receive three isolated semantic dashboard panels
+ok 31 - UAT-401 keyboard and pointer users receive three isolated semantic dashboard panels
+  ---
+  duration_ms: 13.9367
+  ...
+# Subtest: UAT-402 management preserves verified facts and truthfully gates undefined SLA and trend contracts
+ok 32 - UAT-402 management preserves verified facts and truthfully gates undefined SLA and trend contracts
+  ---
+  duration_ms: 2.6308
+  ...
+# Subtest: UAT-403 each equipment breakdown counts the same population including missing values
+ok 33 - UAT-403 each equipment breakdown counts the same population including missing values
+  ---
+  duration_ms: 9.0878
+  ...
+# Subtest: UAT-403 equipment identity conflicts and incomplete populations fail closed with bounded diagnostics
+ok 34 - UAT-403 equipment identity conflicts and incomplete populations fail closed with bounded diagnostics
+  ---
+  duration_ms: 3.7113
+  ...
+# Subtest: UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable
+ok 35 - UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable
+  ---
+  duration_ms: 1.6285
+  ...
+# Subtest: UAT-407 one packaged footer remains visible for loading, error, no-context, and ready content
+ok 36 - UAT-407 one packaged footer remains visible for loading, error, no-context, and ready content
+  ---
+  duration_ms: 3.7924
+  ...
+# Subtest: UAT-407 trusted frozen stamps distinguish preview, production, and malformed metadata
+ok 37 - UAT-407 trusted frozen stamps distinguish preview, production, and malformed metadata
+  ---
+  duration_ms: 7.7081
+  ...
+# Subtest: UAT-405/UAT-406 actual packaged SDK and local harness remain the only host bridge path
+ok 38 - UAT-405/UAT-406 actual packaged SDK and local harness remain the only host bridge path
+  ---
+  duration_ms: 1.7697
+  ...
+# Subtest: UAT-408 configured inventory includes every supported extension and real XState
+ok 39 - UAT-408 configured inventory includes every supported extension and real XState
+  ---
+  duration_ms: 1.5037
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 healthy verification burst shares one live SDK handshake
+ok 40 - UAT-208 healthy verification burst shares one live SDK handshake
+  ---
+  duration_ms: 32.0663
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 silent bridge loss blocks effects until distinct controller re-entry
+ok 41 - UAT-208 silent bridge loss blocks effects until distinct controller re-entry
+  ---
+  duration_ms: 315.4557
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-206 packaged verified SDK reaches the real GuestBridge Navigate path
+ok 42 - UAT-206 packaged verified SDK reaches the real GuestBridge Navigate path
+  ---
+  duration_ms: 5.417
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208/UAT-209 bridge revocation denies old commands and requires fresh SDK generation
+ok 43 - UAT-208/UAT-209 bridge revocation denies old commands and requires fresh SDK generation
+  ---
+  duration_ms: 27.1156
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 fresh bridge re-entry automatically starts all three snapshot routes
+ok 44 - UAT-208 fresh bridge re-entry automatically starts all three snapshot routes
+  ---
+  duration_ms: 42.2801
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot recovery
+ok 45 - UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot recovery
+  ---
+  duration_ms: 25.6413
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-209 reset, pending handshake, command rejection, and disposal emit no unhandled rejection
+ok 46 - UAT-209 reset, pending handshake, command rejection, and disposal emit no unhandled rejection
+  ---
+  duration_ms: 34.1512
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: { fromDate: '2026-01-01T00:00:00', toDate: '2026-01-31T23:59:59' }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 500,
+#   ok: false,
+#   bodyBytes: 80
+# }
+# Subtest: UAT-205 synthetic API error bodies stay out of logs and serialized errors
+ok 47 - UAT-205 synthetic API error bodies stay out of logs and serialized errors
+  ---
+  duration_ms: 8.3073
+  ...
+1..47
+# tests 47
+# suites 0
+# pass 47
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 620.7957

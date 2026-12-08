@@ -1,0 +1,5 @@
+# UAT test-authoring approach — cycle 2
+
+This cycle updates only UAT-owned deterministic tests to retire the obsolete raw equipment-ID expectation and to make the approved behavior explicit: validated equipment type names are user-facing labels; absent validated names use the localized unknown label `סוג ציוד לא זמין`; raw IDs are never accepted as fallback labels. Population counts, invalid/duplicate/conflicting identity validation, inert rendering, authorization isolation, pagination, approval reconciliation, stale/error/re-entry, footer, host lifecycle, and release checks remain in scope.
+
+Inputs are the frozen event/remediation files, shared plan/task board, and accepted cycle-1 role reports. Tests use synthetic postMessage/API fixtures only. No source/site/shared artifacts, other role homes, Git, provider state, tenant token, raw tenant data, deployment, or lifecycle state is changed. Exact preview identity, deployed permissions, and viewport/RTL/LTR browser evidence are unavailable at test-authoring and remain final-review gates.

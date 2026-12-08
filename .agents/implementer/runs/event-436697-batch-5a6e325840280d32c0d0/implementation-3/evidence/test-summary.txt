@@ -1,0 +1,1 @@
+SUMMARY qc=1 uat=1 harness=0

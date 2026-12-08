@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "role": "uat-tester",
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "verdict": "reject",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "counts": {
+    "site": {"passed": 74, "failed": 0, "skipped": 0},
+    "qc": {"passed": 66, "failed": 1, "skipped": 0},
+    "uat": {"passed": 47, "failed": 1, "skipped": 0},
+    "controllerHarness": {"passed": 2, "failed": 0, "skipped": 0},
+    "appPageBrowser": {"passed": 0, "failed": 1, "skipped": 0}
+  },
+  "findingFingerprints": ["uat-local-app-page-category-closure-response-body-cycle2-v1"],
+  "limitations": ["Exact deployed preview URL/SHA is deferred to preview-review.", "The required app-page matrix launched locally but failed on deterministic synthetic category/closure response-body reads."],
+  "files": [
+    "tests/uat/app-page-browser.uat.test.mjs",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/evidence.md",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/inventory-browser.txt",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/site-test.log",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/qc-test.log",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/uat-test.log",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/controller-harness.log",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/test-inventory.txt",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/evidence/browser-matrix/results.json"
+  ],
+  "commands": [
+    "cd /workspace/src/apps/milgam-dashboard/site && timeout 120s npm test",
+    "cd /workspace/src/apps/milgam-dashboard && node --test tests/qc/*.test.js tests/qc/*.test.mjs",
+    "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/*.test.mjs",
+    "cd /workspace/src/apps/milgam-dashboard && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs",
+    "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/app-page-browser.uat.test.mjs"
+  ]
+}

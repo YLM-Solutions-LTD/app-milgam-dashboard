@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "remediation-planning",
+  "cycle": 3,
+  "attempt": 1,
+  "role": "planner",
+  "verdict": "approve_with_findings",
+  "planRevision": 10,
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json",
+    "/workspace/.simplyvibe/input/remediation-cycle-3.json",
+    "/workspace/.simplyvibe/input/pending-actions.json",
+    "/workspace/.simplyvibe/input/event.json",
+    "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+    "/workspace/src/apps/milgam-dashboard/site/api-client.js:59-132",
+    "/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs",
+    "/workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/evidence.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/evidence.md"
+  ],
+  "findings": [
+    {
+      "fingerprint": "qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2",
+      "role": "qc-tester",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-504", "T-505"],
+      "status": "addressed_in_plan_pending_implementation_and_qc_rerun",
+      "resolution": "Exact non-empty application/json category and closure fixtures, route/body/header/body-byte/JSON-shape assertions, five negative response classes, and an 18-cell zero-error ready gate are specified."
+    },
+    {
+      "fingerprint": "uat-local-app-page-category-closure-response-body-cycle2-v1",
+      "role": "uat-tester",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-504", "T-505"],
+      "status": "addressed_in_plan_pending_implementation_and_uat_rerun",
+      "resolution": "UAT-owned route fixtures mirror the category/closure Items envelopes and assert non-empty bodies plus truthful negative states without real tenant traffic."
+    },
+    {
+      "fingerprint": "qc-preview-identity-unavailable-cycle2",
+      "role": "qc-tester",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-505"],
+      "status": "deferred_to_preview_review",
+      "resolution": "No future preview identity was invented; exact URL, candidate/head, binding, runtime/asset stamp, and timestamp remain required before preview assertions and final release readiness."
+    }
+  ],
+  "execution": {
+    "performed": false,
+    "reason": "Planning-only stage; no application or test implementation, test execution, preview verification, deployment, merge, provider/lifecycle call, or action completion was performed.",
+    "taskBoardValidation": "pass"
+  },
+  "readiness": "implementation-ready plan; app fixes and complete local evidence remain pending, and exact preview identity remains a later gate"
+}
