@@ -1,0 +1,1751 @@
+{
+  "preview": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+  "head": "6b804cdc7ec357f59b3cefa666f0e66d6882064c",
+  "cells": [
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 320,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 29,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 274
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "expectedClean": true,
+      "expectedError": false,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 390,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 29,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 274
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "expectedClean": true,
+      "expectedError": false,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 1440,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 29,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 274
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "expectedClean": true,
+      "expectedError": false,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 320,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 29,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 274
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "expectedClean": true,
+      "expectedError": false,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 390,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 29,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 274
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "expectedClean": true,
+      "expectedError": false,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 1440,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 29,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 274
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "expectedClean": true,
+      "expectedError": false,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 25,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.api] Request aborted {dataset: MilgamDashboardByMonth}"
+      ],
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "expectedClean": false,
+      "expectedError": true,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 25,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.api] Request aborted {dataset: MilgamDashboardByMonth}"
+      ],
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "expectedClean": false,
+      "expectedError": true,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 25,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.api] Request aborted {dataset: MilgamDashboardByMonth}"
+      ],
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "expectedClean": false,
+      "expectedError": true,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 25,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.api] Request aborted {dataset: MilgamDashboardByMonth}"
+      ],
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "expectedClean": false,
+      "expectedError": true,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 25,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.api] Request aborted {dataset: MilgamDashboardByMonth}"
+      ],
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "expectedClean": false,
+      "expectedError": true,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 25,
+      "statuses": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": 34
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "consoleWarnings": [
+        "[milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "[milgam-dashboard.api] Request aborted {dataset: MilgamDashboardByMonth}"
+      ],
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "expectedClean": false,
+      "expectedError": true,
+      "expectedNoContext": false
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 320,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 20,
+      "statuses": [],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.app] Verified host handshake failed {code: HOST_UNAVAILABLE}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 114.0625,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 95.34375,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 262,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 262,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "expectedClean": false,
+      "expectedError": false,
+      "expectedNoContext": true
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 390,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 20,
+      "statuses": [],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.app] Verified host handshake failed {code: HOST_UNAVAILABLE}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 140.5,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 118.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 332,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 332,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "expectedClean": false,
+      "expectedError": false,
+      "expectedNoContext": true
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 1440,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 20,
+      "statuses": [],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.app] Verified host handshake failed {code: HOST_UNAVAILABLE}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 148.890625,
+          "h": 44
+        },
+        {
+          "text": "הנהלה",
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 459.078125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 106.453125,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 113.453125,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "expectedClean": false,
+      "expectedError": false,
+      "expectedNoContext": true
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 320,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 20,
+      "statuses": [],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.app] Verified host handshake failed {code: HOST_UNAVAILABLE}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 114.0625,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 95.34375,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 262,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 262,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "expectedClean": false,
+      "expectedError": false,
+      "expectedNoContext": true
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 390,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 20,
+      "statuses": [],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.app] Verified host handshake failed {code: HOST_UNAVAILABLE}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 140.5,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 118.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 332,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 332,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "expectedClean": false,
+      "expectedError": false,
+      "expectedNoContext": true
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 1440,
+      "footerMeta": {
+        "version": "6b804cdc7ec3",
+        "updated": "2026-12-08T19:35:48.000Z",
+        "released": "",
+        "environment": "preview"
+      },
+      "requests": 20,
+      "statuses": [],
+      "consoleErrors": [],
+      "consoleWarnings": [
+        "[milgam-dashboard.app] Verified host handshake failed {code: HOST_UNAVAILABLE}"
+      ],
+      "failed": [],
+      "overflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "dom": 79
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "w": 148.890625,
+          "h": 44
+        },
+        {
+          "text": "הנהלה",
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "w": 459.078125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "w": 106.453125,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "w": 113.453125,
+          "h": 44
+        }
+      ],
+      "touchTargetViolations": [],
+      "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "expectedClean": false,
+      "expectedError": false,
+      "expectedNoContext": true
+    }
+  ]
+}

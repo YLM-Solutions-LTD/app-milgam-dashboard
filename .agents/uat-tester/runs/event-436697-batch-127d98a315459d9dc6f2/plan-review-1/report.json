@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "outcome": "approved",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "includeDescription": false,
+  "roles": [
+    {
+      "role": "uat-tester",
+      "verdict": "approve",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "evidence": [
+        ".agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/approach.md",
+        ".agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/cases.md",
+        ".agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/evidence/input-review.md"
+      ]
+    }
+  ],
+  "summary": "The shared recovery plan supports complete task-traceable UAT for T-501 through T-505, including cross-task entry/data/lifecycle/recovery workflows, equipment and permit contract boundaries, RTL/LTR responsive accessibility, and the mandatory truthful Version/Last update/Release date footer in every state. Exact preview identity and all browser execution remain deferred to preview review as specified; no implementation, suite pass, preview, deployment, readiness, or release claim is made.",
+  "findings": []
+}

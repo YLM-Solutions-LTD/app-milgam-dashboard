@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "planning",
+  "cycle": 1,
+  "attempt": 1,
+  "role": "planner",
+  "verdict": "approve_with_findings",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/runs/event-436697-batch-5a6e325840280d32c0d0/planning-1/report.md"
+  ],
+  "findings": [
+    {"fingerprint":"uat-403-equipment-breakdown-raw-id-expectation-v1","severity":"high","taskIds":["T-502","T-505"],"status":"carried"},
+    {"fingerprint":"qc-403-equipment-id-detail-assertion-v1","severity":"high","taskIds":["T-502","T-505"],"status":"carried"},
+    {"fingerprint":"milgam-implementer-verified-sdk-bootstrap-gap-v1","severity":"high","taskIds":["T-501","T-504","T-505"],"status":"carried"},
+    {"fingerprint":"milgam-implementer-contract-gates-equipment-approval-v1","severity":"high","taskIds":["T-502","T-503","T-505"],"status":"carried"},
+    {"fingerprint":"obsolete-legacy-permit-transport-assertions-cycle2","severity":"medium","taskIds":["T-501","T-503","T-505"],"status":"superseded-contract-reconciliation"},
+    {"fingerprint":"uat-site-current-permits-obsolete-fixture-cycle2","severity":"high","taskIds":["T-501","T-503","T-505"],"status":"superseded-contract-reconciliation"},
+    {"fingerprint":"qc-app-rendered-browser-matrix-unavailable-local-v1","severity":"high","taskIds":["T-504","T-505"],"status":"carried"},
+    {"fingerprint":"performance-plan-equipment-approval-performance-budgets-undefined-v1","severity":"medium","taskIds":["T-501","T-502","T-503","T-504","T-505"],"status":"carried"},
+    {"fingerprint":"qc-preview-identity-unavailable-cycle2","severity":"high","taskIds":["T-501","T-505"],"status":"deferred-to-final-preview-review"},
+    {"fingerprint":"qc-preview-identity-unavailable-event436697-v2","severity":"high","taskIds":["T-501","T-505"],"status":"carried"}
+  ],
+  "execution": {"performed": false, "reason":"Planning-only stage; no source/tests were implemented or run and no preview/lifecycle/provider operation was performed.", "taskBoardValidation":"pass"},
+  "readiness":"plan-only; not implementation-ready or release-ready without later role evidence and gate results"
+}

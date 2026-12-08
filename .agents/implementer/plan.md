@@ -1,30 +1,20 @@
-# Implementation cycle 1 plan
+# Implementation plan — event-436697-batch-5a6e325840280d32c0d0
 
-Batch: `event-436697-batch-2ddf94e23c187e33fada`; implementation cycle 1; process attempt 1.
+Frozen actions, in order: `583618`, `584366`, `584470`, `584539`, `584565`.
 
-1. Read every shared task, frozen action, accepted role report, and controller harness instruction; map each approved structure task to current browser source.
-2. Implement the approved baseline and requested changes only in `site/`, preserving the verified SDK, host-token API boundary, strict CSP, all-state packaged release footer, RTL/LTR accessibility, and browser-only architecture.
-3. Add or update deterministic tests for each changed contract without touching controller-owned tests or shared artifacts.
-4. Discover all configured test roots and every applicable `.js`, `.mjs`, and `.cjs` test/spec file before running bounded, sequential suites and the actual SDK/GuestBridge harness with locally intercepted traffic.
-5. Record exact commands, outcomes, stable findings, task/action traceability, and honest deferred exact-preview/deployed-host checks in the current run folder.
+Tasks: T-501 through T-505.
 
-# Prior implementation cycle 2 plan
+1. Reconcile the frozen revision-9 board and cycle-2 fingerprints, keeping POST `{}` for current events/equipment, native permit GET, exact `https://milgam.ylm.co.il`, and `#/Permits/Dashboard` static.
+2. Audit and, where needed, patch only `site/` so the packaged real `SimplyVibeClient` is the sole host transport, host context/API validation is fail-closed, native permit mapping is strict and reconciled, equipment names never leak raw IDs, and stale/terminal lifecycle guards remain generation-safe.
+3. Preserve the packaged release-footer assets and ensure all states expose Version/Last update/Release date from trusted stamped metadata only; preview values remain Preview/Not released and malformed metadata remains Unavailable.
+4. Rediscover every supported test/spec extension, inspect suite artifact overrides, run the four exact commands sequentially with fresh evidence/artifact directories and bounded one-worker browser settings, then run the required Playwright probes and real controller harness.
+5. Create a local app-page Playwright matrix using the packaged site and real SDK/GuestBridge with synthetic intercepted host/API traffic if bindable; record exact launch/bind failures if not. Report obsolete app-root assertions/replacements, exact findings dispositions, deferred preview identity, performance maxima, and no deployment/tenant verification.
+# Implementation plan — event-436697-batch-5a6e325840280d32c0d0 / cycle 3 / attempt 1
 
-Batch: `event-436697-batch-b48436fc6cafd492b70f`; shared revision 13; frozen action `570021`.
+Scope: implement the controller-approved T-501–T-505 work in browser-only `site/` files. Shared/controller inputs and other role homes remain read-only. Frozen action order is `[583618, 584366, 584470, 584539, 584565]`; handled actions exclude `584566`.
 
-1. Preserve T-301 inclusive range behavior and all established SDK, API, CSP, snapshot-enabled, and release-metadata trust boundaries.
-2. For T-302, replace eager per-row analytical markup with deterministic accessible bounded pages whose totals use complete data, whose navigation makes no request, and whose ready DOM remains bounded.
-3. For T-303, persist 401/403/revocation as terminal for the current verified snapshot generation, retain last-good facts, disable refresh/retry, and allow recovery only through a distinct verified host re-entry.
-4. For T-305, correct 320px RTL containment in app-owned CSS without changing packaged release-footer assets or inventing metadata.
-5. For T-304, add focused regression coverage, rediscover all JS/MJS/CJS test/spec files, run the exact complete site/QC/UAT/harness commands, and record honest local evidence and deferred exact-preview/deployed-host checks.
-
-Edits are restricted to `site/` and this implementer home. No tenant/provider/lifecycle/deployment/Git operation is authorized.
-# Implementation cycle 1, process attempt 2 (event-436697-batch-2ddf94e23c187e33fada)
-
-- Preserve the completed revision-20 browser-only implementation under `site/`; reassess rather than duplicate it.
-- T-401: verify the semantic three-dashboard shell, keyboard behavior, isolated states, and zero-effect gated states.
-- T-402–T-404: retain verified existing facts and Navigate behavior; keep metrics without approved definitions/contracts truthfully unavailable rather than treating those planned gates as an implementation-stage blocker.
-- T-405: verify the actual packaged SDK, host/API trust boundary, CSP, lifecycle, inert rendering, and locally intercepted fixture behavior.
-- T-406: verify the single byte-identical packaged footer remains visible and truthfully unstamped in every source state.
-- T-407: rediscover the complete configured JS/MJS/CJS/spec inventory and run all four configured suites sequentially with 120-second bounds.
-- Report `ready` only for independent testing, with exact-preview and deployed tenant/host verification explicitly deferred and unclaimed. Acknowledge frozen action `583499` exactly once and preserve task IDs `T-401` through `T-407`.
+1. Reconcile the current source with the cycle-3 findings and task board. Preserve the exact trusted origin `https://milgam.ylm.co.il`, native navigation `#/Permits/Dashboard`, native GET `/api/EventStatistics/permitsDashboard`, event/equipment POST `{}` contracts, packaged real SDK/GuestBridge, and release footer.
+2. Trace analytical category and closure requests through the API client, mappers, state machine, and render path. Ensure deterministic non-empty `application/json` Items/TotalCount envelopes are accepted by the app-page fixture path while malformed, empty, schema-invalid, HTTP-error, and aborted responses remain recoverable failures.
+3. Implement only source changes under `site/`, preserving strict host/token/origin checks, generation/revocation guards, RTL/LTR behavior, accessibility, and footer-in-all-states behavior. Do not edit tests/qc, tests/uat, shared fixtures, controller artifacts, or deployment state.
+4. Rediscover all configured test/spec files immediately before execution. Run the exact site, QC, UAT, and controller host-harness commands sequentially with fresh artifact directories, one bounded browser worker where applicable, explicit environment overrides, and guaranteed teardown. Record exact commands and truthful results; no failed/unsupported check is reported as passed.
+5. Produce run evidence and a structured role report mapping T-501–T-505, the three cycle-3 fingerprints, frozen action IDs, changed files, and any deferred preview/performance/tenant findings. Final verdict is advisory only; controller completion/release remains unclaimed.

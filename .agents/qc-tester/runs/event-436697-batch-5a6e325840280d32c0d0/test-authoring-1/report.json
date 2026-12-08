@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "attempt": 2,
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "verdict": "blocked",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "counts": {"pass": 179, "fail": 6, "skip": 0, "unsupported": 1},
+  "suiteResults": {
+    "site": {"pass": 74, "fail": 0, "skip": 0, "unsupported": 0},
+    "qc": {"pass": 66, "fail": 0, "skip": 0, "unsupported": 0},
+    "uat": {"pass": 37, "fail": 6, "skip": 0, "unsupported": 0},
+    "controllerHarness": {"pass": 2, "fail": 0, "skip": 0, "unsupported": 0},
+    "browserStructuralProbe": {"pass": 8, "fail": 0, "skip": 0, "unsupported": 0},
+    "fullAppBrowserMatrix": {"pass": 0, "fail": 0, "skip": 0, "unsupported": 1}
+  },
+  "findings": [
+    {"fingerprint": "uat-native-permit-fixture-legacy-contract-cycle1", "severity": "high", "confidence": "high", "taskIds": ["T-501", "T-503", "T-505"], "status": "blocking"},
+    {"fingerprint": "qc-app-rendered-browser-matrix-unavailable-local-v2", "severity": "high", "confidence": "high", "taskIds": ["T-504", "T-505"], "status": "blocking"}
+  ],
+  "evidence": [
+    "inventory-at-execution.txt",
+    "site-tests-attempt2.tap",
+    "qc-tests-attempt2.tap",
+    "uat-tests-attempt2.tap",
+    "controller-harness-attempt2.tap",
+    "tmp/browser-matrix-attempt2/browser-matrix-attempt2.json",
+    "tmp/browser-matrix-attempt2/*.png"
+  ],
+  "previewBinding": "deferred; no controller-supplied preview URL/SHA/identity"
+}

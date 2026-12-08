@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "outcome": "rejected",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "roles": [{"role":"qc-tester","verdict":"reject","taskIds":["T-501","T-502","T-503","T-504","T-505"],"passCount":66,"failCount":0,"evidence":["tests/qc",".agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/evidence.md"]}],
+  "summary": "Role-owned QC passes 66/66, but the required complete site suite fails 1/74 on an obsolete permit contract assertion, so the complete inventory gate is rejected.",
+  "findings": [{"fingerprint":"qc-site-current-permits-obsolete-contract-cycle2","severity":"high","confidence":"high","taskIds":["T-501","T-503","T-505"],"status":"blocking","evidence":"site/tests/current-snapshot.test.js:19-35 uses /api/EventStatistics/permitsDashboard, GET/undefined, and the old chart envelope; current source uses /api/Entity/MilgamDashboardCurrentPermits/Search, POST {}, and Items/TotalCount.","reproduction":"cd /workspace/src/apps/milgam-dashboard/site && npm test"},{"fingerprint":"qc-preview-identity-unavailable-cycle2","severity":"high","confidence":"high","taskIds":["T-501","T-505"],"status":"deferred-preview-review","evidence":"Controller has not published the exact preview identity in this pre-publication stage.","reproduction":"Bind exact-preview checks to the controller-supplied URL/SHA during preview-review."}]
+}

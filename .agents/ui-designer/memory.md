@@ -1,5 +1,50 @@
 # UI designer memory
 
+## Active run — event-436697-batch-5a6e325840280d32c0d0, preview-review-3, cycle 3, attempt 2
+
+- Exact preview/head: `https://653a70f2.app-milgam-dashboard.pages.dev` / `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; handled actions `[583618, 584366, 584470, 584539, 584565]`.
+- Fresh exact-preview HTML identity and footer metadata were verified; representative fresh ready/error/no-context screenshots are in the current run evidence. Full same-head matrix evidence remains in the prior attempt artifacts in the same run folder.
+- Outcome: `approve`; no stable UI finding. Cycle-3 analytical response-body fingerprints are addressed by non-empty JSON `Items` envelopes and ready rendering; exact-preview identity is bound for this review only.
+- Writes remain confined to this role home/current run. No site, tests, shared files, Git, provider, lifecycle, deployment, or SimplyLog state was changed or invoked.
+
+## Active run — event-436697-batch-5a6e325840280d32c0d0, preview-review-3, cycle 3, attempt 1
+
+- Exact preview `https://653a70f2.app-milgam-dashboard.pages.dev`; supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; frozen handled actions `[583618, 584366, 584470, 584539, 584565]`; `includeDescription=false`.
+- Read-only UI review across `T-501`–`T-505` used the real controller GuestBridge, synthetic postMessage context, and locally intercepted non-tenant API fixtures. Browser artifacts were created under fresh `/tmp/milgam-ui-review-3/`; durable evidence is in the current run directory.
+- Outcome: `approve`; no stable UI finding. Ready, loading, recoverable-error, and no-context states each had exactly one truthful in-flow footer. RTL/LTR and 320×844, 390×844, 1440×900 checks had no horizontal overflow; visible focus and one synthetic Navigate to `#/Permits/Dashboard` passed.
+- Cycle-3 analytical response-body fingerprints did not reproduce with non-empty `application/json` category/closure envelopes. Preview identity was supplied and matched the footer short head for this review.
+- Fresh ImageGen evidence: current-run `evidence/imagegen-reference.png`, SHA-256 `33bcf50356d1cfb755db8055a2955cc81c3156e43d12dd5b5f1b979f3014f3fa`.
+
+## Active run — event-436697-batch-5a6e325840280d32c0d0, plan-review-1, cycle 1
+
+- Scope: read-only UI, interaction, accessibility, responsive RTL/LTR, state, and release-footer review of every shared task `T-501` through `T-505`.
+- Frozen action acknowledgement is exactly `[583618, 584366, 584470, 584539, 584565]`; `includeDescription=false`; event-only `584566` is excluded.
+- Writes are confined to this memory file and `runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/`; shared plan/tasks, site, other role homes, Git, CI, providers, deployment, and lifecycle state remain untouched.
+- Baseline: SimplyLog design system v1 with `#1e6bd6`, Arial/sans-serif, named weights, WCAG AA contrast, visible focus, RTL/LTR parity, and responsive coverage at 320×844, 390×844, and 1440×900.
+- Required footer contract: exactly one semantic in-flow footer in every state, including loading, error, and no-context; show trusted `Version`, `Last update`, and `Release date`; preview is `Preview` / `Not released`; malformed or missing metadata is `Unavailable`; runtime clocks, API dates, and user input cannot populate it.
+- Plan review outcome expected: `approve_with_findings`; the carried performance-budget fingerprint remains unresolved because the board requests performance measurements but does not register numeric maxima. Exact preview identity is correctly deferred to preview review and is not a plan-stage UI defect.
+
+## Active run — event-436697-batch-127d98a315459d9dc6f2, plan-review-1, cycle 1, attempt 1
+
+- Scope: read-only UI/interaction/accessibility/responsive RTL-LTR review of structure tasks `T-501` through `T-505`.
+- Frozen action acknowledgement is exactly `[583618, 584366, 584470, 584539]`; `includeDescription=false`. Every ID must be acknowledged once.
+- Writes are confined to this memory file and `runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/`; shared inputs, site, other role homes, Git, provider state, deployment, and lifecycle APIs remain untouched.
+- Baseline: SimplyLog design system v1 with truthful footer in every app state: Version, Last update, Release date; previews say not released; missing or unsupported metadata is `Unavailable`.
+- Review covers RTL/LTR, responsive containment, keyboard/focus, WCAG AA, loading/error/no-context/empty/validation/success/stale/ready states, footer flow, and task traceability.
+- Fresh ImageGen design evidence is required outside runtime source when available; generated pixels are illustrative and written requirements remain normative.
+- Outcome: `approve` at plan level for `T-501`–`T-505`; no UI finding. Fresh ImageGen evidence is in `runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/evidence-responsive-rtl-ltr-footer.png` with SHA-256 `1a80787520d08b05315d52fe96fa42952e345625202f057f405b3776a3e4b348`.
+
+## Active run — event-436697-batch-d517e4129efdb890efee, plan-review-1, cycle 1, attempt 1
+
+- Scope: read-only UI/interaction/accessibility/responsive RTL-LTR/release-footer review of structure tasks `T-501` through `T-505`.
+- Frozen action acknowledgement is exactly `[583618, 584366, 584470]`; `includeDescription=false`. Action 584366 is a duplicate reference and adds no UI scope.
+- Writes are confined to this memory file and `runs/event-436697-batch-d517e4129efdb890efee/plan-review-1/`; shared inputs, site, other role homes, Git, provider state, deployment, and lifecycle APIs remain untouched.
+- Baseline: SimplyLog design system v1 (`#1e6bd6`, Arial/sans-serif, named weights), with normal vertical document flow, no page-level horizontal overflow, WCAG AA contrast, visible focus, RTL/LTR parity, and 320x844 / 390x844 / 1440x900 coverage.
+- The plan requires independent loading, no-context, empty, stale, recoverable-error, terminal-authorization, and ready states plus a single in-flow footer in every state: Version, Last update, Release date; preview `Preview`/`Not released`; missing/malformed metadata `Unavailable`.
+- Fresh ImageGen evidence is required outside runtime source. No implementation, test execution, release-readiness claim, provider call, deployment, or controller-completion claim is made.
+- Outcome: `approve` at plan level for `T-501`–`T-505`; no stable UI finding. Exact-preview evidence remains a future controller-owned limitation, and the plan explicitly requires truthful unavailable reporting when it is absent.
+- Fresh ImageGen evidence SHA-256: `cbbe3cfa5b76bdde9c84cc0f021fac2287f9a15fac16e05fc31f94d79fc84b21`.
+
 ## Active run — event-436697-batch-2ddf94e23c187e33fada, plan-review-1
 
 - Stage: plan review cycle 1, process attempt 1; review every current structure-based task from the shared board through the UI-design role.

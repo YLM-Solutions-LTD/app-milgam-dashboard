@@ -148,8 +148,9 @@ export function createDashboardMachine(XState, dependencies = {}) {
         error: recoverableErrorState
       },
       on: {
-        HOST_CONTEXT_RECEIVED: {
+      HOST_CONTEXT_RECEIVED: {
           target: "loadingPeriods",
+          cond: "isNewRuntime",
           actions: "storeRuntime"
         },
         HOST_CONTEXT_REVOKED: {
@@ -203,6 +204,9 @@ export function createDashboardMachine(XState, dependencies = {}) {
       },
       guards: {
         hasNoRuntime: (context) => context.runtime === null,
+        isNewRuntime: (context, event) => context.runtime === null
+          || context.runtime.ApiAddress !== event.context?.ApiAddress
+          || context.runtime.Token?.access_token !== event.context?.Token?.access_token,
         isCurrentRequest: (context, event) => event.requestId === context.requestId,
         isCurrentEmptyDashboardResult: (context, event) => (
           event.requestId === context.requestId && event.result.isEmpty

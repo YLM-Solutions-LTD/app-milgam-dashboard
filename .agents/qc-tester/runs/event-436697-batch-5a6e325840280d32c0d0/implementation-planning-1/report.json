@@ -1,0 +1,28 @@
+{
+  "role": "qc-tester",
+  "verdict": "approve",
+  "stage": "implementation-planning",
+  "cycle": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "executed": false,
+  "previewIdentity": "deferred-unavailable",
+  "evidence": [
+    "approach.md",
+    "cases.md",
+    "evidence.md",
+    "report.md"
+  ],
+  "findings": [
+    {"fingerprint":"obsolete-legacy-permit-transport-assertions-cycle2","severity":"high","confidence":"high","taskIds":["T-501","T-503","T-505"]},
+    {"fingerprint":"qc-403-equipment-id-detail-assertion-v1","severity":"high","confidence":"high","taskIds":["T-502","T-505"]},
+    {"fingerprint":"milgam-implementer-verified-sdk-bootstrap-gap-v1","severity":"high","confidence":"high","taskIds":["T-501","T-504","T-505"]},
+    {"fingerprint":"milgam-implementer-contract-gates-equipment-approval-v1","severity":"high","confidence":"high","taskIds":["T-502","T-503","T-505"]},
+    {"fingerprint":"performance-plan-equipment-approval-performance-budgets-undefined-v1","severity":"medium","confidence":"high","taskIds":["T-501","T-502","T-503","T-504","T-505"]},
+    {"fingerprint":"qc-app-rendered-browser-matrix-unavailable-local-v1","severity":"high","confidence":"high","taskIds":["T-504","T-505"]},
+    {"fingerprint":"qc-preview-identity-unavailable-cycle2","severity":"high","confidence":"high","taskIds":["T-501","T-505"],"deferred":true}
+  ]
+}

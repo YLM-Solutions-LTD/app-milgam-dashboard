@@ -1,0 +1,4031 @@
+{
+  "preview": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+  "head": "6b804cdc7ec357f59b3cefa666f0e66d6882064c",
+  "cells": [
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 320,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 19,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/ready-rtl-320.png",
+      "elapsedMs": 3393
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 390,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 19,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/ready-rtl-390.png",
+      "elapsedMs": 3362
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 1440,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 19,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/ready-rtl-1440.png",
+      "elapsedMs": 3357
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 320,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 19,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/ready-ltr-320.png",
+      "elapsedMs": 3358
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 390,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 19,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/ready-ltr-390.png",
+      "elapsedMs": 3353
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 1440,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתי",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "disabled": false,
+          "w": 64,
+          "h": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": false,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 19,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/ready-ltr-1440.png",
+      "elapsedMs": 3352
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": true,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/error-rtl-320.png",
+      "elapsedMs": 3342
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": true,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/error-rtl-390.png",
+      "elapsedMs": 3341
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": true,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/error-rtl-1440.png",
+      "elapsedMs": 3344
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": true,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/error-ltr-320.png",
+      "elapsedMs": 3340
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": true,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/error-ltr-390.png",
+      "elapsedMs": 3333
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 300,
+        "clientWidth": 300
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": true,
+          "w": 106.5,
+          "h": 76.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 88.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 88.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 242,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev%2F",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST"
+        }
+      ],
+      "responses": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bytes": 0
+        }
+      ],
+      "failed": [
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "GET",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "method": "POST",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/error-ltr-1440.png",
+      "elapsedMs": 3357
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 320,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nM\nהדשבורד זמין מתוך SimplyLog\n\nיש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת.\n\nגרסה\n6b804cdc7ec3 (תצ",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 114.0625,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 95.34375,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 262,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 262,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        }
+      ],
+      "responses": [],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/no-context-rtl-320.png",
+      "elapsedMs": 6209
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 390,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nM\nהדשבורד זמין מתוך SimplyLog\n\nיש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת.\n\nגרסה\n6b804cdc7ec3 (תצ",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 140.5,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 118.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 332,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 332,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        }
+      ],
+      "responses": [],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/no-context-rtl-390.png",
+      "elapsedMs": 6209
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 1440,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nM\nהדשבורד זמין מתוך SimplyLog\n\nיש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת.\n\nגרסה\n6b804cdc7ec3 (תצ",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 148.890625,
+          "h": 44
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 459.078125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 106.453125,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 113.453125,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        }
+      ],
+      "responses": [],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/no-context-rtl-1440.png",
+      "elapsedMs": 6277
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 320,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nM\nהדשבורד זמין מתוך SimplyLog\n\nיש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת.\n\nגרסה\n6b804cdc7ec3 (תצ",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 320,
+        "clientWidth": 320
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 114.0625,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 95.328125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 95.34375,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 262,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 262,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        }
+      ],
+      "responses": [],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/no-context-ltr-320.png",
+      "elapsedMs": 6195
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 390,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nM\nהדשבורד זמין מתוך SimplyLog\n\nיש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת.\n\nגרסה\n6b804cdc7ec3 (תצ",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 390,
+        "clientWidth": 390
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 140.5,
+          "h": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 118.671875,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 118.65625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 332,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 332,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        }
+      ],
+      "responses": [],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/no-context-ltr-390.png",
+      "elapsedMs": 6336
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 1440,
+      "initialFooter": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerFields": [
+        {
+          "label": "version",
+          "value": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)"
+        },
+        {
+          "label": "updated",
+          "value": "עדכון אחרון\n8.12.2026, 19:35"
+        },
+        {
+          "label": "released",
+          "value": "תאריך שחרור\nטרם פורסם"
+        }
+      ],
+      "bodySample": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nM\nהדשבורד זמין מתוך SimplyLog\n\nיש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת.\n\nגרסה\n6b804cdc7ec3 (תצ",
+      "footerCount": 1,
+      "overflow": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "disabled": false,
+          "w": 148.890625,
+          "h": 44
+        },
+        {
+          "text": "הנהלה",
+          "disabled": false,
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "ציוד",
+          "disabled": false,
+          "w": 459.078125,
+          "h": 44
+        },
+        {
+          "text": "אישורים",
+          "disabled": false,
+          "w": 459.0625,
+          "h": 44
+        },
+        {
+          "text": "החלת טווח",
+          "disabled": true,
+          "w": 106.453125,
+          "h": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "disabled": true,
+          "w": 113.453125,
+          "h": 44
+        }
+      ],
+      "tabs": [
+        {
+          "name": "הנהלה",
+          "selected": "true"
+        },
+        {
+          "name": "ציוד",
+          "selected": "false"
+        },
+        {
+          "name": "אישורים",
+          "selected": "false"
+        }
+      ],
+      "headings": 6,
+      "requests": [
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/israel-date.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/constants.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/api-client.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/date-range.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-context.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-services.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/pagination.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/data-mappers.js",
+          "method": "GET"
+        },
+        {
+          "url": "https://653a70f2.app-milgam-dashboard.pages.dev/dashboard-data.js",
+          "method": "GET"
+        }
+      ],
+      "responses": [],
+      "failed": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/tmp/milgam-preview-review-3/no-context-ltr-1440.png",
+      "elapsedMs": 6170
+    }
+  ],
+  "errors": [],
+  "fixtureSha256": "d7259039445e95edc275c2a37adb04a22b86c6edb45da857c3fac97fa3de9460",
+  "artifactDir": "/tmp/milgam-preview-review-3"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "implementation-planning",
+  "cycle": 2,
+  "attempt": 1,
+  "role": "implementer",
+  "outcome": "approve_with_findings",
+  "verdict": "approve_with_findings",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "evidence": [
+    "runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-2/approach.md",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-2/evidence.md",
+    ".agents/shared/plan.md",
+    ".agents/shared/tasks.json",
+    "/workspace/.simplyvibe/input/remediation-cycle-2.json",
+    "/workspace/.simplyvibe/input/controller-host-harness/README.md"
+  ],
+  "findings": [
+    {"fingerprint":"uat-403-equipment-breakdown-raw-id-expectation-v1","severity":"high","taskIds":["T-502","T-505"],"status":"future-test-authoring"},
+    {"fingerprint":"qc-403-equipment-id-detail-assertion-v1","severity":"high","taskIds":["T-502","T-505"],"status":"future-cross-suite-alignment"},
+    {"fingerprint":"milgam-implementer-verified-sdk-bootstrap-gap-v1","severity":"high","taskIds":["T-501","T-504","T-505"],"status":"future-implementation-and-harness-verification"},
+    {"fingerprint":"milgam-implementer-contract-gates-equipment-approval-v1","severity":"high","taskIds":["T-502","T-503","T-505"],"status":"future-contract-verification-and-fail-closed-implementation"},
+    {"fingerprint":"performance-plan-equipment-approval-performance-budgets-undefined-v1","alias":"perf:plan:equipment-approval-performance-budgets-undefined:v1","severity":"medium","taskIds":["T-501","T-502","T-503","T-504","T-505"],"status":"future-budget-registration"},
+    {"fingerprint":"qc-preview-identity-unavailable-cycle2","role":"qc-tester","severity":"high","confidence":"high","taskIds":["T-501","T-505"],"status":"deferred_to_final_preview_review","evidence":"No controller-published exact preview URL/identity, candidate binding, runtime/asset identity, or capture timestamp is supplied in frozen inputs; synthetic fixtures cannot substitute.","reproduction":"At final preview review, bind the new candidate identity and rerun the required RTL/LTR viewport matrix; absent or mismatched identity blocks final readiness."}
+  ],
+  "execution": {"performed": false, "reason": "Planning-only stage; no source or tests were edited or run and no preview/lifecycle/provider operation was performed.", "testInventory": {"site": 13, "qc": 7, "uat": 5, "testCjs": 0, "spec": 0}},
+  "readiness": "implementation plan ready; source remediation, local execution, exact preview review, and release gates remain"
+}

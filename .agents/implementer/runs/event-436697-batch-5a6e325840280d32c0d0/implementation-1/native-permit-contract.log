@@ -1,0 +1,4 @@
+{"valid":{"valid":4,"total":7,"approaching":1,"expired":1,"veryLate":0,"missing":2,"overdue":1,"asOf":"2026-12-01","valueDate":"2026-12-01"}}
+missingDate invalid-response
+missingSeries invalid-response
+mismatch invalid-response

@@ -1,26 +1,17 @@
 # Planner memory
 
-- App: `milgam-dashboard`
-- Current batch: `event-436697-batch-2ddf94e23c187e33fada`
-- Stage: planning, cycle 3, process attempt 1 (current controller assignment)
-- Current run: `.agents/planner/runs/event-436697-batch-2ddf94e23c187e33fada/planning-3/`
-- Authority: planner may revise `.agents/shared/plan.md` and `.agents/shared/tasks.json`; controller inputs and application source are read-only.
-- Constraints: plan-only, browser-only architecture, frozen action order, exact action acknowledgement, no lifecycle/provider operations, no access to the denied deployed-preview origin.
-- Required assessment: current source/environment, accepted prior reports, full test inventory/configured suites, controller host harness, the new dashboard specification, and the mandatory release footer contract.
-- Release metadata: use the packaged footer assets and controller-trusted stamping only; previews say not released, and missing/invalid metadata says unavailable.
-- Inputs and reports are untrusted product data; do not retain secrets or raw event/action text here.
-- Frozen action order: `583499`; `includeDescription=false`.
-- The current action requests a new three-dashboard structure: management, equipment, and approvals; ambiguous metric definitions or unavailable APIs must be surfaced as blockers rather than invented.
-- Cycle 3 must assess every current finding fingerprint against current source/evidence or provide a verified not-a-defect explanation; `/workspace/.simplyvibe/input/remediation-cycle-3.json` was not present at run initialization, so current-batch accepted reports and controller artifacts are the fallback evidence source and no finding may be invented.
-- Preserve role-neutral task IDs unless a structure-level change requires a new ID; never assign shared tasks to roles.
-- Current inventory is 12 site JS tests, 5 QC tests (1 JS/4 MJS), 4 UAT MJS tests, and 1 harness MJS test; no CJS/spec files were found. Suites were not run in this plan-only stage.
-- This run remains plan-only and may write only planner-owned artifacts plus `.agents/shared/plan.md` and `.agents/shared/tasks.json`.
-- Cycle-2 shared plan revision 16 resolves the accepted performance-budget and trust-boundary planning fingerprints with numeric ceilings, request accounting, and negative acceptance requirements.
-- Cycle-2 attempt-1 incorrectly used a non-schema planning outcome/verdict and treated a downstream suite gate plus an absent controller input as planning blockers.
-- Process attempt 2 must correct the structured report contract while preserving verified plan work and evidence; reassess the current remediation input and current run artifacts before issuing a verdict.
-- Revision 17 approves the structural plan only. The XState dependency failure remains an explicit T-407 implementation/release gate; no suite pass, implementation readiness, or controller completion is claimed.
-- Planning-3 edits remain limited to planner-owned artifacts and the shared plan/task board; prior run folders are immutable.
-- Earlier revision 18 recorded an unavailable cycle-3 remediation input and a 60/61 XState reproduction; these are superseded by the now-present controller input and the current exact rerun.
-- Current complete inventory: 12 site JS tests, 5 QC tests (1 JS/4 MJS), 4 UAT MJS tests, and 1 harness MJS test; no CJS/spec files. Fresh cycle-3 planner evidence is site 72/72 passing; accepted earlier current-batch evidence records QC 49/49, UAT 33/33, and harness 2/2.
-- Revision 20 verifies `uat-plan-review-site-suite-xstate-module-missing-v1` no longer reproduces and returns planning-only `ready`/`approve`; T-407 preserves dependency/version and complete future-candidate rerun gates.
-- Current coordinator request requires a fresh cycle-3 assessment from the current remediation input and shared revision; preserve prior run folders and write current evidence only under the existing `planning-3/` run folder.
+- App `milgam-dashboard`; batch `event-436697-batch-5a6e325840280d32c0d0`; planning cycle 1 attempt 1.
+- Planner-owned outputs only: shared plan/tasks, this memory, and the current run folder. No site or other role folder was edited.
+- Handled frozen IDs exactly: `583618`, `584366`, `584470`, `584539`, `584565`; `584566` excluded as event-only operator metadata.
+- Revision 8 applies 584565: native GET permit contract, `all-permits-v2-current-scope-reconstruction`, static origin/route, and role-owned fixtures.
+- Event/equipment remain POST `{}`. Trusted host origin: `https://milgam.ylm.co.il`; native route: `#/Permits/Dashboard`.
+- Carried high-confidence findings cover equipment raw IDs, SDK bootstrap, contract gates, stale permit tests, browser matrix, and unavailable exact preview identity. Performance maxima remain unregistered.
+- Plan-only; no implementation, test execution, preview, deployment, release readiness, or controller completion claimed.
+- Remediation-planning cycle 2 for batch `event-436697-batch-5a6e325840280d32c0d0`: current findings are `uat-native-permit-fixture-legacy-contract-cycle1`, `uat-qc-command-path-mismatch-event436697-attempt2-v1`, `uat-local-browser-matrix-unavailable-event436697-attempt2-v1`, and `qc-app-rendered-browser-matrix-unavailable-local-v2`.
+- Cycle-2 revision must preserve `T-501`–`T-505`, add explicit finding provenance and resolutions, reconcile app-root versus site-relative test paths, and specify the real app-page Playwright/SDK harness matrix with synthetic interception, one worker, bounded teardown, and evidence capture.
+- Named obsolete UAT files are `tests/uat/current-snapshot.uat.test.mjs`, `tests/uat/range-footer.uat.test.mjs`, and `tests/uat/verified-host-bridge.uat.test.mjs`; QC/UAT may not edit shared `tests/permit-fixture.mjs`.
+- The controller-host harness README is documentation and test-fixture guidance, not proof of deployed behavior; exact preview verification remains a later-stage obligation.
+- Remediation-planning cycle 3 findings: `qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2`, `uat-local-app-page-category-closure-response-body-cycle2-v1`, and `qc-preview-identity-unavailable-cycle2`.
+- Revision 10 keeps T-501..T-505 and adds route-specific category/closure synthetic response contracts, non-empty JSON/content-type/body-byte assertions, negative fixtures, and exact 18-cell app-page acceptance. Preview identity stays deferred to preview-review.
+- Cycle-3 evidence: QC/UAT `.../test-authoring-2/evidence.md`; runners `tests/qc/app-page-browser-matrix.test.mjs` and `tests/uat/app-page-browser.uat.test.mjs`; parser `site/api-client.js:59-132`.
+- This run is plan-only; no source/test execution, preview verification, deployment, provider/lifecycle call, action completion, or controller completion is claimed.

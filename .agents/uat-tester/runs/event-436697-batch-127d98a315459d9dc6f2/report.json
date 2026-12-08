@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "outcome": "ready",
+  "summary": "UAT test authoring and deterministic local execution are ready for preview-review. Current UAT traceability uses only T-501 through T-505. Site 74/74, QC 66/66, UAT 43/43, and controller host fixture 2/2 passed with zero failures and zero skips. Exact deployed-preview identity and browser verification are deferred and not claimed.",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "roles": [{
+    "role": "uat-tester",
+    "verdict": "approve",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      "/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-1/evidence.md",
+      "UAT 43/43; site 74/74; QC 66/66; controller host fixture 2/2; 0 failed; 0 skipped",
+      "tests/uat/current-snapshot.uat.test.mjs, tests/uat/range-footer.uat.test.mjs, tests/uat/remediation-cycle-2.uat.test.mjs"
+    ]
+  }],
+  "findings": []
+}

@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Tue, 08 Dec 2026 19:45:54 GMT
+content-type: text/html; charset=utf-8
+content-length: 4862
+access-control-allow-origin: *
+cache-control: public, max-age=0, must-revalidate
+etag: "791c5383b937c329a853b06adf853749"
+content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.ylm.co.il https://mntapi.ylm.co.il https://localhost:5721; frame-ancestors https://mnt.ylm.co.il https://simplylog.ylm.co.il https://milgam.ylm.co.il https://localhost:5500 https://localhost:5721; base-uri 'none'; object-src 'none'; form-action 'none'
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+x-robots-tag: noindex
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nRgRXOOz1djh36cSqhybDQHv%2F5vTMUVpv34jFG2MV9NnkClVjEbxIjKwITxf2J3WwYA6V3THacf1nh4RnG5SgWVTAgMUW5W%2FHsstweonMc7a6ZwRP%2B5%2FRY8xau%2FJwNEf%2Bt9XaJlkJylqyfAcXK%2B3Zf9wJHTlTTeq0XE%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+server: cloudflare
+cf-ray: a66e45e9cd3e917e-FRA
+alt-svc: h3=":443"; ma=86400
+

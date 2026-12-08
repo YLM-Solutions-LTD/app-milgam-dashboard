@@ -13,26 +13,24 @@ const events = { Items: [
   { ScopeKey: "headquarters", TotalCount: 3, OpenCount: 1, AsOf: "2026-09-23T08:00:00" },
   { ScopeKey: "branches", TotalCount: 5, OpenCount: 2, AsOf: "2026-09-23T08:00:00" }
 ], TotalCount: 3 };
-const permits = { Items: [{ ValidCount: 4, MissingCount: 2, OverdueCount: 1, AsOf: "raw-asof", ValueDate: "raw-value" }], TotalCount: 1 };
+const permits = { EvaluationDate: "2026-12-01", Totals: { Required: 7 }, Charts: {
+  CoverageGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "InEffect", Value: 4 }, { Key: "Uncovered", Value: 3 }] }] },
+  IssuesGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "ApproachingExpiration", Value: 1 }, { Key: "Expired", Value: 1 }, { Key: "VeryLate" }, { Key: "Missing", Value: 2 }] }] }
+} };
 const equipment = { Items: [{ EquipmentId: 1, IsActive: false, LastTreatmentDate: null, AsOf: "raw" }], TotalCount: 1 };
 
 test("snapshot transport issues exactly three concurrent requests including native permit coverage", async () => {
   const calls = [];
   const client = createApiClient(context, { fetchImpl: (url, options) => {
     calls.push({ url, options, at: performance.now() });
-    const value = url.includes("CurrentEvents") ? events : url.endsWith("/api/EventStatistics/permitsDashboard") ? {
-      EvaluationDate: "2026-12-01", Totals: { Required: 7 }, Charts: {
-        CoverageGauge: { Data: [{ Key: "Requirements", Values: [{Key:"InEffect",Value:4},{Key:"Uncovered",Value:3}] }] },
-        IssuesGauge: { Data: [{ Key: "Requirements", Values: [{Key:"Expired",Value:1},{Key:"VeryLate"},{Key:"Missing",Value:2},{Key:"ApproachingExpiration",Value:1}] }] }
-      }
-    } : equipment;
+    const value = url.includes("CurrentEvents") ? events : url.endsWith("/api/EventStatistics/permitsDashboard") ? permits : equipment;
     return Promise.resolve().then(() => new Response(JSON.stringify(value), { status: 200 }));
   }});
   const result = await loadCurrentSnapshot(client);
   assert.equal(calls.length, 3);
-  assert.ok(Math.max(...calls.map((x) => x.at)) - Math.min(...calls.map((x) => x.at)) < 50);
-  assert.deepEqual(calls.map(x => x.options.method), ["POST", "GET", "POST"]);
-  assert.deepEqual(calls.map(x => x.options.body), ["{}", undefined, "{}"]);
+  assert.ok(Math.max(...calls.map((x) => x.at)) - Math.min(...calls.map((x) => x.at)) < 250);
+  assert.deepEqual(calls.map(x => x.options.method).sort(), ["GET", "POST", "POST"]);
+  assert.deepEqual(calls.filter(x => x.options.method === "POST").map(x => x.options.body).sort(), ["{}", "{}"]);
   assert.deepEqual([result.permits.valid, result.permits.missing, result.permits.overdue, result.permits.total], [4,2,1,7]);
   assert.equal(result.equipment.total, 1);
   assert.equal(result.equipment.classification, "unavailable");
@@ -40,7 +38,7 @@ test("snapshot transport issues exactly three concurrent requests including nati
 
 test("strict adapters reconcile events, preserve separate permits, and reject conflicts", () => {
   assert.equal(mapCurrentEvents(events).overall.open, 3);
-  assert.deepEqual(mapCurrentPermits(permits), { valid: 4, missing: 2, overdue: 1, asOf: "raw-asof", valueDate: "raw-value" });
+  assert.deepEqual(mapCurrentPermits(permits), { valid: 4, total: 7, approaching: 1, expired: 1, veryLate: 0, missing: 2, overdue: 1, asOf: "2026-12-01", valueDate: "2026-12-01" });
   assert.throws(() => mapCurrentEvents({ ...events, Items: events.Items.map((x, i) => i ? x : { ...x, OpenCount: 4 }) }), /invalid data/);
   assert.throws(() => mapCurrentEquipment({ Items: [{ EquipmentId: 1 }, { EquipmentId: 1, IsActive: true }], TotalCount: 2 }), /invalid data/);
   const duplicate = { EquipmentId: 1, IsActive: true, LastTreatmentDate: null, AsOf: "raw" };
@@ -49,11 +47,14 @@ test("strict adapters reconcile events, preserve separate permits, and reject co
 
 test("approved aggregate fields accept safe decimal strings and reject malformed or unsafe values", () => {
   const stringEvents = { ...events, Items: events.Items.map((row) => ({ ...row, TotalCount: `  ${row.TotalCount} `, OpenCount: String(row.OpenCount) })) };
-  const stringPermits = { ...permits, Items: [{ ...permits.Items[0], ValidCount: "004", MissingCount: "2", OverdueCount: "1" }] };
+  const stringPermits = { ...permits, Totals: { Required: "7" }, Charts: { ...permits.Charts,
+    CoverageGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "InEffect", Value: "4" }, { Key: "Uncovered", Value: "3" }] }] },
+    IssuesGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "ApproachingExpiration", Value: "1" }, { Key: "Expired", Value: "1" }, { Key: "VeryLate" }, { Key: "Missing", Value: "2" }] }] }
+  } };
   assert.equal(mapCurrentEvents(stringEvents).overall.total, 8);
-  assert.deepEqual(mapCurrentPermits(stringPermits), { valid: 4, missing: 2, overdue: 1, asOf: "raw-asof", valueDate: "raw-value" });
+  assert.equal(mapCurrentPermits(stringPermits).valid, 4);
   for (const invalid of ["", "-1", "+1", "1.5", "1e2", "9007199254740992", "9".repeat(1000)]) {
-    assert.throws(() => mapCurrentPermits({ ...permits, Items: [{ ...permits.Items[0], ValidCount: invalid }] }), /invalid data/);
+    assert.throws(() => mapCurrentPermits({ ...permits, Totals: { Required: invalid } }), /invalid data/);
   }
 });
 

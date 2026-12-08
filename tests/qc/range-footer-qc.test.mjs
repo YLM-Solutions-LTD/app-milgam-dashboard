@@ -82,14 +82,14 @@ test("T-303: aggregate decimal strings normalize only for five count fields", ()
     { ScopeKey: "branches", TotalCount: "5", OpenCount: "3", AsOf: "a" }
   ], TotalCount: 3 });
   assert.deepEqual([mappedEvents.overall.total, mappedEvents.overall.open], [9, 4]);
-  assert.deepEqual(mapCurrentPermits({ Items: [{ ValidCount: "7", MissingCount: " 2 ", OverdueCount: "1", AsOf: "a", ValueDate: "v" }], TotalCount: 1 }),
-    { valid: 7, missing: 2, overdue: 1, asOf: "a", valueDate: "v" });
+  assert.deepEqual(mapCurrentPermits({ EvaluationDate: "a", Totals: { Required: 9 }, Charts: { CoverageGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "InEffect", Value: "7" }, { Key: "Uncovered", Value: "2" }] }] }, IssuesGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "ApproachingExpiration", Value: "1" }, { Key: "Expired", Value: "1" }, { Key: "VeryLate" }, { Key: "Missing", Value: "1" }] }] } } }),
+    { valid: 7, total: 9, approaching: 1, expired: 1, veryLate: 0, missing: 1, overdue: 1, asOf: "a", valueDate: "a" });
 });
 
 test("T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts", () => {
   const bad = ["", " ", "+1", "-1", "1.0", "1e2", "9007199254740992", "9".repeat(10_000), null, undefined];
   for (const value of bad) {
-    assert.throws(() => mapCurrentPermits({ Items: [{ ValidCount: value, MissingCount: 0, OverdueCount: 0, AsOf: "a", ValueDate: "v" }], TotalCount: 1 }), /invalid data/i);
+    assert.throws(() => mapCurrentPermits({ EvaluationDate: "a", Totals: { Required: 1 }, Charts: { CoverageGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "InEffect", Value: value }, { Key: "Uncovered", Value: 0 }] }] }, IssuesGauge: { Data: [{ Key: "Requirements", Values: [{ Key: "ApproachingExpiration", Value: 0 }, { Key: "Expired", Value: 0 }, { Key: "VeryLate", Value: 0 }, { Key: "Missing", Value: 1 }] }] } } }), /invalid data/i);
   }
   assert.throws(() => mapCurrentEvents({ Items: [
     { ScopeKey: "overall", TotalCount: "10", OpenCount: "4", AsOf: "a" },

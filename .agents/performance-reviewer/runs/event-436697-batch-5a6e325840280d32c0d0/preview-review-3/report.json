@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 3,
+  "processAttempt": 2,
+  "outcome": "approve_with_findings",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "roles": [{
+    "role": "performance-reviewer",
+    "verdict": "approve_with_findings",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [".agents/performance-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/evidence.md", ".agents/performance-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/preview-results.json", ".agents/performance-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/report.md", ".agents/shared/plan.md", ".agents/shared/tasks.json", "/workspace/.simplyvibe/input/pending-actions.json", "/workspace/.simplyvibe/input/remediation-cycle-3.json", "/workspace/.simplyvibe/input/controller-host-harness/README.md"]
+  }],
+  "findings": [{
+    "fingerprint": "perf:plan:equipment-approval-performance-budgets-undefined:v1",
+    "role": "performance-reviewer",
+    "title": "Performance acceptance budgets and approved high-volume cases remain undefined",
+    "severity": "medium",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": "Shared plan.md:90 and :96 and tasks.json T-504 acceptance criterion at line 120 require request/bytes/concurrency/volume/render/DOM/long-task/lifecycle-burst/footer measurements but register no numeric maxima or approved high-volume cardinalities. Exact-preview evidence is preview-review-3/preview-results.json and evidence.md.",
+    "reproduction": "Inspect the cited plan/task lines; rerun the disposable exact-preview synthetic probe with the supplied head and compare measurements against the absent maxima."
+  }],
+  "summary": "Approve with one carried medium, high-confidence plan finding. Exact supplied preview/head binding passed the 24-cell probe (required 18 plus loading), synthetic positive analytical responses were non-empty, no-context made zero API calls, footer was singular and truthful in ready/loading/error/no-context, and no overflow or long tasks were observed. The two cycle-3 analytical empty-body fingerprints are addressed by positive non-empty bodies and fail-closed behavior was observed for the synthetic error path. Numeric acceptance budgets remain undefined; no new preview-specific performance defect was found."
+}

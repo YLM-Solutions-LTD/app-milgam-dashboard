@@ -1,0 +1,8 @@
+page.waitForFunction: SecurityError: Failed to read a named property 'statusText' from 'Window': Blocked a frame with origin "https://milgam.ylm.co.il" from accessing a cross-origin frame.
+    at predicate (eval at evaluate (:291:30), <anonymous>:7:23)
+    at next (eval at evaluate (:291:30), <anonymous>:29:29)
+    at eval (eval at evaluate (:291:30), <anonymous>:42:9)
+    at UtilityScript.evaluate (<anonymous>:293:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at [stdin]:21:16
+browser_exit=1

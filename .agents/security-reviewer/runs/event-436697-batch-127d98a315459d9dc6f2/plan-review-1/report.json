@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "outcome": "approved",
+  "summary": "Security approves shared plan revision 1 at plan level across T-501 through T-505. The plan contains explicit, testable safeguards for trusted parent/source/origin and approved HTTPS API binding, real SDK/GuestBridge provenance, bearer confinement, direct/rejected-context denial, revocation/session/late-effect isolation, inert untrusted rendering, exact Navigate, CSP, and truthful all-state footer metadata. This does not approve implementation, preview behavior, tenant permissions, deployment, release readiness, or controller completion.",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "includeDescription": false,
+  "roles": [
+    {
+      "role": "security-reviewer",
+      "verdict": "approve",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "evidence": [
+        ".agents/security-reviewer/runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/review-plan.md",
+        ".agents/security-reviewer/runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/evidence/security-coverage.md",
+        ".agents/shared/plan.md (revision 1; SHA-256 57dae041c4b0c3903644f57be19eaf218382c040c2ffbc4d6b76726601795af0)",
+        ".agents/shared/tasks.json (revision 1; SHA-256 02bebb98c1c21c8ac35ac10dc2390e3c457ad730c735cd362dc5b1e73208cc59)",
+        "/workspace/.simplyvibe/input/pending-actions.json (SHA-256 0bb2df5b8693e957df48372b722223ceb17a011d6374826898127abf7a779fe8)",
+        "/workspace/.simplyvibe/input/controller-host-harness/README.md (SHA-256 ad589557487af2ad846453b1975bbfeea833a4c38a85c19f6b112c4ab980aff7)"
+      ]
+    }
+  ],
+  "findings": []
+}

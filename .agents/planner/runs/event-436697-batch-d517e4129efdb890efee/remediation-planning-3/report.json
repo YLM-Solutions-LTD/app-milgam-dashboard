@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-d517e4129efdb890efee",
+  "appName": "milgam-dashboard",
+  "stage": "remediation-planning",
+  "cycle": 3,
+  "outcome": "blocked",
+  "summary": "Planner-only cycle-3 remediation revision 6 preserves the frozen action order and prior task history, adds concrete provenance for the current high/high exact-preview identity finding, and keeps the exact-preview gate unavailable/blocking until controller publication. No URL, preview evidence, readiness claim, source/test change, deployment, or lifecycle transition was made.",
+  "handledActionIds": [583618, 584366, 584470],
+  "roles": [
+    {
+      "role": "planner",
+      "verdict": "approve_with_findings",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "evidence": [
+        ".agents/shared/plan.md:1-20, revision 6 and cycle-3 exact-preview gate",
+        ".agents/shared/plan.md:78-84, plan-level finding provenance and release boundary",
+        ".agents/shared/tasks.json:1-55, schema-shaped board revision 6 and frozen action IDs",
+        "/workspace/.simplyvibe/input/remediation-cycle-3.json:3-15, current finding evidence and reproduction",
+        "/workspace/.simplyvibe/input/pending-actions.json:1, frozen action order and includeDescription=false",
+        "/workspace/.simplyvibe/input/controller-host-harness/README.md:1-18, exact SDK/preview identity and trust-boundary contract",
+        ".agents/implementer/runs/event-436697-batch-d517e4129efdb890efee/implementation-2/report.md:41-48, prior exact-preview identity limitation"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "fingerprint": "qc-preview-identity-unavailable-cycle2",
+      "role": "planner",
+      "title": "Required exact-preview browser verification unavailable",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "evidence": "The current frozen remediation input at /workspace/.simplyvibe/input/remediation-cycle-3.json findings[0] reports synthetic fixture passes but no controller-supplied exact preview identity. The shared plan revision 6 requires URL/identity, binding to commit c807806975335af852890390c985f9fd1e8a3f04, asset/runtime proof, timestamp, and evidence locations before any exact-preview assertion; it explicitly leaves this fingerprint open as unavailable/blocking.",
+      "reproduction": "When the controller publishes an authorized preview, verify its identity and commit/asset binding, then run the required 320x844, 390x844, and 1440x900 RTL/LTR browser matrix across management, equipment, permits, states, footer, accessibility, console/network, disclosure, and overflow. Until publication, record unavailable/blocking only and do not execute or claim readiness."
+    }
+  ]
+}
