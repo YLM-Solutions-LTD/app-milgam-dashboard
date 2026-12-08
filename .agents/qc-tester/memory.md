@@ -1,5 +1,14 @@
 # QC tester memory
 
+## 2026-12-08 — event-436697-batch-5a6e325840280d32c0d0 / preview-review-3 / cycle 3 / attempt 1
+
+- Controller supplied exact review target: `https://653a70f2.app-milgam-dashboard.pages.dev`, PR head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; scope is T-501 through T-505 only.
+- Writes for this run are restricted to `runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/`; app source, tests, shared artifacts, other role homes, Git, provider/lifecycle state, and preview are read-only.
+- Required review is the exact 18-cell matrix (ready, recoverable-error, no-context × RTL/LTR × 320×844, 390×844, 1440×900), with real-SDK/GuestBridge synthetic host/API interception, footer in loading/error/no-context, accessibility, visual, console/network, and performance evidence.
+- Cycle-3 local findings `qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2` and `uat-local-app-page-category-closure-response-body-cycle2-v1` are re-verification targets, not presumed closed. `qc-preview-identity-unavailable-cycle2` is satisfied only by this controller-supplied URL/head binding and fresh evidence.
+- Fresh exact-preview run passed all 18 matrix cells with synthetic intercepted APIs: ready cells were clean, 401 error cells showed visible recovery with unauthorized data actions disabled, and no-context cells made zero API requests. Footer identity `6b804cdc7ec3 (תצוגה מקדימה)` matched the supplied head prefix in all cells; loading/error/no-context footer presence passed.
+- Fresh local suites passed site 74/74, QC 68/68, UAT 49/49, and controller harness 2/2, zero skips. Preview verdict is `approve_with_limitations` for the exact supplied preview only; no release approval or controller completion is claimed. Evidence/report are in `runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/`.
+
 ## 2026-12-08 — event-436697-batch-5a6e325840280d32c0d0 / implementation-planning-3 / cycle 3 / attempt 1
 
 - Planning-only QC scope is T-501 through T-505. Frozen actions are `[583618, 584366, 584470, 584539, 584565]` in exact order; 584566 remains excluded event metadata. No source/tests/shared artifacts/other role homes/external systems were changed.
@@ -345,3 +354,9 @@
 - Before execution, rediscover every `*.test.{js,mjs,cjs}` and `*.spec.{js,mjs,cjs}` file and run the four exact sequential commands with bounded browser probing, one worker, and teardown. Preserve legacy native-permit and unavailable app-page browser fingerprints unless fresh evidence closes them.
 
 - Fresh attempt-1 execution: inventory 13 site JS, 7 QC, 6 UAT, 1 harness; no CJS/spec. Site passed 74/74, QC 66/66, UAT failed 41/47 with six legacy native-permit fixture failures, and real SDK/GuestBridge harness passed 2/2; zero skips. Browser runtime probe passed and local structural evidence remains 8/8, but the required stateful app-page browser matrix is unavailable in the protocol-only harness. Verdict `blocked`; fingerprints preserved as `uat-native-permit-fixture-legacy-contract-cycle1` and `qc-app-rendered-browser-matrix-unavailable-local-v2`. Evidence/report are in the current test-authoring run as `evidence-attempt1.md` and `report-attempt1.md`; preview identity is deferred to preview-review.
+
+# 2026-12-08 — event-436697-batch-5a6e325840280d32c0d0 / preview-review-3 / attempt 2
+
+- Exact controller-supplied preview `https://653a70f2.app-milgam-dashboard.pages.dev/` was bound to supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; live footer prefix `6b804cdc7ec3`, preview environment, update `2026-12-08T19:35:48.000Z`, and unreleased state matched.
+- Fresh Playwright CLI/list run used one worker, the real SDK/GuestBridge host path, synthetic API fixtures, and fresh `/tmp` output. All 18 matrix cells ran. Ready cells had non-empty category/closure bodies and no failed requests, but all six aborted `MilgamDashboardByMonth` during initialization and therefore failed the zero-abort/clean-ready gate. Error and no-context cells behaved as expected.
+- Local suites passed site 74/74, QC 68/68, UAT 49/49, controller harness 2/2. Verdict: `reject` for stable finding `qc-preview-ready-periods-abort-cycle3-attempt2-v1` (high/high, T-504/T-505). The current run report/evidence and `report.json` are under `preview-review-3/`; no source, tests, shared artifacts, deployment, Git, provider, or lifecycle state changed.

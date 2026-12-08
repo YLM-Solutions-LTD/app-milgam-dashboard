@@ -1,5 +1,20 @@
 # UI designer memory
 
+## Active run — event-436697-batch-5a6e325840280d32c0d0, preview-review-3, cycle 3, attempt 2
+
+- Exact preview/head: `https://653a70f2.app-milgam-dashboard.pages.dev` / `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; handled actions `[583618, 584366, 584470, 584539, 584565]`.
+- Fresh exact-preview HTML identity and footer metadata were verified; representative fresh ready/error/no-context screenshots are in the current run evidence. Full same-head matrix evidence remains in the prior attempt artifacts in the same run folder.
+- Outcome: `approve`; no stable UI finding. Cycle-3 analytical response-body fingerprints are addressed by non-empty JSON `Items` envelopes and ready rendering; exact-preview identity is bound for this review only.
+- Writes remain confined to this role home/current run. No site, tests, shared files, Git, provider, lifecycle, deployment, or SimplyLog state was changed or invoked.
+
+## Active run — event-436697-batch-5a6e325840280d32c0d0, preview-review-3, cycle 3, attempt 1
+
+- Exact preview `https://653a70f2.app-milgam-dashboard.pages.dev`; supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; frozen handled actions `[583618, 584366, 584470, 584539, 584565]`; `includeDescription=false`.
+- Read-only UI review across `T-501`–`T-505` used the real controller GuestBridge, synthetic postMessage context, and locally intercepted non-tenant API fixtures. Browser artifacts were created under fresh `/tmp/milgam-ui-review-3/`; durable evidence is in the current run directory.
+- Outcome: `approve`; no stable UI finding. Ready, loading, recoverable-error, and no-context states each had exactly one truthful in-flow footer. RTL/LTR and 320×844, 390×844, 1440×900 checks had no horizontal overflow; visible focus and one synthetic Navigate to `#/Permits/Dashboard` passed.
+- Cycle-3 analytical response-body fingerprints did not reproduce with non-empty `application/json` category/closure envelopes. Preview identity was supplied and matched the footer short head for this review.
+- Fresh ImageGen evidence: current-run `evidence/imagegen-reference.png`, SHA-256 `33bcf50356d1cfb755db8055a2955cc81c3156e43d12dd5b5f1b979f3014f3fa`.
+
 ## Active run — event-436697-batch-5a6e325840280d32c0d0, plan-review-1, cycle 1
 
 - Scope: read-only UI, interaction, accessibility, responsive RTL/LTR, state, and release-footer review of every shared task `T-501` through `T-505`.

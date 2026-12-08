@@ -1,0 +1,836 @@
+{
+  "preview": "https://653a70f2.app-milgam-dashboard.pages.dev",
+  "head": "6b804cdc7ec357f59b3cefa666f0e66d6882064c",
+  "results": {
+    "ready-rtl-1440": {
+      "title": "דשבורד קריאות מילגם",
+      "lang": "he",
+      "dir": "rtl",
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 08/12/2026 10:00\nאירועים בכל התקופות\nכלל האתרים\n1,248 סה״כ · 186 פתוחים\nמטה\n320 סה״כ · 42 פתוחים\nסניפים\n928 סה״כ · 144 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 08/12/2026 21:46\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footer": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerCount": 1,
+      "scrollWidth": 1424,
+      "clientWidth": 1424,
+      "scrollHeight": 1600,
+      "clientHeight": 1600,
+      "active": "<body>\n    <a class=\"skip-link\" href=\"#main-content\">דלגו לתוכן הראשי</a>\n    <header class=\"app-header\">\n      <div class=\"header-inner\">\n        <div class=\"brand-mark\" aria-hidden=\"true\">M</div>\n        <div>\n          <p class=\"eyebrow\">SimplyLog</p>\n          <h1>דשבורד קריאות מילגם</h1>\n      ",
+      "tabs": [
+        {
+          "id": "tab-management",
+          "selected": "true",
+          "text": "הנהלה"
+        },
+        {
+          "id": "tab-equipment",
+          "selected": "false",
+          "text": "ציוד"
+        },
+        {
+          "id": "tab-approvals",
+          "selected": "false",
+          "text": "אישורים"
+        }
+      ],
+      "h2": [
+        "דשבורד קריאות מילגם",
+        "תמונת מצב נוכחית",
+        "דשבורד הנהלה",
+        "חלוקה לפי חטיבות",
+        "בניין מטה מול סניפים",
+        "תמהיל קריאות מטה",
+        "תמהיל קריאות סניפים",
+        "ממוצע ימים לסגירת קריאה – מטה",
+        "ממוצע ימים לסגירת קריאה – סניפים",
+        "דשבורד ציוד",
+        "דשבורד אישורים"
+      ],
+      "permits": [
+        "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+        "חסרים: 2; פתיחת לוח האישורים",
+        "באיחור: 1; פתיחת לוח האישורים",
+        null
+      ],
+      "buttons": [
+        "רענון תמונת מצב",
+        "בתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים",
+        "חסרים\n2\nפתיחת לוח האישורים",
+        "באיחור\n1\nפתיחת לוח האישורים",
+        "הנהלה",
+        "ציוד",
+        "אישורים",
+        "החלת טווח",
+        "רענון נתונים",
+        "פתיחת לוח האישורים"
+      ],
+      "messages": [
+        "info: [milgam-dashboard.app] Bootstrapping mini-app {title: דשבורד קריאות מילגם, userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36, allowedOrigins: Array(5), xstateReady: true}",
+        "info: [milgam-dashboard.app] State transition {state: awaitingHost, hostTimedOut: false, selectedRange: null, hasRuntime: false, requestStage: null}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: awaitingHost, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.app] State machine started",
+        "info: [milgam-dashboard.host-context] Accepted SDK context {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Host context callback invoked {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Locale applied {lang: he, dir: rtl}",
+        "info: [milgam-dashboard.machine] Service started {successType: PERIODS_LOADED, requestId: 1, requestStage: periods}",
+        "info: [milgam-dashboard.app] State transition {state: loadingPeriods, hostTimedOut: false, selectedRange: null, hasRuntime: true, requestStage: periods}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingPeriods, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByMonth, endpoint: /api/Entity/MilgamDashboardByMonth/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByMonth, status: 200, ok: true, bodyBytes: 82}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByMonth, itemCount: 1}",
+        "info: [milgam-dashboard.machine] Service completed {successType: PERIODS_LOADED, requestId: 1}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "info: [milgam-dashboard.machine] Service started {successType: DASHBOARD_LOADED, requestId: 2, requestStage: dashboard}",
+        "info: [milgam-dashboard.app] State transition {state: loadingDashboard, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingDashboard, hasData: false, periods: 1}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByDivision, endpoint: /api/Entity/MilgamDashboardByDivision/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardSummary, endpoint: /api/Entity/MilgamDashboardSummary/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByCategory, endpoint: /api/Entity/MilgamDashboardByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardClosureByCategory, endpoint: /api/Entity/MilgamDashboardClosureByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByDivision, status: 200, ok: true, bodyBytes: 67}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByDivision, itemCount: 1}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardSummary, status: 200, ok: true, bodyBytes: 355}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardSummary, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByCategory, status: 200, ok: true, bodyBytes: 223}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardClosureByCategory, status: 200, ok: true, bodyBytes: 369}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardClosureByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.machine] Service completed {successType: DASHBOARD_LOADED, requestId: 2}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}",
+        "info: [milgam-dashboard.app] State transition {state: ready, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: true, state: ready, hasData: true, periods: 1}"
+      ],
+      "a11y": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status: \"עודכן: 08/12/2026 10:00\"\n    - article:\n      - heading \"אירועים בכל התקופות\" [level=3]\n      - strong: כלל האתרים\n      - text: 1,248 סה״כ · 186 פתוחים\n      - strong: מטה\n      - text: 320 סה״כ · 42 פתוחים\n      - strong: סניפים\n      - text: 928 סה״כ · 144 פתוחים\n    - article:\n      - heading \"אישורים\" [level=3]\n      - 'button \"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"':\n        - text: בתוקף כולל לקראת פקיעה\n        - strong: \"4\"\n        - text: פתיחת לוח האישורים\n      - 'button \"חסרים: 2; פתיחת לוח האישורים\"':\n        - text: חסרים\n        - strong: \"2\"\n        - text: פתיחת לוח האישורים\n      - 'button \"באיחור: 1; פתיחת לוח האישורים\"':\n        - text: באיחור\n        - strong: \"1\"\n        - text: פתיחת לוח האישורים\n      - paragraph: \"נדרשים: 7 · תאריך הערכה: 01/12/2026\"\n    - article:\n      - heading \"ציוד\" [level=3]\n      - paragraph:\n        - strong: \"2\"\n        - text: פריטי ציוד\n      - paragraph:\n        - text: \"סיווג טיפול בתוקף / באיחור:\"\n        - strong: לא זמין\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: 08/12/2026 21:46\"\n    - heading \"חלוקה לפי חטיבות\" [level=2]\n    - figure \"Milgam 8 · 100.0%\":\n      - img \"סה״כ 8; מוצגים 1–1 מתוך 1\"\n      - list:\n        - listitem: Milgam 8 · 100.0%\n    - heading \"בניין מטה מול סניפים\" [level=2]\n    - 'img \"מטה: 3, 37.5%\"':\n      - strong: מטה\n      - text: 37.5%\n    - 'img \"סניפים: 5, 62.5%\"':\n      - strong: סניפים\n      - text: 62.5%\n    - text: \"מטה: 3 · 37.5% סניפים: 5 · 62.5%\"\n    - heading \"תמהיל קריאות מטה\" [level=2]\n    - list \"תמהיל קריאות מטה\":\n      - 'listitem \"כללי: 3\"': כללי 3\n    - heading \"תמהיל קריאות סניפים\" [level=2]\n    - list \"תמהיל קריאות סניפים\":\n      - 'listitem \"כללי: 5\"': כללי 5\n    - region \"ממוצע ימים לסגירת קריאה – מטה\":\n      - heading \"ממוצע ימים לסגירת קריאה – מטה\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"1\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 2.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 2.0\":\n            - cell \"כללי\"\n            - cell \"2.0\"\n    - region \"ממוצע ימים לסגירת קריאה – סניפים\":\n      - heading \"ממוצע ימים לסגירת קריאה – סניפים\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"2\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 3.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 3.0\":\n            - cell \"כללי\"\n            - cell \"3.0\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 6b804cdc7ec3 (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 8.12.2026, 19:35\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+      "permitCount": 1,
+      "focusVisible": true,
+      "commandState": {
+        "authorized": true,
+        "generation": 1,
+        "effects": [
+          {
+            "name": "Navigate",
+            "url": "#/Permits/Dashboard",
+            "generation": 1
+          }
+        ]
+      },
+      "hash": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev&dir=rtl#/Permits/Dashboard"
+    },
+    "ready-rtl-390": {
+      "title": "דשבורד קריאות מילגם",
+      "lang": "he",
+      "dir": "rtl",
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 08/12/2026 10:00\nאירועים בכל התקופות\nכלל האתרים\n1,248 סה״כ · 186 פתוחים\nמטה\n320 סה״כ · 42 פתוחים\nסניפים\n928 סה״כ · 144 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 08/12/2026 21:46\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footer": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerCount": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374,
+      "scrollHeight": 3238,
+      "clientHeight": 3238,
+      "active": "<body>\n    <a class=\"skip-link\" href=\"#main-content\">דלגו לתוכן הראשי</a>\n    <header class=\"app-header\">\n      <div class=\"header-inner\">\n        <div class=\"brand-mark\" aria-hidden=\"true\">M</div>\n        <div>\n          <p class=\"eyebrow\">SimplyLog</p>\n          <h1>דשבורד קריאות מילגם</h1>\n      ",
+      "tabs": [
+        {
+          "id": "tab-management",
+          "selected": "true",
+          "text": "הנהלה"
+        },
+        {
+          "id": "tab-equipment",
+          "selected": "false",
+          "text": "ציוד"
+        },
+        {
+          "id": "tab-approvals",
+          "selected": "false",
+          "text": "אישורים"
+        }
+      ],
+      "h2": [
+        "דשבורד קריאות מילגם",
+        "תמונת מצב נוכחית",
+        "דשבורד הנהלה",
+        "חלוקה לפי חטיבות",
+        "בניין מטה מול סניפים",
+        "תמהיל קריאות מטה",
+        "תמהיל קריאות סניפים",
+        "ממוצע ימים לסגירת קריאה – מטה",
+        "ממוצע ימים לסגירת קריאה – סניפים",
+        "דשבורד ציוד",
+        "דשבורד אישורים"
+      ],
+      "permits": [
+        "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+        "חסרים: 2; פתיחת לוח האישורים",
+        "באיחור: 1; פתיחת לוח האישורים",
+        null
+      ],
+      "buttons": [
+        "רענון תמונת מצב",
+        "בתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים",
+        "חסרים\n2\nפתיחת לוח האישורים",
+        "באיחור\n1\nפתיחת לוח האישורים",
+        "הנהלה",
+        "ציוד",
+        "אישורים",
+        "החלת טווח",
+        "רענון נתונים",
+        "פתיחת לוח האישורים"
+      ],
+      "messages": [
+        "info: [milgam-dashboard.app] Bootstrapping mini-app {title: דשבורד קריאות מילגם, userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36, allowedOrigins: Array(5), xstateReady: true}",
+        "info: [milgam-dashboard.app] State transition {state: awaitingHost, hostTimedOut: false, selectedRange: null, hasRuntime: false, requestStage: null}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: awaitingHost, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.app] State machine started",
+        "info: [milgam-dashboard.host-context] Accepted SDK context {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Host context callback invoked {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Locale applied {lang: he, dir: rtl}",
+        "info: [milgam-dashboard.machine] Service started {successType: PERIODS_LOADED, requestId: 1, requestStage: periods}",
+        "info: [milgam-dashboard.app] State transition {state: loadingPeriods, hostTimedOut: false, selectedRange: null, hasRuntime: true, requestStage: periods}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingPeriods, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByMonth, endpoint: /api/Entity/MilgamDashboardByMonth/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByMonth, status: 200, ok: true, bodyBytes: 82}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByMonth, itemCount: 1}",
+        "info: [milgam-dashboard.machine] Service completed {successType: PERIODS_LOADED, requestId: 1}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "info: [milgam-dashboard.machine] Service started {successType: DASHBOARD_LOADED, requestId: 2, requestStage: dashboard}",
+        "info: [milgam-dashboard.app] State transition {state: loadingDashboard, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingDashboard, hasData: false, periods: 1}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByDivision, endpoint: /api/Entity/MilgamDashboardByDivision/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardSummary, endpoint: /api/Entity/MilgamDashboardSummary/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByCategory, endpoint: /api/Entity/MilgamDashboardByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardClosureByCategory, endpoint: /api/Entity/MilgamDashboardClosureByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByDivision, status: 200, ok: true, bodyBytes: 67}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByDivision, itemCount: 1}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardSummary, status: 200, ok: true, bodyBytes: 355}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardSummary, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByCategory, status: 200, ok: true, bodyBytes: 223}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardClosureByCategory, status: 200, ok: true, bodyBytes: 369}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardClosureByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.machine] Service completed {successType: DASHBOARD_LOADED, requestId: 2}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}",
+        "info: [milgam-dashboard.app] State transition {state: ready, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: true, state: ready, hasData: true, periods: 1}"
+      ],
+      "a11y": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status: \"עודכן: 08/12/2026 10:00\"\n    - article:\n      - heading \"אירועים בכל התקופות\" [level=3]\n      - strong: כלל האתרים\n      - text: 1,248 סה״כ · 186 פתוחים\n      - strong: מטה\n      - text: 320 סה״כ · 42 פתוחים\n      - strong: סניפים\n      - text: 928 סה״כ · 144 פתוחים\n    - article:\n      - heading \"אישורים\" [level=3]\n      - 'button \"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"':\n        - text: בתוקף כולל לקראת פקיעה\n        - strong: \"4\"\n        - text: פתיחת לוח האישורים\n      - 'button \"חסרים: 2; פתיחת לוח האישורים\"':\n        - text: חסרים\n        - strong: \"2\"\n        - text: פתיחת לוח האישורים\n      - 'button \"באיחור: 1; פתיחת לוח האישורים\"':\n        - text: באיחור\n        - strong: \"1\"\n        - text: פתיחת לוח האישורים\n      - paragraph: \"נדרשים: 7 · תאריך הערכה: 01/12/2026\"\n    - article:\n      - heading \"ציוד\" [level=3]\n      - paragraph:\n        - strong: \"2\"\n        - text: פריטי ציוד\n      - paragraph:\n        - text: \"סיווג טיפול בתוקף / באיחור:\"\n        - strong: לא זמין\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: 08/12/2026 21:46\"\n    - heading \"חלוקה לפי חטיבות\" [level=2]\n    - figure \"Milgam 8 · 100.0%\":\n      - img \"סה״כ 8; מוצגים 1–1 מתוך 1\"\n      - list:\n        - listitem: Milgam 8 · 100.0%\n    - heading \"בניין מטה מול סניפים\" [level=2]\n    - 'img \"מטה: 3, 37.5%\"':\n      - strong: מטה\n      - text: 37.5%\n    - 'img \"סניפים: 5, 62.5%\"':\n      - strong: סניפים\n      - text: 62.5%\n    - text: \"מטה: 3 · 37.5% סניפים: 5 · 62.5%\"\n    - heading \"תמהיל קריאות מטה\" [level=2]\n    - list \"תמהיל קריאות מטה\":\n      - 'listitem \"כללי: 3\"': כללי 3\n    - heading \"תמהיל קריאות סניפים\" [level=2]\n    - list \"תמהיל קריאות סניפים\":\n      - 'listitem \"כללי: 5\"': כללי 5\n    - region \"ממוצע ימים לסגירת קריאה – מטה\":\n      - heading \"ממוצע ימים לסגירת קריאה – מטה\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"1\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 2.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 2.0\":\n            - cell \"כללי\"\n            - cell \"2.0\"\n    - region \"ממוצע ימים לסגירת קריאה – סניפים\":\n      - heading \"ממוצע ימים לסגירת קריאה – סניפים\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"2\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 3.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 3.0\":\n            - cell \"כללי\"\n            - cell \"3.0\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 6b804cdc7ec3 (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 8.12.2026, 19:35\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+      "permitCount": 1,
+      "focusVisible": true,
+      "commandState": {
+        "authorized": true,
+        "generation": 1,
+        "effects": [
+          {
+            "name": "Navigate",
+            "url": "#/Permits/Dashboard",
+            "generation": 1
+          }
+        ]
+      },
+      "hash": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev&dir=rtl#/Permits/Dashboard"
+    },
+    "ready-rtl-320": {
+      "title": "דשבורד קריאות מילגם",
+      "lang": "he",
+      "dir": "rtl",
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 08/12/2026 10:00\nאירועים בכל התקופות\nכלל האתרים\n1,248 סה״כ · 186 פתוחים\nמטה\n320 סה״כ · 42 פתוחים\nסניפים\n928 סה״כ · 144 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 08/12/2026 21:46\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footer": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerCount": 1,
+      "scrollWidth": 304,
+      "clientWidth": 304,
+      "scrollHeight": 3451,
+      "clientHeight": 3451,
+      "active": "<body>\n    <a class=\"skip-link\" href=\"#main-content\">דלגו לתוכן הראשי</a>\n    <header class=\"app-header\">\n      <div class=\"header-inner\">\n        <div class=\"brand-mark\" aria-hidden=\"true\">M</div>\n        <div>\n          <p class=\"eyebrow\">SimplyLog</p>\n          <h1>דשבורד קריאות מילגם</h1>\n      ",
+      "tabs": [
+        {
+          "id": "tab-management",
+          "selected": "true",
+          "text": "הנהלה"
+        },
+        {
+          "id": "tab-equipment",
+          "selected": "false",
+          "text": "ציוד"
+        },
+        {
+          "id": "tab-approvals",
+          "selected": "false",
+          "text": "אישורים"
+        }
+      ],
+      "h2": [
+        "דשבורד קריאות מילגם",
+        "תמונת מצב נוכחית",
+        "דשבורד הנהלה",
+        "חלוקה לפי חטיבות",
+        "בניין מטה מול סניפים",
+        "תמהיל קריאות מטה",
+        "תמהיל קריאות סניפים",
+        "ממוצע ימים לסגירת קריאה – מטה",
+        "ממוצע ימים לסגירת קריאה – סניפים",
+        "דשבורד ציוד",
+        "דשבורד אישורים"
+      ],
+      "permits": [
+        "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+        "חסרים: 2; פתיחת לוח האישורים",
+        "באיחור: 1; פתיחת לוח האישורים",
+        null
+      ],
+      "buttons": [
+        "רענון תמונת מצב",
+        "בתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים",
+        "חסרים\n2\nפתיחת לוח האישורים",
+        "באיחור\n1\nפתיחת לוח האישורים",
+        "הנהלה",
+        "ציוד",
+        "אישורים",
+        "החלת טווח",
+        "רענון נתונים",
+        "פתיחת לוח האישורים"
+      ],
+      "messages": [
+        "info: [milgam-dashboard.app] Bootstrapping mini-app {title: דשבורד קריאות מילגם, userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36, allowedOrigins: Array(5), xstateReady: true}",
+        "info: [milgam-dashboard.app] State transition {state: awaitingHost, hostTimedOut: false, selectedRange: null, hasRuntime: false, requestStage: null}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: awaitingHost, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.app] State machine started",
+        "info: [milgam-dashboard.host-context] Accepted SDK context {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Host context callback invoked {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Locale applied {lang: he, dir: rtl}",
+        "info: [milgam-dashboard.machine] Service started {successType: PERIODS_LOADED, requestId: 1, requestStage: periods}",
+        "info: [milgam-dashboard.app] State transition {state: loadingPeriods, hostTimedOut: false, selectedRange: null, hasRuntime: true, requestStage: periods}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingPeriods, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByMonth, endpoint: /api/Entity/MilgamDashboardByMonth/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByMonth, status: 200, ok: true, bodyBytes: 82}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByMonth, itemCount: 1}",
+        "info: [milgam-dashboard.machine] Service completed {successType: PERIODS_LOADED, requestId: 1}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "info: [milgam-dashboard.machine] Service started {successType: DASHBOARD_LOADED, requestId: 2, requestStage: dashboard}",
+        "info: [milgam-dashboard.app] State transition {state: loadingDashboard, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingDashboard, hasData: false, periods: 1}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByDivision, endpoint: /api/Entity/MilgamDashboardByDivision/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardSummary, endpoint: /api/Entity/MilgamDashboardSummary/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByCategory, endpoint: /api/Entity/MilgamDashboardByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardClosureByCategory, endpoint: /api/Entity/MilgamDashboardClosureByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByDivision, status: 200, ok: true, bodyBytes: 67}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByDivision, itemCount: 1}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardSummary, status: 200, ok: true, bodyBytes: 355}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardSummary, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByCategory, status: 200, ok: true, bodyBytes: 223}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardClosureByCategory, status: 200, ok: true, bodyBytes: 369}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardClosureByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.machine] Service completed {successType: DASHBOARD_LOADED, requestId: 2}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}",
+        "info: [milgam-dashboard.app] State transition {state: ready, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: true, state: ready, hasData: true, periods: 1}"
+      ],
+      "a11y": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status: \"עודכן: 08/12/2026 10:00\"\n    - article:\n      - heading \"אירועים בכל התקופות\" [level=3]\n      - strong: כלל האתרים\n      - text: 1,248 סה״כ · 186 פתוחים\n      - strong: מטה\n      - text: 320 סה״כ · 42 פתוחים\n      - strong: סניפים\n      - text: 928 סה״כ · 144 פתוחים\n    - article:\n      - heading \"אישורים\" [level=3]\n      - 'button \"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"':\n        - text: בתוקף כולל לקראת פקיעה\n        - strong: \"4\"\n        - text: פתיחת לוח האישורים\n      - 'button \"חסרים: 2; פתיחת לוח האישורים\"':\n        - text: חסרים\n        - strong: \"2\"\n        - text: פתיחת לוח האישורים\n      - 'button \"באיחור: 1; פתיחת לוח האישורים\"':\n        - text: באיחור\n        - strong: \"1\"\n        - text: פתיחת לוח האישורים\n      - paragraph: \"נדרשים: 7 · תאריך הערכה: 01/12/2026\"\n    - article:\n      - heading \"ציוד\" [level=3]\n      - paragraph:\n        - strong: \"2\"\n        - text: פריטי ציוד\n      - paragraph:\n        - text: \"סיווג טיפול בתוקף / באיחור:\"\n        - strong: לא זמין\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: 08/12/2026 21:46\"\n    - heading \"חלוקה לפי חטיבות\" [level=2]\n    - figure \"Milgam 8 · 100.0%\":\n      - img \"סה״כ 8; מוצגים 1–1 מתוך 1\"\n      - list:\n        - listitem: Milgam 8 · 100.0%\n    - heading \"בניין מטה מול סניפים\" [level=2]\n    - 'img \"מטה: 3, 37.5%\"':\n      - strong: מטה\n      - text: 37.5%\n    - 'img \"סניפים: 5, 62.5%\"':\n      - strong: סניפים\n      - text: 62.5%\n    - text: \"מטה: 3 · 37.5% סניפים: 5 · 62.5%\"\n    - heading \"תמהיל קריאות מטה\" [level=2]\n    - list \"תמהיל קריאות מטה\":\n      - 'listitem \"כללי: 3\"': כללי 3\n    - heading \"תמהיל קריאות סניפים\" [level=2]\n    - list \"תמהיל קריאות סניפים\":\n      - 'listitem \"כללי: 5\"': כללי 5\n    - region \"ממוצע ימים לסגירת קריאה – מטה\":\n      - heading \"ממוצע ימים לסגירת קריאה – מטה\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"1\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 2.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 2.0\":\n            - cell \"כללי\"\n            - cell \"2.0\"\n    - region \"ממוצע ימים לסגירת קריאה – סניפים\":\n      - heading \"ממוצע ימים לסגירת קריאה – סניפים\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"2\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 3.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 3.0\":\n            - cell \"כללי\"\n            - cell \"3.0\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 6b804cdc7ec3 (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 8.12.2026, 19:35\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+      "permitCount": 1,
+      "focusVisible": true,
+      "commandState": {
+        "authorized": true,
+        "generation": 1,
+        "effects": [
+          {
+            "name": "Navigate",
+            "url": "#/Permits/Dashboard",
+            "generation": 1
+          }
+        ]
+      },
+      "hash": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev&dir=rtl#/Permits/Dashboard"
+    },
+    "ready-ltr-1440": {
+      "title": "דשבורד קריאות מילגם",
+      "lang": "en",
+      "dir": "ltr",
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 08/12/2026 10:00\nאירועים בכל התקופות\nכלל האתרים\n1,248 סה״כ · 186 פתוחים\nמטה\n320 סה״כ · 42 פתוחים\nסניפים\n928 סה״כ · 144 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 08/12/2026 21:46\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nVersion\n6b804cdc7ec3 (Preview)\nLast update\n12/8/26, 7:35 PM\nRelease date\nNot released",
+      "footer": "Version\n6b804cdc7ec3 (Preview)\nLast update\n12/8/26, 7:35 PM\nRelease date\nNot released",
+      "footerCount": 1,
+      "scrollWidth": 1424,
+      "clientWidth": 1424,
+      "scrollHeight": 1600,
+      "clientHeight": 1600,
+      "active": "<body>\n    <a class=\"skip-link\" href=\"#main-content\">דלגו לתוכן הראשי</a>\n    <header class=\"app-header\">\n      <div class=\"header-inner\">\n        <div class=\"brand-mark\" aria-hidden=\"true\">M</div>\n        <div>\n          <p class=\"eyebrow\">SimplyLog</p>\n          <h1>דשבורד קריאות מילגם</h1>\n      ",
+      "tabs": [
+        {
+          "id": "tab-management",
+          "selected": "true",
+          "text": "הנהלה"
+        },
+        {
+          "id": "tab-equipment",
+          "selected": "false",
+          "text": "ציוד"
+        },
+        {
+          "id": "tab-approvals",
+          "selected": "false",
+          "text": "אישורים"
+        }
+      ],
+      "h2": [
+        "דשבורד קריאות מילגם",
+        "תמונת מצב נוכחית",
+        "דשבורד הנהלה",
+        "חלוקה לפי חטיבות",
+        "בניין מטה מול סניפים",
+        "תמהיל קריאות מטה",
+        "תמהיל קריאות סניפים",
+        "ממוצע ימים לסגירת קריאה – מטה",
+        "ממוצע ימים לסגירת קריאה – סניפים",
+        "דשבורד ציוד",
+        "דשבורד אישורים"
+      ],
+      "permits": [
+        "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+        "חסרים: 2; פתיחת לוח האישורים",
+        "באיחור: 1; פתיחת לוח האישורים",
+        null
+      ],
+      "buttons": [
+        "רענון תמונת מצב",
+        "בתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים",
+        "חסרים\n2\nפתיחת לוח האישורים",
+        "באיחור\n1\nפתיחת לוח האישורים",
+        "הנהלה",
+        "ציוד",
+        "אישורים",
+        "החלת טווח",
+        "רענון נתונים",
+        "פתיחת לוח האישורים"
+      ],
+      "messages": [
+        "info: [milgam-dashboard.app] Bootstrapping mini-app {title: דשבורד קריאות מילגם, userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36, allowedOrigins: Array(5), xstateReady: true}",
+        "info: [milgam-dashboard.app] State transition {state: awaitingHost, hostTimedOut: false, selectedRange: null, hasRuntime: false, requestStage: null}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: awaitingHost, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.app] State machine started",
+        "info: [milgam-dashboard.host-context] Accepted SDK context {tokenType: Bearer, hasAccessToken: true, LanguageCode: en, CultureInfo: null, LanguageDirection: ltr}",
+        "info: [milgam-dashboard.app] Host context callback invoked {tokenType: Bearer, hasAccessToken: true, LanguageCode: en, CultureInfo: null, LanguageDirection: ltr}",
+        "info: [milgam-dashboard.app] Locale applied {lang: en, dir: ltr}",
+        "info: [milgam-dashboard.machine] Service started {successType: PERIODS_LOADED, requestId: 1, requestStage: periods}",
+        "info: [milgam-dashboard.app] State transition {state: loadingPeriods, hostTimedOut: false, selectedRange: null, hasRuntime: true, requestStage: periods}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingPeriods, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByMonth, endpoint: /api/Entity/MilgamDashboardByMonth/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByMonth, status: 200, ok: true, bodyBytes: 82}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByMonth, itemCount: 1}",
+        "info: [milgam-dashboard.machine] Service completed {successType: PERIODS_LOADED, requestId: 1}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "info: [milgam-dashboard.machine] Service started {successType: DASHBOARD_LOADED, requestId: 2, requestStage: dashboard}",
+        "info: [milgam-dashboard.app] State transition {state: loadingDashboard, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingDashboard, hasData: false, periods: 1}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByDivision, endpoint: /api/Entity/MilgamDashboardByDivision/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardSummary, endpoint: /api/Entity/MilgamDashboardSummary/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByCategory, endpoint: /api/Entity/MilgamDashboardByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardClosureByCategory, endpoint: /api/Entity/MilgamDashboardClosureByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByDivision, status: 200, ok: true, bodyBytes: 67}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByDivision, itemCount: 1}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardSummary, status: 200, ok: true, bodyBytes: 355}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardSummary, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByCategory, status: 200, ok: true, bodyBytes: 223}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardClosureByCategory, status: 200, ok: true, bodyBytes: 369}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardClosureByCategory, itemCount: 2}",
+        "info: [milgam-dashboard.machine] Service completed {successType: DASHBOARD_LOADED, requestId: 2}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}",
+        "info: [milgam-dashboard.app] State transition {state: ready, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: true, state: ready, hasData: true, periods: 1}"
+      ],
+      "a11y": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status: \"עודכן: 08/12/2026 10:00\"\n    - article:\n      - heading \"אירועים בכל התקופות\" [level=3]\n      - strong: כלל האתרים\n      - text: 1,248 סה״כ · 186 פתוחים\n      - strong: מטה\n      - text: 320 סה״כ · 42 פתוחים\n      - strong: סניפים\n      - text: 928 סה״כ · 144 פתוחים\n    - article:\n      - heading \"אישורים\" [level=3]\n      - 'button \"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"':\n        - text: בתוקף כולל לקראת פקיעה\n        - strong: \"4\"\n        - text: פתיחת לוח האישורים\n      - 'button \"חסרים: 2; פתיחת לוח האישורים\"':\n        - text: חסרים\n        - strong: \"2\"\n        - text: פתיחת לוח האישורים\n      - 'button \"באיחור: 1; פתיחת לוח האישורים\"':\n        - text: באיחור\n        - strong: \"1\"\n        - text: פתיחת לוח האישורים\n      - paragraph: \"נדרשים: 7 · תאריך הערכה: 01/12/2026\"\n    - article:\n      - heading \"ציוד\" [level=3]\n      - paragraph:\n        - strong: \"2\"\n        - text: פריטי ציוד\n      - paragraph:\n        - text: \"סיווג טיפול בתוקף / באיחור:\"\n        - strong: לא זמין\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: 08/12/2026 21:46\"\n    - heading \"חלוקה לפי חטיבות\" [level=2]\n    - figure \"Milgam 8 · 100.0%\":\n      - img \"סה״כ 8; מוצגים 1–1 מתוך 1\"\n      - list:\n        - listitem: Milgam 8 · 100.0%\n    - heading \"בניין מטה מול סניפים\" [level=2]\n    - 'img \"מטה: 3, 37.5%\"':\n      - strong: מטה\n      - text: 37.5%\n    - 'img \"סניפים: 5, 62.5%\"':\n      - strong: סניפים\n      - text: 62.5%\n    - text: \"מטה: 3 · 37.5% סניפים: 5 · 62.5%\"\n    - heading \"תמהיל קריאות מטה\" [level=2]\n    - list \"תמהיל קריאות מטה\":\n      - 'listitem \"כללי: 3\"': כללי 3\n    - heading \"תמהיל קריאות סניפים\" [level=2]\n    - list \"תמהיל קריאות סניפים\":\n      - 'listitem \"כללי: 5\"': כללי 5\n    - region \"ממוצע ימים לסגירת קריאה – מטה\":\n      - heading \"ממוצע ימים לסגירת קריאה – מטה\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"1\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 2.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 2.0\":\n            - cell \"כללי\"\n            - cell \"2.0\"\n    - region \"ממוצע ימים לסגירת קריאה – סניפים\":\n      - heading \"ממוצע ימים לסגירת קריאה – סניפים\" [level=2]\n      - article:\n        - text: סה״כ קריאות סגורות\n        - strong: \"2\"\n      - article:\n        - text: ממוצע זמן סגירה\n        - strong: 3.0 ימים\n      - table \"ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\":\n        - caption: ממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\n        - rowgroup:\n          - row \"קטגוריה ממוצע זמן סגירה (ימים)\":\n            - columnheader \"קטגוריה\"\n            - columnheader \"ממוצע זמן סגירה (ימים)\"\n        - rowgroup:\n          - row \"כללי 3.0\":\n            - cell \"כללי\"\n            - cell \"3.0\"\n- contentinfo \"Release details\":\n  - term: \"Version:\"\n  - definition: 6b804cdc7ec3 (Preview)\n  - term: \"Last update:\"\n  - definition: 12/8/26, 7:35 PM\n  - term: \"Release date:\"\n  - definition: Not released",
+      "permitCount": 1,
+      "focusVisible": true,
+      "commandState": {
+        "authorized": true,
+        "generation": 1,
+        "effects": [
+          {
+            "name": "Navigate",
+            "url": "#/Permits/Dashboard",
+            "generation": 1
+          }
+        ]
+      },
+      "hash": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2F653a70f2.app-milgam-dashboard.pages.dev&dir=ltr#/Permits/Dashboard"
+    },
+    "error-rtl-390": {
+      "title": "דשבורד קריאות מילגם",
+      "lang": "he",
+      "dir": "rtl",
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תמהיל הקטגוריות. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footer": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerCount": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374,
+      "scrollHeight": 1267,
+      "clientHeight": 1267,
+      "active": "<body>\n    <a class=\"skip-link\" href=\"#main-content\">דלגו לתוכן הראשי</a>\n    <header class=\"app-header\">\n      <div class=\"header-inner\">\n        <div class=\"brand-mark\" aria-hidden=\"true\">M</div>\n        <div>\n          <p class=\"eyebrow\">SimplyLog</p>\n          <h1>דשבורד קריאות מילגם</h1>\n      ",
+      "tabs": [
+        {
+          "id": "tab-management",
+          "selected": "true",
+          "text": "הנהלה"
+        },
+        {
+          "id": "tab-equipment",
+          "selected": "false",
+          "text": "ציוד"
+        },
+        {
+          "id": "tab-approvals",
+          "selected": "false",
+          "text": "אישורים"
+        }
+      ],
+      "h2": [
+        "דשבורד קריאות מילגם",
+        "תמונת מצב נוכחית",
+        "דשבורד הנהלה",
+        "שגיאת שרת",
+        "דשבורד ציוד",
+        "דשבורד אישורים"
+      ],
+      "permits": [],
+      "buttons": [
+        "רענון תמונת מצב",
+        "נסו שוב",
+        "הנהלה",
+        "ציוד",
+        "אישורים",
+        "החלת טווח",
+        "רענון נתונים",
+        "נסה שוב"
+      ],
+      "messages": [
+        "info: [milgam-dashboard.app] Bootstrapping mini-app {title: דשבורד קריאות מילגם, userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36, allowedOrigins: Array(5), xstateReady: true}",
+        "info: [milgam-dashboard.app] State transition {state: awaitingHost, hostTimedOut: false, selectedRange: null, hasRuntime: false, requestStage: null}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: awaitingHost, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.app] State machine started",
+        "info: [milgam-dashboard.host-context] Accepted SDK context {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Host context callback invoked {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Locale applied {lang: he, dir: rtl}",
+        "info: [milgam-dashboard.machine] Service started {successType: PERIODS_LOADED, requestId: 1, requestStage: periods}",
+        "info: [milgam-dashboard.app] State transition {state: loadingPeriods, hostTimedOut: false, selectedRange: null, hasRuntime: true, requestStage: periods}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingPeriods, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByMonth, endpoint: /api/Entity/MilgamDashboardByMonth/Search, range: Object}",
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByMonth, status: 200, ok: true, bodyBytes: 82}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByMonth, itemCount: 1}",
+        "info: [milgam-dashboard.machine] Service completed {successType: PERIODS_LOADED, requestId: 1}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: PERIODS_LOADED, requestId: 1}",
+        "info: [milgam-dashboard.machine] Service started {successType: DASHBOARD_LOADED, requestId: 2, requestStage: dashboard}",
+        "info: [milgam-dashboard.app] State transition {state: loadingDashboard, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingDashboard, hasData: false, periods: 1}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByDivision, endpoint: /api/Entity/MilgamDashboardByDivision/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardSummary, endpoint: /api/Entity/MilgamDashboardSummary/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByCategory, endpoint: /api/Entity/MilgamDashboardByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardClosureByCategory, endpoint: /api/Entity/MilgamDashboardClosureByCategory/Search, range: Object}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByDivision, status: 200, ok: true, bodyBytes: 67}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardByDivision, itemCount: 1}",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardSummary, status: 200, ok: true, bodyBytes: 355}",
+        "info: [milgam-dashboard.api] Request successful {dataset: MilgamDashboardSummary, itemCount: 2}",
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "info: [milgam-dashboard.api] Response received {dataset: MilgamDashboardByCategory, status: 500, ok: false, bodyBytes: 29}",
+        "error: [milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByCategory, status: 500, bodyBytes: 29}",
+        "error: [milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}",
+        "warning: [milgam-dashboard.machine] Service aborted {successType: DASHBOARD_LOADED, requestId: 2}",
+        "info: [milgam-dashboard.app] State transition {state: serverError, hostTimedOut: false, selectedRange: Object, hasRuntime: true, requestStage: dashboard}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: serverError, hasData: false, periods: 1}",
+        "warning: [milgam-dashboard.api] Request aborted {dataset: MilgamDashboardClosureByCategory}",
+        "error: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "failed: https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED"
+      ],
+      "a11y": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"שגיאת שרת\" [level=2]\n    - paragraph: אירעה שגיאה בעת הפקת תמהיל הקטגוריות. אפשר לנסות שוב.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 6b804cdc7ec3 (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 8.12.2026, 19:35\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+      "permitCount": 0
+    },
+    "loading-rtl-390": {
+      "title": "דשבורד קריאות מילגם",
+      "lang": "he",
+      "dir": "rtl",
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nטוען תמונת מצב נוכחית…\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nטוען תקופות זמינות\n\nמאתר את החודש האחרון שבו קיימים נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footer": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerCount": 1,
+      "scrollWidth": 374,
+      "clientWidth": 374,
+      "scrollHeight": 1173,
+      "clientHeight": 1173,
+      "active": "<body>\n    <a class=\"skip-link\" href=\"#main-content\">דלגו לתוכן הראשי</a>\n    <header class=\"app-header\">\n      <div class=\"header-inner\">\n        <div class=\"brand-mark\" aria-hidden=\"true\">M</div>\n        <div>\n          <p class=\"eyebrow\">SimplyLog</p>\n          <h1>דשבורד קריאות מילגם</h1>\n      ",
+      "tabs": [
+        {
+          "id": "tab-management",
+          "selected": "true",
+          "text": "הנהלה"
+        },
+        {
+          "id": "tab-equipment",
+          "selected": "false",
+          "text": "ציוד"
+        },
+        {
+          "id": "tab-approvals",
+          "selected": "false",
+          "text": "אישורים"
+        }
+      ],
+      "h2": [
+        "דשבורד קריאות מילגם",
+        "תמונת מצב נוכחית",
+        "דשבורד הנהלה",
+        "טוען תקופות זמינות",
+        "דשבורד ציוד",
+        "דשבורד אישורים"
+      ],
+      "permits": [],
+      "buttons": [
+        "רענון תמונת מצב",
+        "הנהלה",
+        "ציוד",
+        "אישורים",
+        "החלת טווח",
+        "רענון נתונים"
+      ],
+      "messages": [
+        "info: [milgam-dashboard.app] Bootstrapping mini-app {title: דשבורד קריאות מילגם, userAgent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36…Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36, allowedOrigins: Array(5), xstateReady: true}",
+        "info: [milgam-dashboard.app] State transition {state: awaitingHost, hostTimedOut: false, selectedRange: null, hasRuntime: false, requestStage: null}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: awaitingHost, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.app] State machine started",
+        "info: [milgam-dashboard.host-context] Accepted SDK context {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Host context callback invoked {tokenType: Bearer, hasAccessToken: true, LanguageCode: he, CultureInfo: null, LanguageDirection: rtl}",
+        "info: [milgam-dashboard.app] Locale applied {lang: he, dir: rtl}",
+        "info: [milgam-dashboard.machine] Service started {successType: PERIODS_LOADED, requestId: 1, requestStage: periods}",
+        "info: [milgam-dashboard.app] State transition {state: loadingPeriods, hostTimedOut: false, selectedRange: null, hasRuntime: true, requestStage: periods}",
+        "debug: [milgam-dashboard.app] Rendering {isReady: false, state: loadingPeriods, hasData: false, periods: 0}",
+        "info: [milgam-dashboard.api] Starting request {dataset: MilgamDashboardByMonth, endpoint: /api/Entity/MilgamDashboardByMonth/Search, range: Object}"
+      ],
+      "a11y": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\" [disabled]\n    - status: טוען תמונת מצב נוכחית…\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\" [disabled]\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\" [disabled]\n      - button \"החלת טווח\" [disabled]\n      - button \"רענון נתונים\" [disabled]\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - status:\n      - heading \"טוען תקופות זמינות\" [level=2]\n      - paragraph: מאתר את החודש האחרון שבו קיימים נתונים.\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 6b804cdc7ec3 (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 8.12.2026, 19:35\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+      "permitCount": 0
+    },
+    "no-context-rtl-390": {
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footer": "גרסה\n6b804cdc7ec3 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 19:35\nתאריך שחרור\nטרם פורסם",
+      "footerCount": 1,
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "dir": "rtl"
+    },
+    "_calls": [
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+        "method": "GET",
+        "body": null
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+        "method": "GET",
+        "body": null
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+        "method": "GET",
+        "body": null
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+        "method": "GET",
+        "body": null
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+        "method": "GET",
+        "body": null
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+        "method": "GET",
+        "body": null
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+        "method": "POST",
+        "body": "{}"
+      },
+      {
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+        "method": "POST",
+        "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+      }
+    ]
+  }
+}

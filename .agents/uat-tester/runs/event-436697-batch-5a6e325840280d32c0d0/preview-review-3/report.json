@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 3,
+  "attempt": 2,
+  "verdict": "reject",
+  "preview": "https://653a70f2.app-milgam-dashboard.pages.dev",
+  "authorizedHead": "6b804cdc7ec357f59b3cefa666f0e66d6882064c",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "summary": "Fresh exact-preview UAT run passed 22/22 executable records. Reject: in-flight authorization revocation leaves the visible UI in connecting/waiting-for-host state without a distinct terminal revoked/authorization state before re-entry.",
+  "evidence": ["report.md", "evidence-attempt-2.md", "cases-attempt-2.md", "evidence/observations.json", "run-preview.mjs"],
+  "findings": [{
+    "fingerprint": "uat-preview-revocation-leaves-loading-state-cycle3-v1",
+    "severity": "high",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-503", "T-504", "T-505"],
+    "exactPreview": "https://653a70f2.app-milgam-dashboard.pages.dev",
+    "evidenceRef": "evidence/observations.json#UAT-PREVIEW-LIFECYCLE-01",
+    "sourceRefs": ["site/current-snapshot.js:143-148", "site/app.js:272-277", "site/app.js:433-450"],
+    "reproduction": "Delay intercepted APIs, revoke synthetic host context in-flight, inspect before re-entry; no post-revocation requests/effects occur, but no distinct terminal revoked state is shown. Re-enter to recover generation 2."
+  }],
+  "remediationStatus": {
+    "qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2": "addressed-on-exact-preview",
+    "uat-local-app-page-category-closure-response-body-cycle2-v1": "addressed-on-exact-preview",
+    "qc-preview-identity-unavailable-cycle2": "controller-identity-and-runtime-prefix-bound; full SHA not exposed by preview response",
+    "uat-preview-revocation-leaves-loading-state-cycle3-v1": "open"
+  },
+  "controllerCompletion": false
+}

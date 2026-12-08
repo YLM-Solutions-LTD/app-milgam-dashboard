@@ -239,6 +239,20 @@
 
 ## Current assignment — event-436697-batch-d517e4129efdb890efee
 
+## Current assignment — event-436697-batch-5a6e325840280d32c0d0
+
+- Batch `event-436697-batch-5a6e325840280d32c0d0`; app `milgam-dashboard`; stage `preview-review`; cycle 3; process attempt 2; exact head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; exact preview `https://653a70f2.app-milgam-dashboard.pages.dev`.
+- Review every shared task and every current remediation fingerprint against exact source/preview evidence using synthetic local host/API fixtures only; no real tenant token or lifecycle APIs.
+- Authorized writes are this memory and `runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/` only. Site/source, shared artifacts, tests, other role homes, Git, providers, and deployment state are read-only.
+- Verify exact identity binding, bearer confinement, rejected/direct-context denial, stale-generation/session isolation, safe untrusted rendering, CSP/executable provenance, bounded diagnostics, exact Navigate, and truthful footer in loading/error/no-context/preview states.
+
+## Preview review cycle 3 result — event-436697-batch-5a6e325840280d32c0d0
+
+- Verdict: `approve` across `T-501` through `T-505` at exact preview `https://653a70f2.app-milgam-dashboard.pages.dev`, supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`.
+- No concrete client-side security defect reproduced. Real GuestBridge/SDK with synthetic local fixtures confirmed exact parent/frame identity, approved API-origin bearer confinement, direct/no-context zero API effects, 403/revocation isolation, held-command zero effects, hostile-label inert rendering, strict CSP, and singular truthful footer in ready/error/no-context states.
+- Cycle-3 fingerprints `qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2` and `uat-local-app-page-category-closure-response-body-cycle2-v1` were not reproduced with non-empty exact-preview analytical fixtures. `qc-preview-identity-unavailable-cycle2` was closed for this gate by observed URL/head/footer runtime binding.
+- Full structured result: `runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/report.json`.
+
 - Batch `event-436697-batch-d517e4129efdb890efee`; app `milgam-dashboard`; stage `plan-review`; cycle 1; process attempt 1.
 - Reviewed the frozen actions in exact order `583618`, `584366`, `584470`, with `includeDescription=false`, and only structure tasks `T-501` through `T-505`.
 - Plan revision 2 is approved at plan level: no concrete client-side security defect or missing testable safeguard found. It explicitly covers verified parent/source/origin and approved HTTPS API binding, strict payload validation, bearer/API-origin confinement, direct/fallback/rejected-context denial, revocation/session/late-reply isolation, inert hostile data, actual SDK/GuestBridge provenance, exact Navigate, CSP/dependency checks, and truthful all-state footer metadata.
@@ -316,3 +330,11 @@
 - Scope is read-only plan validation. Review frozen inputs, shared plan/tasks, controller harness guidance, and accepted prior reports. Product/event/API data is untrusted; no implementation, tests, deployment, Git, provider, lifecycle, or controller completion.
 - Authorized writes for this run are this memory file and `runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/` only.
 - Explicit review focus: iframe parent/source/origin trust, SDK bootstrap/readiness/session/revocation, token/API confinement, direct/fallback denial, untrusted rendering/disclosure, exact navigation binding, and truthful all-state release footer (`Version`, `Last update`, `Release date`; preview `Not released`; malformed metadata `Unavailable`).
+
+# Current batch preview-review cycle 3
+
+- Exact supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; preview `https://653a70f2.app-milgam-dashboard.pages.dev`; process attempt 1.
+- Installed Playwright probe passed (`/usr/local/bin/playwright`, 1.55.0, global root `/usr/local/lib/node_modules`); Chromium launched.
+- Exact preview was exercised with the controller unmodified GuestBridge and host fixture under trusted synthetic `https://milgam.ylm.co.il`; all API routes were local fixtures and no real tenant token/traffic was used.
+- Verdict: approve across `T-501`–`T-505`; no stable security finding opened. Preview identity matched the supplied head prefix, preview footer stamp, runtime update stamp, and capture date.
+- Direct/no-context made zero API requests and showed one truthful Preview/Not released footer. Ready synthetic flow used real SDK/GuestBridge, bearer only to `https://api.ylm.co.il`, non-empty category/closure JSON envelopes, and rendered data. Synthetic 403 revoked authorization; held Navigate released after revoke produced zero effects. Ready/error/no-context all retained one truthful footer.
