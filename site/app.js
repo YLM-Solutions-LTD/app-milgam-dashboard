@@ -1,5 +1,5 @@
 import { israelDate } from "./israel-date.js";
-import { ALLOWED_HOST_ORIGINS, CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED, DATASETS } from "./constants.js";
+import { ALLOWED_HOST_ORIGINS, CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED, DATASETS, TRUSTED_HOST_ORIGIN } from "./constants.js";
 import { createApiClient } from "./api-client.js";
 import { createDashboardMachine } from "./dashboard-machine.js";
 import { buildInclusiveRange } from "./date-range.js";
@@ -103,6 +103,11 @@ function traceState(state) {
 }
 
 function acceptHostContext(context, client) {
+    // The real bridge can deliver the same session context through both its
+    // initial offer and the versioned Ready handshake. Treat that as a
+    // duplicate delivery, not as a new generation: restarting here aborts
+    // analytical POSTs while their response bodies are being read.
+    if (activeContext && sameHostAuthorization(activeContext, context) && hostServices) return;
     const priorSnapshot = snapshotController?.getState();
     activeContext = context;
     console.info(LOG_PREFIX, "Host context callback invoked", summarizeContext(context));
@@ -130,8 +135,16 @@ function acceptHostContext(context, client) {
     else pendingContext = context;
 }
 
+function sameHostAuthorization(previous, next) {
+  return previous?.ApiAddress === next?.ApiAddress
+    && previous?.Token?.access_token === next?.Token?.access_token;
+}
+
 const hostBootstrap = createHostBootstrap({
   windowObject: window,
+  // The production trust boundary is static configuration. Never learn the
+  // parent origin from an untrusted referrer or ancestor-origin message.
+  hostOrigin: TRUSTED_HOST_ORIGIN,
   onContext: acceptHostContext
 });
 
@@ -351,7 +364,7 @@ function renderPermitDetails(state) {
     return;
   }
   const rows = [
-    ["בתוקף", permits.valid - permits.approaching], ["לקראת פקיעה", permits.approaching],
+    ["בתוקף כולל לקראת פקיעה", permits.valid], ["לקראת פקיעה", permits.approaching],
     ["פג תוקף", permits.expired], ["פג תוקף זמן רב", permits.veryLate], ["חסר", permits.missing]
   ];
   const status = state.status === "stale" ? "נתונים מהעדכון התקין האחרון · " : "";
@@ -375,7 +388,7 @@ function renderEquipmentBreakdowns(state) {
   }
   const prefix = state.status === "stale" ? "נתונים מהעדכון התקין האחרון. " : "";
   description.textContent = prefix + (equipment.total
-    ? `בכל פילוח נספרים אותם ${formatInteger(equipment.total)} פריטי ציוד פעם אחת. התאריכים הם התאריכים הרשומים בכרטיס הציוד.`
+    ? `בכל פילוח נספרים אותם ${formatInteger(equipment.total)} פריטי ציוד פעם אחת. מצב הפעילות הוא כפי שנרשם; התאריכים הם התאריכים הרשומים בכרטיס הציוד לפי חודש לוח השנה בישראל. סוג ציוד מוצג רק כשסופק שם מאומת; אחרת מוצג "סוג ציוד לא זמין".`
     : "לא נמצאו פריטי ציוד.");
   grid.innerHTML = equipment.total ? equipmentBreakdowns(equipment.facts).map(({ title, rows }) =>
     `<article class="panel"><h3>${escapeHtml(title)}</h3><table><thead><tr><th scope="col">קבוצה</th><th scope="col">פריטי ציוד</th></tr></thead><tbody>${rows.map(([label, count]) =>
@@ -388,7 +401,7 @@ function renderSnapshotContent(data) {
   const permit = (key, label, value) => `<button class="permit-metric" type="button" data-permit="${key}" aria-label="${label}: ${formatInteger(value)}; פתיחת לוח האישורים"><span>${label}</span><strong>${formatInteger(value)}</strong><small>פתיחת לוח האישורים</small></button>`;
   return `<div class="snapshot-grid">
     <article class="snapshot-card"><h3>אירועים בכל התקופות</h3>${eventRow("כלל האתרים", data.events.overall)}${eventRow("מטה", data.events.headquarters)}${eventRow("סניפים", data.events.branches)}</article>
-    <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">תאריך ערך: ${escapeHtml(israelDate(data.permits.valueDate))}</p></article>
+    <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף כולל לקראת פקיעה", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">נדרשים: ${formatInteger(data.permits.total)} · תאריך הערכה: ${escapeHtml(israelDate(data.permits.valueDate))}</p></article>
     <article class="snapshot-card"><h3>ציוד</h3><p class="equipment-total"><strong>${formatInteger(data.equipment.total)}</strong> פריטי ציוד</p><p>סיווג טיפול בתוקף / באיחור: <strong>לא זמין</strong></p></article>
   </div>`;
 }

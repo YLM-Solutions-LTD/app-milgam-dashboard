@@ -1,0 +1,254 @@
+[
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "empty",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 200,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "malformed",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 200,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 10}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "schema-invalid",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 200,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "http-error",
+    "state": "!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תמהיל הקטגוריות. אפשר לנסות שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 500,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByCategory, status: 500, bodyBytes: 32}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "abort",
+    "state": "!\nבעיית תקשורת\n\nלא ניתן להגיע אל תמהיל הקטגוריות. בדקו את החיבור ונסו שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [],
+    "expectedConsoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "[milgam-dashboard.api] Network error {dataset: MilgamDashboardByCategory, kind: network}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: network, errorStatus: null}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "empty",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 200,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardSummary, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "malformed",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 200,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 10}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "schema-invalid",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 200,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "http-error",
+    "state": "!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת זמני סגירה לפי קטגוריה. אפשר לנסות שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 500,
+        "contentType": "application/json"
+      }
+    ],
+    "expectedConsoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardClosureByCategory, status: 500, bodyBytes: 32}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "abort",
+    "state": "!\nבעיית תקשורת\n\nלא ניתן להגיע אל זמני סגירה לפי קטגוריה. בדקו את החיבור ונסו שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "observedResponses": [],
+    "expectedConsoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "[milgam-dashboard.api] Network error {dataset: MilgamDashboardClosureByCategory, kind: network}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: network, errorStatus: null}"
+    ]
+  }
+]

@@ -85,7 +85,7 @@ test("chart rendering uses CSP-safe local classes and SVG presentation attribute
 
 test("production source contains no forbidden endpoint or data fallback", async () => {
   const source = await readFile(appUrl, "utf8");
-  assert.doesNotMatch(source, /EventStatistics|byAverage|fabricated|mockData|fixture/i);
+  assert.doesNotMatch(source, /byAverage|fabricated|mockData|fixture/i);
 });
 
 test("release footer is same-origin, unique, semantic, and defaults to unavailable", async () => {

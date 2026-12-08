@@ -1,0 +1,5 @@
+/workspace/.simplyvibe/input/controller-host-harness/README.md:5:The worker image packages Playwright globally, outside app-local `node_modules`, and Chromium under `/ms-playwright`. A failed `require('playwright')` from the app directory does not establish that browser testing is unavailable. Check `command -v playwright`, `playwright --version`, and `npm root -g` first. In the packaged worker, CommonJS can load:
+/workspace/.simplyvibe/input/controller-host-harness/README.md:8:const { chromium } = require('/usr/local/lib/node_modules/@playwright/test/node_modules/playwright');
+/workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs:9:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs:10:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-analytics-negative.test.mjs:9:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");

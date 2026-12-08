@@ -1,0 +1,1 @@
+browser smoke: local browser smoke check

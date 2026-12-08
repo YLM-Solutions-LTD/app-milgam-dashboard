@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "role": "uat-tester",
+  "verdict": "approve_with_findings",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "evidence": [
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/approach.md",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/cases.md",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/evidence/input-review.md"
+  ],
+  "findings": [
+    {
+      "fingerprint": "performance-plan-equipment-approval-performance-budgets-undefined-v1",
+      "title": "Numeric performance maxima and registered high-volume budgets are undefined",
+      "severity": "medium",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "evidence": "The plan requires request, bytes, concurrency, render, DOM, long-task, lifecycle-burst, responsive, and footer-cost measurements, but supplies no controller-approved numeric maxima or registered high-volume fixture thresholds.",
+      "reproduction": "At test-authoring, register approved maxima and volume cases before classifying UAT-503/UAT-506/UAT-507/UAT-508 performance observations; until then no performance pass is reproducible."
+    }
+  ],
+  "summary": "Revision-8 supports complete, traceable UAT for T-501 through T-505, including native permit contract boundaries, real-SDK lifecycle, responsive/accessibility workflows, and Version/Last update/Release date assertions in loading, error, no-context, and every other lifecycle state. Exact preview identity and execution are correctly deferred to later stages. Approve with the carried performance-budget finding; no execution or release claim is made."
+}

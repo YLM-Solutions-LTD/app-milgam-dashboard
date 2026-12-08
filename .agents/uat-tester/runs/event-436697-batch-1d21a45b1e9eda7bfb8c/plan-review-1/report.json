@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "role": "uat-tester",
+  "verdict": "approve",
+  "summary": "Plan revision 11 is UAT-ready for T-501 through T-505. It provides complete traceable workflows, exact seven-action precedence, real SDK/GuestBridge harness requirements, native permit and equipment contracts, truthful all-state footer behavior, observable revocation versus silent detach coverage, complete local inventory and numeric performance budgets. Exact preview identity is intentionally deferred to final preview-review and is not claimed here.",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "evidence": [
+    ".agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/plan-review-1/approach.md",
+    ".agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/plan-review-1/cases.md",
+    ".agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/plan-review-1/evidence.md",
+    ".agents/shared/plan.md",
+    ".agents/shared/tasks.json",
+    "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+    "/workspace/.simplyvibe/input/pending-actions.json",
+    "/workspace/.simplyvibe/input/event.json"
+  ],
+  "findings": [],
+  "limitations": [
+    "No exact new preview URL, candidate/head binding, runtime/asset stamp, or capture timestamp exists for this plan-review invocation; these are mandatory deferred inputs for final preview-review.",
+    "No test execution is authorized or claimed during plan-review. Local execution belongs to test-authoring and must use the real SDK/GuestBridge host harness with synthetic intercepted fixtures."
+  ]
+}

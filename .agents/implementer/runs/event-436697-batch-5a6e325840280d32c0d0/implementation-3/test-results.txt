@@ -1,0 +1,696 @@
+=== site-npm-test ===
+cwd=/workspace/src/apps/milgam-dashboard/site
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3/site-uat SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3/site-artifacts node --test tests/api-client.test.js tests/current-snapshot.test.js tests/dashboard-data.test.js tests/dashboard-machine.test.js tests/data-mappers.test.js tests/date-range.test.js tests/host-bootstrap.test.js tests/host-context.test.js tests/host-services.test.js tests/pagination.test.js tests/release-footer.test.js tests/three-dashboard-shell.test.js tests/ui-contract.test.js
+exit=0
+TAP version 13
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByMonth', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByDivision',
+#   endpoint: '/api/Entity/MilgamDashboardByDivision/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByDivision',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByDivision', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardSummary', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByCategory',
+#   endpoint: '/api/Entity/MilgamDashboardByCategory/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByCategory',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByCategory', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardClosureByCategory',
+#   endpoint: '/api/Entity/MilgamDashboardClosureByCategory/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardClosureByCategory',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardClosureByCategory', itemCount: 0 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByMonth', itemCount: 0 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 400,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 400, bodyBytes: 90 }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 401, bodyBytes: 90 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 401,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 403,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 500,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 403, bodyBytes: 90 }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 500, bodyBytes: 90 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+=== qc-tests ===
+cwd=/workspace/src/apps/milgam-dashboard
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3/qc-uat SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3/qc-artifacts SIMPLYVIBE_QC_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3/qc-browser node --test tests/qc/snapshot-qc.test.js tests/qc/app-page-browser-matrix.test.mjs tests/qc/current-batch-qc.test.mjs tests/qc/operator-reentry-race.test.mjs tests/qc/range-footer-qc.test.mjs tests/qc/remediation-cycle-2.test.mjs tests/qc/sdk-bridge-qc.test.mjs tests/qc/three-dashboard-qc.test.mjs
+exit=1
+TAP version 13
+# Subtest: T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+not ok 1 - T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+  ---
+  duration_ms: 39495.041691
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs:152:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    [{"mode":"ready","direction":"rtl","width":320,"screenshot":"/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-320.png","requests":29,"consoleErrors":["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"],"failedRequests":["POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_ABORTED","POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED"],"perf":{"dom":192,"longTasks":0},"elapsedMs":1384},{"mode":"ready","direction":"rtl","width":390,"screenshot":"/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-390.png","requests":29,"consoleErrors":["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"],"failedRequests":[],"perf":{"dom":192,"longTasks":0},"elapsedMs":1353},{"mode":"ready","direction":"rtl","width":1440,"screenshot":"/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-1440.png","requests":29,"consoleErrors":["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"],"failedRequests":["POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_ABORTED","POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED"],"perf":{"dom":192,"longTasks":0},"elapsedMs":1352},{"mode":"ready","direction":"ltr","width":320,"screenshot":"/tmp/milgam-dashboard-implementation-3/qc-browser/ready-ltr-320.png","requests":29,"consoleErrors":["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}"],"failedRequests":["POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED"],"perf":{"dom":192,"longTasks":0},"elapsedMs":1363},{"mode":"ready","direction":"ltr","width":390,"screenshot":"/tmp/milgam-dashboard-implementation-3/qc-browser/ready-ltr-390.png","requests":29,"consoleErrors":["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"],"failedRequests":[],"perf":{"dom":192,"longTasks":0},"elapsedMs":1350},{"mode":"ready","direction":"ltr","width":1440,"screenshot":"/tmp/milgam-dashboard-implementation-3/qc-browser/ready-ltr-1440.png","requests":29,"consoleErrors":["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}","[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"],"failedRequests":[],"perf":{"dom":192,"longTasks":0},"elapsedMs":1351}]
+    + actual - expected ... Lines skipped
+    
+    + [
+    +   {
+    +     consoleErrors: [
+    +       '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+    +     ],
+    +     direction: 'rtl',
+    +     elapsedMs: 1384,
+    +     failedRequests: [
+    +       'POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_ABORTED',
+    +       'POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED'
+    +     ],
+    +     mode: 'ready',
+    +     perf: {
+    +       dom: 192,
+    +       longTasks: 0
+    +     },
+    +     requests: 29,
+    +     screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-320.png',
+    +     width: 320
+    +   },
+    +   {
+    +     consoleErrors: [
+    +       '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}',
+    +       '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}',
+    +       '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}'
+    +     ],
+    +     direction: 'rtl',
+    +     elapsedMs: 1353,
+    +     failedRequests: [],
+    +     mode: 'ready',
+    +     perf: {
+    +       dom: 192,
+    +       longTasks: 0
+    +     },
+    +     requests: 29,
+    +     screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-390.png',
+    +     width: 390
+    +   },
+    +   {
+    +     consoleErrors: [
+    +       '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+    +     ],
+    +     direction: 'rtl',
+    +     elapsedMs: 1352,
+    +     failedRequests: [
+    +       'POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_ABORTED',
+    +       'POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED'
+    +     ],
+    +     mode: 'ready',
+    +     perf: {
+    ...
+    - []
+    ...
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0:
+      mode: 'ready'
+      direction: 'rtl'
+      width: 320
+      screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-320.png'
+      requests: 29
+      consoleErrors:
+        0: '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+      failedRequests:
+        0: 'POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_ABORTED'
+        1: 'POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED'
+      perf:
+        dom: 192
+        longTasks: 0
+      elapsedMs: 1384
+    1:
+      mode: 'ready'
+      direction: 'rtl'
+      width: 390
+      screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-390.png'
+      requests: 29
+      consoleErrors:
+        0: '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+        1: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}'
+        2: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}'
+      failedRequests:
+      perf:
+        dom: 192
+        longTasks: 0
+      elapsedMs: 1353
+    2:
+      mode: 'ready'
+      direction: 'rtl'
+      width: 1440
+      screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-rtl-1440.png'
+      requests: 29
+      consoleErrors:
+        0: '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+      failedRequests:
+        0: 'POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_ABORTED'
+        1: 'POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED'
+      perf:
+        dom: 192
+        longTasks: 0
+      elapsedMs: 1352
+    3:
+      mode: 'ready'
+      direction: 'ltr'
+      width: 320
+      screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-ltr-320.png'
+      requests: 29
+      consoleErrors:
+        0: '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+        1: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}'
+      failedRequests:
+        0: 'POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED'
+      perf:
+        dom: 192
+        longTasks: 0
+      elapsedMs: 1363
+    4:
+      mode: 'ready'
+      direction: 'ltr'
+      width: 390
+      screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-ltr-390.png'
+      requests: 29
+      consoleErrors:
+        0: '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+        1: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}'
+        2: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}'
+      failedRequests:
+      perf:
+        dom: 192
+        longTasks: 0
+      elapsedMs: 1350
+    5:
+      mode: 'ready'
+      direction: 'ltr'
+      width: 1440
+      screenshot: '/tmp/milgam-dashboard-implementation-3/qc-browser/ready-ltr-1440.png'
+      requests: 29
+      consoleErrors:
+        0: '[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}'
+        1: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}'
+        2: '[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}'
+      failedRequests:
+      perf:
+        dom: 192
+        longTasks: 0
+      elapsedMs: 1351
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs:166:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: T-501/T-505: current batch trace and frozen action order are exact
+ok 2 - T-501/T-505: current batch trace and frozen action order are exact
+  ---
+  duration_ms: 1.5403
+  ...
+# Subtest: T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+ok 3 - T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+  ---
+  duration_ms: 37.5504
+  ...
+# Subtest: T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+ok 4 - T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+  ---
+  duration_ms: 0.3648
+  ...
+# Subtest: T-502: duplicate or incomplete equipment populations fail atomically
+ok 5 - T-502: duplicate or incomplete equipment populations fail atomically
+  ---
+  duration_ms: 0.7029
+  ...
+# Subtest: T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+ok 6 - T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+  ---
+  duration_ms: 0.5166
+  ...
+# Subtest: T-503/T-504: zero and unknown approval data never become a false complete result
+ok 7 - T-503/T-504: zero and unknown approval data never become a false complete result
+  ---
+  duration_ms: 0.2575
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-504: every state keeps one truthful footer and no runtime data can replace metadata
+ok 8 - T-504: every state keeps one truthful footer and no runtime data can replace metadata
+  ---
+=== uat-tests ===
+cwd=/workspace/src/apps/milgam-dashboard
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3/uat-evidence SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3/uat-artifacts UAT_RUN_DIR=/tmp/milgam-dashboard-implementation-3/uat-run node --test tests/uat/app-page-browser.uat.test.mjs tests/uat/current-snapshot.uat.test.mjs tests/uat/native-permits-workflows.test.mjs tests/uat/range-footer.uat.test.mjs tests/uat/remediation-cycle-2.uat.test.mjs tests/uat/three-dashboard.uat.test.mjs tests/uat/verified-host-bridge.uat.test.mjs
+exit=1
+TAP version 13
+# Subtest: UAT-BROWSER-001..003 stateful app-page matrix uses real SDK, synthetic APIs, and current-run evidence
+not ok 1 - UAT-BROWSER-001..003 stateful app-page matrix uses real SDK, synthetic APIs, and current-run evidence
+  ---
+  duration_ms: 7823.167701
+  location: '/workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs:91:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    unexpected browser console errors: [{"error":"[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}","dir":"ltr","viewport":320},{"error":"[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}","dir":"ltr","viewport":320},{"error":"[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}","dir":"ltr","viewport":320}]
+    
+    24 !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: 24
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs:148:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# Subtest: UAT traceability covers every current structure task T-501 through T-505
+ok 2 - UAT traceability covers every current structure task T-501 through T-505
+  ---
+  duration_ms: 1.4893
+  ...
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# Subtest: UAT-201 authenticated entry loads one coherent three-report snapshot
+ok 3 - UAT-201 authenticated entry loads one coherent three-report snapshot
+  ---
+  duration_ms: 75.3513
+  ...
+# Subtest: UAT-204 exact semantics distinguish validated zero, separate units, raw dates, and unavailable classification
+ok 4 - UAT-204 exact semantics distinguish validated zero, separate units, raw dates, and unavailable classification
+  ---
+  duration_ms: 0.9373
+  ...
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'http://localhost:5500',
+#   allowedOrigins: [ 'https://localhost:5500' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'http://localhost:5500' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Failed to parse host message payload
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Unwrapping nested payload { wrapper: 'context' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he-IL',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: null
+# }
+# Subtest: UAT-202 analytical period requests remain distinct from current snapshot requests
+ok 5 - UAT-202 analytical period requests remain distinct from current snapshot requests
+  ---
+  duration_ms: 4.106
+  ...
+# Subtest: UAT-205 superseded slow responses cannot replace generation ten
+ok 6 - UAT-205 superseded slow responses cannot replace generation ten
+  ---
+  duration_ms: 0.9026
+  ...
+# Subtest: UAT-205 malformed, permission, and invalid JSON failures stay explicit without fabricated metrics
+ok 7 - UAT-205 malformed, permission, and invalid JSON failures stay explicit without fabricated metrics
+  ---
+  duration_ms: 3.4314
+  ...
+# Subtest: UAT-208 trust boundary supports revocation, late-result denial, and fresh synthetic re-entry
+ok 8 - UAT-208 trust boundary supports revocation, late-result denial, and fresh synthetic re-entry
+  ---
+  duration_ms: 2.5619
+  ...
+# Subtest: UAT-205 failed refresh retains the complete last-good snapshot
+ok 9 - UAT-205 failed refresh retains the complete last-good snapshot
+  ---
+  duration_ms: 0.3422
+  ...
+# Subtest: UAT-205/UAT-208 HTTP 500 and 401 refreshes retain last-good data and timestamp
+ok 10 - UAT-205/UAT-208 HTTP 500 and 401 refreshes retain last-good data and timestamp
+  ---
+  duration_ms: 0.7924
+  ...
+# Subtest: UAT-208 a 401 terminally denies the rejected synthetic generation
+ok 11 - UAT-208 a 401 terminally denies the rejected synthetic generation
+  ---
+  duration_ms: 2.1799
+  ...
+# Subtest: UAT-206 permit host chain uses exact unfiltered navigation and is structurally busy-locked
+ok 12 - UAT-206 permit host chain uses exact unfiltered navigation and is structurally busy-locked
+  ---
+  duration_ms: 3.4428
+  ...
+# Subtest: UAT-209 host navigation failure path preserves data and clears busy state by contract
+ok 13 - UAT-209 host navigation failure path preserves data and clears busy state by contract
+  ---
+  duration_ms: 1.1777
+  ...
+# UAT_PERFORMANCE [{"rows":0,"decodedBytes":27,"durationMs":0.006,"unique":0},{"rows":1,"decodedBytes":127,"durationMs":0.012,"unique":1},{"rows":1000,"decodedBytes":103422,"durationMs":3.17,"unique":1000},{"rows":10000,"decodedBytes":1043924,"durationMs":27.446,"unique":10000}]
+# Subtest: UAT-207 responsive bidi and accessible snapshot shell contracts are present
+=== host-harness ===
+cwd=/workspace/src/apps/milgam-dashboard
+command=env UAT_EVIDENCE_DIR=/tmp/milgam-dashboard-implementation-3/harness-evidence SIMPLYVIBE_TEST_ARTIFACT_DIR=/tmp/milgam-dashboard-implementation-3/harness-artifacts node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs
+exit=0
+TAP version 13
+# Subtest: real SDK and bridge handshake and parent Navigate command
+ok 1 - real SDK and bridge handshake and parent Navigate command
+  ---
+  duration_ms: 5.3653
+  ...
+# Subtest: revocation and new bridge session reject old pending command without effects
+ok 2 - revocation and new bridge session reject old pending command without effects
+  ---
+  duration_ms: 23.5869
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 81.482499

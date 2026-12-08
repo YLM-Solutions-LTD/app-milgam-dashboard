@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "outcome": "blocked",
+  "summary": "UAT 43/43 and the controller real-SDK/GuestBridge harness 2/2 pass with zero skips using synthetic fixtures. The required complete inventory is blocked by site npm test 73/74: site/tests/current-snapshot.test.js still supplies the superseded permit fixture and mapCurrentPermits rejects it. Future preview identity is deferred to preview-review and is not the local blocker.",
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "roles": [{
+    "role": "uat-tester",
+    "verdict": "blocked",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      ".agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/evidence.md",
+      ".agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/evidence/uat-tests.tap",
+      ".agents/uat-tester/runs/event-436697-batch-127d98a315459d9dc6f2/evidence/controller-host-harness.tap"
+    ]
+  }],
+  "findings": [{
+    "fingerprint": "uat-site-current-permits-obsolete-fixture-cycle2",
+    "role": "uat-tester",
+    "title": "Complete site inventory fails on obsolete CurrentPermits fixture",
+    "severity": "high",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-503", "T-505"],
+    "evidence": "The required site command reports 73/74 passing with one failure at site/tests/current-snapshot.test.js:19-35. The fixture does not satisfy the current CurrentPermits complete-envelope contract, so site/current-snapshot.js:136 raises DatasetValidationError before the snapshot can load.",
+    "reproduction": "cd /workspace/src/apps/milgam-dashboard/site && timeout 120s npm test"
+  }, {
+    "fingerprint": "qc-preview-identity-unavailable-cycle2",
+    "role": "uat-tester",
+    "title": "Exact controller-published preview identity is deferred",
+    "severity": "high",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-505"],
+    "evidence": "No controller-supplied exact preview URL, candidate/SHA, asset/runtime identity, or capture timestamp is present in the local inputs. This is a final preview-review obligation, not a local test-authoring blocker.",
+    "reproduction": "At preview-review, require the controller-supplied exact preview URL and candidate/runtime binding before browser assertions; do not substitute synthetic harness identity."
+  }]
+}

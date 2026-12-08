@@ -1,0 +1,676 @@
+=== qc-test ===
+cwd=/workspace/src/apps/milgam-dashboard
+cmd=node --test --test-concurrency=1 tests/qc/snapshot-qc.test.js tests/qc/app-page-analytics-negative.test.mjs tests/qc/app-page-browser-matrix.test.mjs tests/qc/current-batch-qc.test.mjs tests/qc/operator-reentry-race.test.mjs tests/qc/range-footer-qc.test.mjs tests/qc/remediation-cycle-2.test.mjs tests/qc/sdk-bridge-qc.test.mjs tests/qc/three-dashboard-qc.test.mjs
+TAP version 13
+# Subtest: T-504/T-505: category and closure app-page bodies reject every invalid fixture
+ok 1 - T-504/T-505: category and closure app-page bodies reject every invalid fixture
+  ---
+  duration_ms: 16472.566275
+  ...
+# Subtest: T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+ok 2 - T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+  ---
+  duration_ms: 39792.206255
+  ...
+# Subtest: T-501/T-505: current batch trace and frozen action order are exact
+ok 3 - T-501/T-505: current batch trace and frozen action order are exact
+  ---
+  duration_ms: 1.6428
+  ...
+# Subtest: T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+ok 4 - T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+  ---
+  duration_ms: 8.8442
+  ...
+# Subtest: T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+ok 5 - T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+  ---
+  duration_ms: 0.4179
+  ...
+# Subtest: T-502: duplicate or incomplete equipment populations fail atomically
+ok 6 - T-502: duplicate or incomplete equipment populations fail atomically
+  ---
+  duration_ms: 0.6932
+  ...
+# Subtest: T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+ok 7 - T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+  ---
+  duration_ms: 0.4716
+  ...
+# Subtest: T-503/T-504: zero and unknown approval data never become a false complete result
+ok 8 - T-503/T-504: zero and unknown approval data never become a false complete result
+  ---
+  duration_ms: 0.2399
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-504: every state keeps one truthful footer and no runtime data can replace metadata
+ok 9 - T-504: every state keeps one truthful footer and no runtime data can replace metadata
+  ---
+  duration_ms: 9.1564
+  ...
+# Subtest: T-504: untrusted synthetic postMessage cannot create an authorization context
+ok 10 - T-504: untrusted synthetic postMessage cannot create an authorization context
+  ---
+  duration_ms: 3.0025
+  ...
+# Subtest: T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+ok 11 - T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+  ---
+  duration_ms: 1.1366
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+ok 12 - T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+  ---
+  duration_ms: 17.3987
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+ok 13 - T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+  ---
+  duration_ms: 93.337801
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+ok 14 - T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+  ---
+  duration_ms: 13.5216
+  ...
+# Subtest: T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+ok 15 - T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+  ---
+  duration_ms: 33.7171
+  ...
+# Subtest: QC-301..QC-308 trace every shared task
+ok 16 - QC-301..QC-308 trace every shared task
+  ---
+  duration_ms: 1.4209
+  ...
+# Subtest: T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+ok 17 - T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+  ---
+  duration_ms: 0.6382
+  ...
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# [milgam-dashboard.mappers] Invalid MilgamDashboardByDivision data: Row 0 field DivisionName must be text
+# Subtest: T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+ok 18 - T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+  ---
+  duration_ms: 5.888
+  ...
+# Subtest: T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+ok 19 - T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+  ---
+  duration_ms: 0.7614
+  ...
+# Subtest: T-303: aggregate decimal strings normalize only for five count fields
+ok 20 - T-303: aggregate decimal strings normalize only for five count fields
+  ---
+  duration_ms: 0.546
+  ...
+# Subtest: T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+ok 21 - T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+  ---
+  duration_ms: 0.4803
+  ...
+# Subtest: T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+ok 22 - T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+  ---
+  duration_ms: 3.3134
+  ...
+# Subtest: T-305: footer truth table localizes unavailable, preview and production without invented current time
+ok 23 - T-305: footer truth table localizes unavailable, preview and production without invented current time
+  ---
+  duration_ms: 13.4191
+  ...
+# Subtest: T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+ok 24 - T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+  ---
+  duration_ms: 2.0484
+  ...
+# Subtest: cycle-2 QC traces every remediation finding to shared structure tasks
+ok 25 - cycle-2 QC traces every remediation finding to shared structure tasks
+  ---
+  duration_ms: 1.4223
+  ...
+# Subtest: T-302/T-304: 1,000-row analytical windows remain bounded, stable and cheap
+ok 26 - T-302/T-304: 1,000-row analytical windows remain bounded, stable and cheap
+  ---
+  duration_ms: 0.8914
+  ...
+# Subtest: T-302/T-304: analytical renderers window every unbounded detail collection
+ok 27 - T-302/T-304: analytical renderers window every unbounded detail collection
+  ---
+  duration_ms: 5.6028
+  ...
+# Subtest: T-303/T-304: terminal 401/403 retains last-good facts and blocks every retry until replacement
+ok 28 - T-303/T-304: terminal 401/403 retains last-good facts and blocks every retry until replacement
+  ---
+  duration_ms: 0.907
+  ...
+# Subtest: T-303/T-304: terminal UI disables toolbar retry and exposes re-entry-only guidance
+ok 29 - T-303/T-304: terminal UI disables toolbar retry and exposes re-entry-only guidance
+  ---
+  duration_ms: 1.4804
+  ...
+# Subtest: T-305: app-owned narrow-width rules contain footer fields without modifying packaged assets
+ok 30 - T-305: app-owned narrow-width rules contain footer fields without modifying packaged assets
+  ---
+  duration_ms: 2.0486
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+ok 31 - T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+  ---
+  duration_ms: 1.9796
+  ...
+# Subtest: T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+ok 32 - T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+  ---
+  duration_ms: 0.2327
+  ...
+# Subtest: T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+ok 33 - T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+  ---
+  duration_ms: 6.3408
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+ok 34 - T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+  ---
+  duration_ms: 24.7208
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'http://localhost:5500',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'http://localhost:5500' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Failed to parse host message payload
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# QC_EQUIPMENT_METRICS [{"rows":0,"decodedBytes":27,"durationsMs":[0.005,0.006,0.003,0.002,0.002]},{"rows":1,"decodedBytes":231,"durationsMs":[0.008,0.007,0.007,0.006,0.006]},{"rows":1000,"decodedBytes":207422,"durationsMs":[3.621,3.18,3.295,3.389,3.642]},{"rows":10000,"decodedBytes":2083924,"durationsMs":[26.789,25.086,30.523,27.95,26.725]}]
+# Subtest: QC-201..QC-212 traceability preserves every shared task ID
+ok 35 - QC-201..QC-212 traceability preserves every shared task ID
+  ---
+  duration_ms: 1.4644
+  ...
+# Subtest: T-201/T-203: accepted synthetic postMessage context fans out exactly three concurrent empty-body calls
+ok 36 - T-201/T-203: accepted synthetic postMessage context fans out exactly three concurrent empty-body calls
+  ---
+  duration_ms: 3.7475
+  ...
+# Subtest: T-201/T-205: an unbound object cannot construct an authorization-bearing API client
+ok 37 - T-201/T-205: an unbound object cannot construct an authorization-bearing API client
+  ---
+  duration_ms: 0.3846
+  ...
+# Subtest: T-201/T-205: synthetic postMessage trust rejects wrong source, origin, HTTP, and cross-environment API
+ok 38 - T-201/T-205: synthetic postMessage trust rejects wrong source, origin, HTTP, and cross-environment API
+  ---
+  duration_ms: 0.8826
+  ...
+# Subtest: T-201/T-203/T-205: public markers, direct access and mutation cannot cross the host capability boundary
+ok 39 - T-201/T-203/T-205: public markers, direct access and mutation cannot cross the host capability boundary
+  ---
+  duration_ms: 0.4898
+  ...
+# Subtest: T-201/T-203: late valid host message recovers once after rejected and malformed messages
+ok 40 - T-201/T-203: late valid host message recovers once after rejected and malformed messages
+  ---
+  duration_ms: 1.119
+  ...
+# Subtest: T-201/T-203/T-205: replacement authorization revokes the old generation and admits fresh re-entry
+ok 41 - T-201/T-203/T-205: replacement authorization revokes the old generation and admits fresh re-entry
+  ---
+  duration_ms: 0.6264
+  ...
+# Subtest: T-201/T-203/T-205: revocation denies late API and host-command completion
+ok 42 - T-201/T-203/T-205: revocation denies late API and host-command completion
+  ---
+  duration_ms: 0.8541
+  ...
+# Subtest: T-203: identical equipment rows deduplicate to the complete population while conflicts reject
+ok 43 - T-203: identical equipment rows deduplicate to the complete population while conflicts reject
+  ---
+  duration_ms: 0.519
+  ...
+# Subtest: T-203: current-equipment transport preserves duplicate rows for mapper deduplication
+ok 44 - T-203: current-equipment transport preserves duplicate rows for mapper deduplication
+  ---
+  duration_ms: 0.5662
+  ...
+# Subtest: T-203/T-203: strict event and permit adapters reject semantic lies and preserve valid zero
+ok 45 - T-203/T-203: strict event and permit adapters reject semantic lies and preserve valid zero
+  ---
+  duration_ms: 0.5593
+  ...
+# Subtest: T-203/T-204: representative equipment volumes stay linear, nullable and aggregate-only
+ok 46 - T-203/T-204: representative equipment volumes stay linear, nullable and aggregate-only
+  ---
+  duration_ms: 195.637
+  ...
+# Subtest: T-203: newest refresh wins and failed refresh retains only last good snapshot
+ok 47 - T-203: newest refresh wins and failed refresh retains only last good snapshot
+  ---
+  duration_ms: 0.8034
+  ...
+# Subtest: T-203/T-204: burst of ten refreshes commits generation ten with no retry storm
+ok 48 - T-203/T-204: burst of ten refreshes commits generation ten with no retry storm
+  ---
+  duration_ms: 0.581
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-302/T-303/T-304: authorization verification is single-flight while analytical and snapshot refreshes stay isolated
+ok 49 - T-302/T-303/T-304: authorization verification is single-flight while analytical and snapshot refreshes stay isolated
+  ---
+  duration_ms: 10.0462
+  ...
+# Subtest: T-205: host date and navigation boundaries preserve exact arguments and sequencing
+ok 50 - T-205: host date and navigation boundaries preserve exact arguments and sequencing
+  ---
+  duration_ms: 1.0036
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-203/T-204: static UI contract exposes one polite non-atomic status, semantic controls, focus, responsive stack and bidi
+ok 51 - T-203/T-204: static UI contract exposes one polite non-atomic status, semantic controls, focus, responsive stack and bidi
+  ---
+  duration_ms: 1.93
+  ...
+# Subtest: T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid-zero responses stay distinguishable
+ok 52 - T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid-zero responses stay distinguishable
+  ---
+  duration_ms: 2.165
+  ...
+# Subtest: T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order
+ok 53 - T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order
+  ---
+  duration_ms: 0.3676
+  ...
+# Subtest: T-205/T-203/T-204: permit navigation is exact, pending-locked, recoverable and retains focus contract
+ok 54 - T-205/T-203/T-204: permit navigation is exact, pending-locked, recoverable and retains focus contract
+  ---
+  duration_ms: 1.2237
+  ...
+# Subtest: T-201/T-204/T-202: executable dependency is same-origin and static headers enforce a token-realm CSP
+ok 55 - T-201/T-204/T-202: executable dependency is same-origin and static headers enforce a token-realm CSP
+  ---
+  duration_ms: 1.1534
+  ...
+# Subtest: T-203/T-204: source-level responsive, zoom, bidi, accessibility and bounded aggregate UI contracts
+ok 56 - T-203/T-204: source-level responsive, zoom, bidi, accessibility and bounded aggregate UI contracts
+  ---
+  duration_ms: 1.289
+  ...
+# Subtest: T-201/T-204: analytical body builder and snapshot transport remain isolated
+ok 57 - T-201/T-204: analytical body builder and snapshot transport remain isolated
+  ---
+  duration_ms: 1.155
+  ...
+# Subtest: T-201: delivered release candidate keeps current-snapshot live calls enabled
+ok 58 - T-201: delivered release candidate keeps current-snapshot live calls enabled
+  ---
+  duration_ms: 0.1093
+  ...
+# Subtest: T-202: analytical chart markup is CSP-safe and retains exact accessible values
+ok 59 - T-202: analytical chart markup is CSP-safe and retains exact accessible values
+  ---
+  duration_ms: 1.75
+  ...
+# Subtest: T-202/T-204: response-header CSP remains strict without executable relaxations
+ok 60 - T-202/T-204: response-header CSP remains strict without executable relaxations
+  ---
+  duration_ms: 0.9439
+  ...
+# Subtest: QC-401..QC-408 trace every shared structure task
+ok 61 - QC-401..QC-408 trace every shared structure task
+  ---
+  duration_ms: 1.5215
+  ...
+# Subtest: T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+ok 62 - T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+  ---
+  duration_ms: 6.5822
+  ...
+# Subtest: T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+ok 63 - T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+  ---
+  duration_ms: 2.3247
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'missing ApiAddress or access token' }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: false,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+ok 64 - T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+  ---
+  duration_ms: 2.5789
+  ...
+# Subtest: T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+ok 65 - T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+  ---
+  duration_ms: 3.0077
+  ...
+# Subtest: T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+ok 66 - T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+  ---
+  duration_ms: 2.4491
+  ...
+# Subtest: T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+ok 67 - T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+  ---
+  duration_ms: 2.3989
+  ...
+# Subtest: T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+ok 68 - T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+  ---
+  duration_ms: 14.994501
+  ...
+1..68
+# tests 68
+# suites 0
+# pass 68
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 57697.211634
+exit=0

@@ -1,0 +1,1391 @@
+{
+  "preview": "https://653a70f2.app-milgam-dashboard.pages.dev",
+  "head": "6b804cdc7ec357f59b3cefa666f0e66d6882064c",
+  "fixtureSha256": "d7259039445e95edc275c2a37adb04a22b86c6edb45da857c3fac97fa3de9460",
+  "results": [
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 320,
+      "elapsedMs": 2666,
+      "requestCount": 8,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 274,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסר"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/ready-rtl-320.png"
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 390,
+      "elapsedMs": 2648,
+      "requestCount": 8,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 274,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסר"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/ready-rtl-390.png"
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 1440,
+      "elapsedMs": 2683,
+      "requestCount": 8,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 274,
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסר"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/ready-rtl-1440.png"
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 320,
+      "elapsedMs": 2637,
+      "requestCount": 8,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 274,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסר"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/ready-ltr-320.png"
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 390,
+      "elapsedMs": 2661,
+      "requestCount": 8,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 274,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסר"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/ready-ltr-390.png"
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 1440,
+      "elapsedMs": 2668,
+      "requestCount": 8,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 275
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 362
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 235
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 82
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 67
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 364
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 240
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "contentType": "application/json",
+          "bodyBytes": 386
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 274,
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסר"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/ready-ltr-1440.png"
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "elapsedMs": 2635,
+      "requestCount": 4,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה הח"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/error-rtl-320.png"
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "elapsedMs": 2626,
+      "requestCount": 4,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        }
+      ],
+      "peakApiConcurrency": 4,
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה הח"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/error-rtl-390.png"
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "elapsedMs": 2684,
+      "requestCount": 4,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        }
+      ],
+      "peakApiConcurrency": 3,
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה הח"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/error-rtl-1440.png"
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "elapsedMs": 2640,
+      "requestCount": 4,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        }
+      ],
+      "peakApiConcurrency": 3,
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה הח"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/error-ltr-320.png"
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "elapsedMs": 2654,
+      "requestCount": 4,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        }
+      ],
+      "peakApiConcurrency": 3,
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה הח"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/error-ltr-390.png"
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "elapsedMs": 2667,
+      "requestCount": 4,
+      "apiRequests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "contentType": "application/json",
+          "bodyBytes": null
+        }
+      ],
+      "peakApiConcurrency": 3,
+      "failed": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה הח"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/error-ltr-1440.png"
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 320,
+      "elapsedMs": 3201,
+      "requestCount": 0,
+      "apiRequests": [],
+      "responses": [],
+      "peakApiConcurrency": 0,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\n"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/no-context-rtl-320.png"
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 390,
+      "elapsedMs": 3355,
+      "requestCount": 0,
+      "apiRequests": [],
+      "responses": [],
+      "peakApiConcurrency": 0,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\n"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/no-context-rtl-390.png"
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 1440,
+      "elapsedMs": 3354,
+      "requestCount": 0,
+      "apiRequests": [],
+      "responses": [],
+      "peakApiConcurrency": 0,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\n"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/no-context-rtl-1440.png"
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 320,
+      "elapsedMs": 3437,
+      "requestCount": 0,
+      "apiRequests": [],
+      "responses": [],
+      "peakApiConcurrency": 0,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\n"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/no-context-ltr-320.png"
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 390,
+      "elapsedMs": 3172,
+      "requestCount": 0,
+      "apiRequests": [],
+      "responses": [],
+      "peakApiConcurrency": 0,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\n"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/no-context-ltr-390.png"
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 1440,
+      "elapsedMs": 3379,
+      "requestCount": 0,
+      "apiRequests": [],
+      "responses": [],
+      "peakApiConcurrency": 0,
+      "failed": [],
+      "consoleErrors": [],
+      "metrics": {
+        "domNodes": 79,
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "longTasks": 0,
+        "footer": [
+          "6b804cdc7ec3 (תצוגה מקדימה)",
+          "8.12.2026, 19:35",
+          "טרם פורסם"
+        ],
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\n"
+      },
+      "burst": null,
+      "screenshot": "/tmp/milgam-perf-review-final-3/no-context-ltr-1440.png"
+    }
+  ]
+}

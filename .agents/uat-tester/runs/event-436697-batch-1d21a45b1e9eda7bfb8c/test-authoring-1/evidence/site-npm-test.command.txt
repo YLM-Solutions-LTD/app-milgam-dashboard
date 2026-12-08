@@ -1,0 +1,2 @@
+COMMAND=npm --prefix /workspace/src/apps/milgam-dashboard/site test
+CWD=/workspace/src/apps/milgam-dashboard

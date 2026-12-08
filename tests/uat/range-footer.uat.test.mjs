@@ -6,17 +6,18 @@ import { loadDashboard, loadPeriods } from "../../site/dashboard-data.js";
 import { buildInclusiveRange } from "../../site/date-range.js";
 import { mapCurrentEvents, mapCurrentPermits } from "../../site/current-snapshot.js";
 import { releaseFields, renderReleaseFooters } from "../../site/assets/release-footer.js";
+import { permitReport } from "./native-permit-fixture.mjs";
 
 const TRACE = Object.freeze({
-  "UAT-301": ["T-301", "T-302"],
-  "UAT-302": ["T-301", "T-302", "T-304"],
-  "UAT-303": ["T-303", "T-304"],
-  "UAT-304": ["T-302", "T-303", "T-304"],
-  "UAT-305": ["T-304", "T-305"]
+  "UAT-301": ["T-501", "T-504", "T-505"],
+  "UAT-302": ["T-501", "T-505"],
+  "UAT-303": ["T-502", "T-503", "T-505"],
+  "UAT-304": ["T-503", "T-504", "T-505"],
+  "UAT-305": ["T-504", "T-505"]
 });
 
 test("UAT-301 through UAT-305 trace every revision-12 task", () => {
-  assert.deepEqual([...new Set(Object.values(TRACE).flat())].sort(), ["T-301", "T-302", "T-303", "T-304", "T-305"]);
+  assert.deepEqual([...new Set(Object.values(TRACE).flat())].sort(), ["T-501", "T-502", "T-503", "T-504", "T-505"]);
 });
 
 test("UAT-301 accepts inclusive boundary, leap-day, one-day, and cross-year ranges", () => {
@@ -63,11 +64,13 @@ test("UAT-303 HTTP-200 decimal strings normalize end-to-end while unsafe forms f
     { ScopeKey: "branches", TotalCount: "8", OpenCount: "3", AsOf: "2026-10-26" }
   ], TotalCount: 3 });
   assert.deepEqual([events.overall.total, events.overall.open], [12, 5]);
-  const permits = mapCurrentPermits({ Items: [{ ValidCount: "7", MissingCount: "3", OverdueCount: "2", AsOf: "a", ValueDate: "v" }], TotalCount: 1 });
+  const permits = mapCurrentPermits(permitReport(7, 3, 2));
   assert.deepEqual([permits.valid, permits.missing, permits.overdue], [7, 3, 2]);
 
   for (const invalid of ["", " ", "+1", "-1", "1.0", "1e2", "9007199254740992", "12345678901234567", null, undefined]) {
-    assert.throws(() => mapCurrentPermits({ Items: [{ ValidCount: invalid, MissingCount: 0, OverdueCount: 0, AsOf: "a", ValueDate: "v" }], TotalCount: 1 }));
+    const fixture = permitReport(7, 3, 2);
+    fixture.Charts.CoverageGauge.Data[0].Values[0].Value = invalid;
+    assert.throws(() => mapCurrentPermits(fixture));
   }
 });
 

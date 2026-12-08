@@ -1,0 +1,2 @@
+COMMAND=node --test --test-concurrency=1 tests/qc/*.test.js tests/qc/*.test.mjs
+CWD=/workspace/src/apps/milgam-dashboard

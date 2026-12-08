@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "role": "qc-tester",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "verdict": "reject",
+  "counts": {
+    "site": {"passed": 74, "failed": 0, "skipped": 0, "total": 74},
+    "qc": {"passed": 66, "failed": 1, "skipped": 0, "total": 67},
+    "uat": {"passed": 47, "failed": 1, "skipped": 0, "total": 48},
+    "controllerHarness": {"passed": 2, "failed": 0, "skipped": 0, "total": 2},
+    "appPageMatrix": {"cellsLaunched": 18, "passed": 0, "failed": 1, "skipped": 0, "total": 1}
+  },
+  "findings": [
+    {"fingerprint": "qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2", "severity": "high", "confidence": "high", "taskIds": ["T-504", "T-505"], "title": "Required app-page matrix is not green", "evidence": "The real-SDK app-page runner launched all 18 state/direction/viewport cells, but ready cells received empty category/closure analytical response bodies and emitted invalid-response console errors plus aborted API requests; artifacts are under the current run browser-artifacts-pass directory.", "reproduction": "SIMPLYVIBE_QC_ARTIFACT_DIR=/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/browser-artifacts-pass node --test /workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs"},
+    {"fingerprint": "uat-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2", "severity": "high", "confidence": "high", "taskIds": ["T-504", "T-505"], "title": "UAT app-page matrix independently fails analytical response checks", "evidence": "UAT 47/48; tests/uat/app-page-browser.uat.test.mjs records 200/empty-body invalid JSON for category/closure responses.", "reproduction": "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/*.test.mjs"},
+    {"fingerprint": "qc-preview-identity-unavailable-cycle2", "severity": "high", "confidence": "high", "taskIds": ["T-501", "T-505"], "title": "Exact future preview identity unavailable", "status": "deferred_to_preview_review", "evidence": "No controller-supplied future preview URL/SHA/runtime stamp/capture timestamp was present.", "reproduction": "At preview-review, require exact controller URL, candidate/SHA, runtime stamp, and timestamp before assertions."}
+  ],
+  "evidence": [
+    "runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/evidence.md",
+    "runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/inventory.txt",
+    "runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/site-tests.tap",
+    "runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/qc-tests.tap",
+    "runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/uat-tests.tap",
+    "runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-2/controller-harness.tap",
+    "tests/qc/app-page-browser-matrix.test.mjs"
+  ]
+}

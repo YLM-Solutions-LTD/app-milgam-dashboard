@@ -1,0 +1,78 @@
+TAP version 13
+# Subtest: T-501/T-505: current batch trace and frozen action order are exact
+ok 1 - T-501/T-505: current batch trace and frozen action order are exact
+  ---
+  duration_ms: 1.6802
+  ...
+# Subtest: T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+ok 2 - T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+  ---
+  duration_ms: 8.2052
+  ...
+# Subtest: T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+ok 3 - T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+  ---
+  duration_ms: 0.3582
+  ...
+# Subtest: T-502: duplicate or incomplete equipment populations fail atomically
+ok 4 - T-502: duplicate or incomplete equipment populations fail atomically
+  ---
+  duration_ms: 0.6415
+  ...
+# Subtest: T-503: requirement-level missing and expired buckets reconcile with one denominator
+ok 5 - T-503: requirement-level missing and expired buckets reconcile with one denominator
+  ---
+  duration_ms: 0.4524
+  ...
+# Subtest: T-503/T-504: zero and unknown approval data never become a false complete result
+ok 6 - T-503/T-504: zero and unknown approval data never become a false complete result
+  ---
+  duration_ms: 0.1952
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-504: every state keeps one truthful footer and no runtime data can replace metadata
+ok 7 - T-504: every state keeps one truthful footer and no runtime data can replace metadata
+  ---
+  duration_ms: 7.7541
+  ...
+# Subtest: T-504: untrusted synthetic postMessage cannot create an authorization context
+ok 8 - T-504: untrusted synthetic postMessage cannot create an authorization context
+  ---
+  duration_ms: 2.72
+  ...
+# Subtest: T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+ok 9 - T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+  ---
+  duration_ms: 0.7199
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 74.8965

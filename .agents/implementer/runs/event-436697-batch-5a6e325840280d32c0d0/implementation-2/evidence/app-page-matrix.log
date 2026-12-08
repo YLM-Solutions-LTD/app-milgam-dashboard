@@ -1,0 +1,13 @@
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.goto: net::ERR_CONNECTION_REFUSED at https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Ffixture.pages.dev%2Fsite%2Findex.html
+Call log:
+[2m  - navigating to "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Ffixture.pages.dev%2Fsite%2Findex.html", waiting until "networkidle"[22m
+
+    at /workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-5a6e325840280d32c0d0/implementation-2/app-page-matrix.mjs:60:16 {
+  name: 'Error'
+}
+
+Node.js v20.20.2

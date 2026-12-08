@@ -1,0 +1,11 @@
+{
+  "pageUrl": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Ffixture.app-milgam-dashboard.pages.dev%2Findex.html%3Fmode%3Drevocation",
+  "frames": [
+    "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Ffixture.app-milgam-dashboard.pages.dev%2Findex.html%3Fmode%3Drevocation",
+    "chrome-error://chromewebdata/"
+  ],
+  "body": "",
+  "requests": [],
+  "responses": [],
+  "consoleErrors": []
+}

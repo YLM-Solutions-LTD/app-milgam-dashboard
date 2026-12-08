@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "outcome": "approve_with_findings",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "roles": [{
+    "role": "performance-reviewer",
+    "verdict": "approve_with_findings",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      ".agents/performance-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/plan.md",
+      ".agents/performance-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/evidence.md",
+      ".agents/performance-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/report.md",
+      ".agents/shared/plan.md",
+      ".agents/shared/tasks.json",
+      "/workspace/.simplyvibe/input/pending-actions.json",
+      "/workspace/.simplyvibe/input/event.json",
+      "/workspace/.simplyvibe/input/controller-host-harness/README.md"
+    ]
+  }],
+  "findings": [{
+    "fingerprint": "perf:plan:equipment-approval-performance-budgets-undefined:v1",
+    "role": "performance-reviewer",
+    "title": "Equipment/approval plan requires performance measurements without numeric budgets or volume cases",
+    "severity": "medium",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": "Plan revision 8 and tasks T-501 through T-505 require request, bytes, concurrency, data-volume, mapping/render, DOM, long-task, responsive, lifecycle-burst, and footer-cost measurements, but define no numeric maxima or registered fixture cardinalities.",
+    "reproduction": "Inspect the acceptance criteria and validation scenarios for T-501 through T-505, then attempt to classify zero/one/high-volume API and browser cases at 320x844, 390x844, and 1440x900 in RTL/LTR; no hard request, byte, concurrency, volume, timing, DOM, long-task, burst, or footer-cost thresholds are specified."
+  }],
+  "summary": "Approve with one medium, high-confidence plan finding. All five tasks were reviewed in exact frozen-action scope. The lifecycle, bounded-rendering intent, browser matrix, and truthful all-state release footer are present, but numeric performance/API budgets and high-volume cases are not registered, so efficiency cannot yet be judged reproducibly."
+}

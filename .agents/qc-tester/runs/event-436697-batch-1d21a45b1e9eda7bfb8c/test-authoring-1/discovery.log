@@ -1,0 +1,10 @@
+--- resolved roots ---
+/workspace/src/apps/milgam-dashboard/tests/qc
+/workspace/src/apps/milgam-dashboard/tests/uat
+/workspace/src/apps/milgam-dashboard/site/tests
+--- browser discovery ---
+/usr/local/bin/playwright
+Version 1.55.0
+/usr/local/lib/node_modules
+--- complete test inventory ---
+--- command roots ---

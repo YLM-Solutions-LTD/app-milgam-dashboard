@@ -1,10 +1,13 @@
-# UI designer plan — event-436697-batch-2ddf94e23c187e33fada, plan-review-3
+# UI designer preview-review approach
 
-1. `T-401`: verify Hebrew-first semantic dashboard navigation, logical RTL/LTR mirroring, 44px targets, visible focus, state isolation, and usable host-waiting/loading/no-context/empty/recoverable-error/terminal-auth/stale/ready layouts at 320, 390, and 1440 widths.
-2. `T-402`: verify management hierarchy, period/unit and unavailable semantics, reconciled atomic presentation, accessible chart equivalents, and keyboard-operable bounded disclosure.
-3. `T-403`: verify equipment KPI/status/type/division/month presentation, explicit unknown/boundary states, non-color-only legends, reconciliation, and responsive complete disclosure.
-4. `T-404`: verify approvals KPI/status/type coverage, explicit denominators/zero states, accessible Navigate behavior, and readable responsive charts/tables.
-5. `T-405`: verify bounded localized error/stale/terminal guidance, inert untrusted labels, focus recovery, atomic rendering, strict-CSP-compatible visuals, and measurable maximum-fixture UI budgets.
-6. `T-406`: compare the plan to the builder release-footer reference/assets: exactly one in-flow footer after state content, viewport-bottom placement on short screens, natural following flow on long screens, bidi isolation, mobile wrapping, localized unavailable/preview labels, and controller-stamped metadata only.
-7. `T-407`: verify current-cycle traceability for the XState finding plus every UI state, direction, viewport, keyboard/focus/zoom/overflow/CSP condition, complete inventory, actual SDK fixture, footer variants, and exact-preview metadata binding.
-8. Recheck accepted prior reports against revision 20, create a fresh ImageGen responsive reference outside runtime source, record current source/line evidence, and emit only the controller-compatible role report in the current run folder.
+1. Read the shared plan/task board, frozen remediation inputs, accepted prior reports, and harness README; identify every UI-relevant acceptance criterion and current remediation fingerprint.
+2. Inspect the exact preview identity and current rendered states using Playwright with synthetic SimplyLog host context and locally intercepted API fixtures only.
+3. Evaluate RTL/LTR, responsive layout, keyboard/focus behavior, loading, empty, validation, success, error, no-context, and exact footer behavior against the SimplyLog design baseline and task criteria.
+4. Record concrete preview/source/evidence references and stable findings in the current run, then return the controller schema verdict without modifying app source or tests.
+UI designer plan-review approach
+
+1. Read the frozen event/actions, shared plan/task board, harness README, and accepted role reports without editing them.
+2. Review T-501 through T-505 against the SimplyLog baseline: RTL/LTR structure, responsive layout, accessibility/focus, all required states, host/SDK affordances, revocation observability, and exact action order.
+3. Generate ImageGen-backed screen-design evidence when the available inputs support a meaningful screen; keep it outside site/ and treat it as guidance only.
+4. Record task-linked findings with stable fingerprints, severity/confidence, concrete reproduction, and release-footer/deferred-preview requirements.
+5. Write only this role's memory, current run evidence/report, and final controller-schema-compatible result.

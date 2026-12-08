@@ -1,0 +1,14 @@
+{
+  "verdict": "pass",
+  "scope": {"batch": "event-436697-batch-5a6e325840280d32c0d0", "app": "milgam-dashboard", "stage": "test-authoring", "cycle": 3},
+  "counts": {"passed": 192, "failed": 0, "unsupported": 0, "skipped": 0},
+  "suites": {"site": "74/74", "qc": "67/67", "uat": "49/49", "controllerHostHarness": "2/2", "appPageMatrix": "18/18", "analyticalNegativeCases": "10/10"},
+  "tasks": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "testRoot": "/workspace/src/apps/milgam-dashboard/tests/uat",
+  "runRoot": "/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-3",
+  "files": ["tests/uat/app-page-browser.uat.test.mjs", "test-authoring-3/approach.md", "test-authoring-3/cases.md", "test-authoring-3/inventory.md", "test-authoring-3/evidence.md", "test-authoring-3/evidence-final/evidence/browser-matrix/results.json", "test-authoring-3/evidence-final/evidence/browser-negative/results.json"],
+  "findings": [],
+  "deferred": [{"fingerprint": "qc-preview-identity-unavailable-cycle2", "tasks": ["T-501", "T-505"], "reason": "Exact authorized preview URL/SHA/runtime stamp is unavailable before publication; verify at preview-review."}],
+  "limitations": ["Controller README was resolved from /workspace/.simplyvibe/input/controller-host-harness/README.md because the requested /workspace/controller-host-harness/README.md alias is absent."],
+  "commands": ["cd /workspace/src/apps/milgam-dashboard/site && npm test", "cd /workspace/src/apps/milgam-dashboard && node --test tests/qc/*.test.js tests/qc/*.test.mjs", "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/*.test.mjs", "cd /workspace/src/apps/milgam-dashboard && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs"]
+}

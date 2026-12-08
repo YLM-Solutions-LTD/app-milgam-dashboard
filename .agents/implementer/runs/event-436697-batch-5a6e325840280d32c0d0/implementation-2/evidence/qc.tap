@@ -1,0 +1,1754 @@
+TAP version 13
+# Subtest: T-501/T-505: current batch trace and frozen action order are exact
+ok 1 - T-501/T-505: current batch trace and frozen action order are exact
+  ---
+  duration_ms: 2.2056
+  ...
+# Subtest: T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+ok 2 - T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+  ---
+  duration_ms: 10.8792
+  ...
+# Subtest: T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+ok 3 - T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+  ---
+  duration_ms: 0.3297
+  ...
+# Subtest: T-502: duplicate or incomplete equipment populations fail atomically
+ok 4 - T-502: duplicate or incomplete equipment populations fail atomically
+  ---
+  duration_ms: 0.6269
+  ...
+# Subtest: T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+ok 5 - T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+  ---
+  duration_ms: 0.5321
+  ...
+# Subtest: T-503/T-504: zero and unknown approval data never become a false complete result
+ok 6 - T-503/T-504: zero and unknown approval data never become a false complete result
+  ---
+  duration_ms: 0.2342
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-504: every state keeps one truthful footer and no runtime data can replace metadata
+ok 7 - T-504: every state keeps one truthful footer and no runtime data can replace metadata
+  ---
+  duration_ms: 7.2656
+  ...
+# Subtest: T-504: untrusted synthetic postMessage cannot create an authorization context
+ok 8 - T-504: untrusted synthetic postMessage cannot create an authorization context
+  ---
+  duration_ms: 2.5182
+  ...
+# Subtest: T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+ok 9 - T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+  ---
+  duration_ms: 0.7705
+  ...
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+ok 10 - T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+  ---
+  duration_ms: 18.4871
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+ok 11 - T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+  ---
+  duration_ms: 95.0596
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+ok 12 - T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+  ---
+  duration_ms: 12.5471
+  ...
+# Subtest: T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+ok 13 - T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+  ---
+  duration_ms: 33.5151
+  ...
+# Subtest: QC-301..QC-308 trace every shared task
+ok 14 - QC-301..QC-308 trace every shared task
+  ---
+  duration_ms: 1.4747
+  ...
+# Subtest: T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+ok 15 - T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+  ---
+  duration_ms: 0.6719
+  ...
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# [milgam-dashboard.mappers] Invalid MilgamDashboardByDivision data: Row 0 field DivisionName must be text
+# Subtest: T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+ok 16 - T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+  ---
+  duration_ms: 7.0709
+  ...
+# Subtest: T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+ok 17 - T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+  ---
+  duration_ms: 0.7783
+  ...
+# Subtest: T-303: aggregate decimal strings normalize only for five count fields
+not ok 18 - T-303: aggregate decimal strings normalize only for five count fields
+  ---
+  duration_ms: 0.6433
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/range-footer-qc.test.mjs:78:1'
+  failureType: 'testCodeFailure'
+  error: 'permitsDashboard returned invalid data'
+  code: 'ERR_TEST_FAILURE'
+  name: 'DatasetValidationError'
+  stack: |-
+    invalid (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:174:43)
+    requiredDate (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:171:35)
+    mapCurrentPermits (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:51:26)
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc/range-footer-qc.test.mjs:85:20)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:796:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:526:18)
+    Test.postRun (node:internal/test_runner/test:889:19)
+    Test.run (node:internal/test_runner/test:835:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+ok 19 - T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+  ---
+  duration_ms: 0.4573
+  ...
+# Subtest: T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+ok 20 - T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+  ---
+  duration_ms: 4.3446
+  ...
+# Subtest: T-305: footer truth table localizes unavailable, preview and production without invented current time
+ok 21 - T-305: footer truth table localizes unavailable, preview and production without invented current time
+  ---
+  duration_ms: 61.6199
+  ...
+# Subtest: T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+ok 22 - T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+  ---
+  duration_ms: 2.2419
+  ...
+# Subtest: cycle-2 QC traces every remediation finding to shared structure tasks
+ok 23 - cycle-2 QC traces every remediation finding to shared structure tasks
+  ---
+  duration_ms: 2.1259
+  ...
+# Subtest: T-302/T-304: 1,000-row analytical windows remain bounded, stable and cheap
+ok 24 - T-302/T-304: 1,000-row analytical windows remain bounded, stable and cheap
+  ---
+  duration_ms: 1.37
+  ...
+# Subtest: T-302/T-304: analytical renderers window every unbounded detail collection
+ok 25 - T-302/T-304: analytical renderers window every unbounded detail collection
+  ---
+  duration_ms: 7.1323
+  ...
+# Subtest: T-303/T-304: terminal 401/403 retains last-good facts and blocks every retry until replacement
+ok 26 - T-303/T-304: terminal 401/403 retains last-good facts and blocks every retry until replacement
+  ---
+  duration_ms: 0.8894
+  ...
+# Subtest: T-303/T-304: terminal UI disables toolbar retry and exposes re-entry-only guidance
+ok 27 - T-303/T-304: terminal UI disables toolbar retry and exposes re-entry-only guidance
+  ---
+  duration_ms: 1.5105
+  ...
+# Subtest: T-305: app-owned narrow-width rules contain footer fields without modifying packaged assets
+ok 28 - T-305: app-owned narrow-width rules contain footer fields without modifying packaged assets
+  ---
+  duration_ms: 2.3958
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+ok 29 - T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+  ---
+  duration_ms: 1.9778
+  ...
+# Subtest: T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+ok 30 - T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+  ---
+  duration_ms: 0.2345
+  ...
+# Subtest: T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+ok 31 - T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+  ---
+  duration_ms: 7.1731
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+ok 32 - T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+  ---
+  duration_ms: 67.5058
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'http://localhost:5500',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'http://localhost:5500' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Failed to parse host message payload
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# QC_EQUIPMENT_METRICS [{"rows":0,"decodedBytes":27,"durationsMs":[0.004,0.003,0.002,0.003,0.002]},{"rows":1,"decodedBytes":231,"durationsMs":[0.014,0.01,0.008,0.007,0.006]},{"rows":1000,"decodedBytes":207422,"durationsMs":[44.842,3.548,3.364,3.094,5.022]},{"rows":10000,"decodedBytes":2083924,"durationsMs":[27.278,26.823,29.238,27.22,25.644]}]
+# Subtest: QC-201..QC-212 traceability preserves every shared task ID
+ok 33 - QC-201..QC-212 traceability preserves every shared task ID
+  ---
+  duration_ms: 1.7431
+  ...
+# Subtest: T-201/T-203: accepted synthetic postMessage context fans out exactly three concurrent empty-body calls
+ok 34 - T-201/T-203: accepted synthetic postMessage context fans out exactly three concurrent empty-body calls
+  ---
+  duration_ms: 3.5655
+  ...
+# Subtest: T-201/T-205: an unbound object cannot construct an authorization-bearing API client
+ok 35 - T-201/T-205: an unbound object cannot construct an authorization-bearing API client
+  ---
+  duration_ms: 0.3576
+  ...
+# Subtest: T-201/T-205: synthetic postMessage trust rejects wrong source, origin, HTTP, and cross-environment API
+ok 36 - T-201/T-205: synthetic postMessage trust rejects wrong source, origin, HTTP, and cross-environment API
+  ---
+  duration_ms: 1.095
+  ...
+# Subtest: T-201/T-203/T-205: public markers, direct access and mutation cannot cross the host capability boundary
+ok 37 - T-201/T-203/T-205: public markers, direct access and mutation cannot cross the host capability boundary
+  ---
+  duration_ms: 0.4865
+  ...
+# Subtest: T-201/T-203: late valid host message recovers once after rejected and malformed messages
+ok 38 - T-201/T-203: late valid host message recovers once after rejected and malformed messages
+  ---
+  duration_ms: 1.1456
+  ...
+# Subtest: T-201/T-203/T-205: replacement authorization revokes the old generation and admits fresh re-entry
+ok 39 - T-201/T-203/T-205: replacement authorization revokes the old generation and admits fresh re-entry
+  ---
+  duration_ms: 0.642
+  ...
+# Subtest: T-201/T-203/T-205: revocation denies late API and host-command completion
+ok 40 - T-201/T-203/T-205: revocation denies late API and host-command completion
+  ---
+  duration_ms: 0.8665
+  ...
+# Subtest: T-203: identical equipment rows deduplicate to the complete population while conflicts reject
+ok 41 - T-203: identical equipment rows deduplicate to the complete population while conflicts reject
+  ---
+  duration_ms: 0.4244
+  ...
+# Subtest: T-203: current-equipment transport preserves duplicate rows for mapper deduplication
+ok 42 - T-203: current-equipment transport preserves duplicate rows for mapper deduplication
+  ---
+  duration_ms: 0.4227
+  ...
+# Subtest: T-203/T-203: strict event and permit adapters reject semantic lies and preserve valid zero
+not ok 43 - T-203/T-203: strict event and permit adapters reject semantic lies and preserve valid zero
+  ---
+  duration_ms: 0.3789
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js:192:1'
+  failureType: 'testCodeFailure'
+  error: 'permitsDashboard returned invalid data'
+  code: 'ERR_TEST_FAILURE'
+  name: 'DatasetValidationError'
+  stack: |-
+    invalid (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:174:43)
+    requiredDate (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:171:35)
+    mapCurrentPermits (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:51:26)
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js:194:20)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:796:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:526:18)
+    Test.postRun (node:internal/test_runner/test:889:19)
+    Test.run (node:internal/test_runner/test:835:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: T-203/T-204: representative equipment volumes stay linear, nullable and aggregate-only
+ok 44 - T-203/T-204: representative equipment volumes stay linear, nullable and aggregate-only
+  ---
+  duration_ms: 237.9525
+  ...
+# Subtest: T-203: newest refresh wins and failed refresh retains only last good snapshot
+ok 45 - T-203: newest refresh wins and failed refresh retains only last good snapshot
+  ---
+  duration_ms: 0.8473
+  ...
+# Subtest: T-203/T-204: burst of ten refreshes commits generation ten with no retry storm
+ok 46 - T-203/T-204: burst of ten refreshes commits generation ten with no retry storm
+  ---
+  duration_ms: 0.6255
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-302/T-303/T-304: authorization verification is single-flight while analytical and snapshot refreshes stay isolated
+ok 47 - T-302/T-303/T-304: authorization verification is single-flight while analytical and snapshot refreshes stay isolated
+  ---
+  duration_ms: 10.0256
+  ...
+# Subtest: T-205: host date and navigation boundaries preserve exact arguments and sequencing
+ok 48 - T-205: host date and navigation boundaries preserve exact arguments and sequencing
+  ---
+  duration_ms: 0.6765
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-203/T-204: static UI contract exposes one polite non-atomic status, semantic controls, focus, responsive stack and bidi
+ok 49 - T-203/T-204: static UI contract exposes one polite non-atomic status, semantic controls, focus, responsive stack and bidi
+  ---
+  duration_ms: 2.004
+  ...
+# Subtest: T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid-zero responses stay distinguishable
+ok 50 - T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid-zero responses stay distinguishable
+  ---
+  duration_ms: 2.3526
+  ...
+# Subtest: T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order
+ok 51 - T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order
+  ---
+  duration_ms: 0.3417
+  ...
+# Subtest: T-205/T-203/T-204: permit navigation is exact, pending-locked, recoverable and retains focus contract
+not ok 52 - T-205/T-203/T-204: permit navigation is exact, pending-locked, recoverable and retains focus contract
+  ---
+  duration_ms: 2.6332
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js:392:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /await services\.ready\(\);\s*await services\.executeCommand\("Navigate", \{ Url: "#\/Permits\/Dashboard" \}\)/s. Input:
+    
+    'import { israelDate } from "./israel-date.js";\n' +
+      'import { ALLOWED_HOST_ORIGINS, CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED, DATASETS, NATIVE_PERMITS_ROUTE } from "./constants.js";\n' +
+      'import { createApiClient } from "./api-client.js";\n' +
+      'import { createDashboardMachine } from "./dashboard-machine.js";\n' +
+      'import { buildInclusiveRange } from "./date-range.js";\n' +
+      'import { applyRuntimeLocale, onHostContextRevoked, summarizeContext } from "./host-context.js";\n' +
+      'import { createSnapshotController } from "./current-snapshot.js";\n' +
+      'import { equipmentBreakdowns } from "./equipment-breakdowns.js";\n' +
+      'import { createHostServices } from "./host-services.js";\n' +
+      'import { createHostBootstrap } from "./host-bootstrap.js";\n' +
+      'import { pageWindow } from "./pagination.js";\n' +
+      '\n' +
+      'const LOG_PREFIX = "[milgam-dashboard.app]";\n' +
+      '\n' +
+      'const CHART_COLORS = ["#2457d6", "#198f82", "#7a51b5", "#d27a1f", "#5d718f", "#b94a6b"];\n' +
+      'const CHART_SCALE_STEPS = 20;\n' +
+      'const DATASET_LABELS = {\n' +
+      '  [DATASETS.periods]: "תקופות הדיווח",\n' +
+      '  [DATASETS.division]: "חלוקה לפי חטיבות",\n' +
+      '  [DATASETS.summary]: "סיכום מטה וסניפים",\n' +
+      '  [DATASETS.category]: "תמהיל הקטגוריות",\n' +
+      '  [DATASETS.closure]: "זמני סגירה לפי קטגוריה",\n' +
+      '  reconciliation: "התאמת נתוני הדשבורד",\n' +
+      '  unknown: "נתוני הדשבורד"\n' +
+      '};\n' +
+      '\n' +
+      'const controlsElement = document.getElementById("controls");\n' +
+      'const stateElement = document.getElementById("state-region");\n' +
+      'const dashboardElement = document.getElementById("dashboard");\n' +
+      'const connectionElement = document.getElementById("connection-status");\n' +
+      'const snapshotContentElement = document.getElementById("snapshot-content");\n' +
+      'const snapshotStatusElement = document.getElementById("snapshot-status");\n' +
+      'const snapshotRefreshElement = document.getElementById("snapshot-refresh");\n' +
+      'const dashboardTabs = [...document.querySelectorAll("[data-dashboard-tab]")];\n' +
+      'const dashboardPanels = [...document.querySelectorAll("[data-dashboard-panel]")];\n' +
+      '\n' +
+      'let service = null;\n' +
+      'let pendingContext = null;\n' +
+      'let hostTimeout = null;\n' +
+      'let lastStateValue = null;\n' +
+      'let snapshotController = null;\n' +
+      'let hostServices = null;\n' +
+      'let permitNavigationPending = false;\n' +
+      'let activeContext = null;\n' +
+      'let refreshPending = null;\n' +
+      'let refreshAnalyticsRequested = false;\n' +
+      'let renderedDashboardData = null;\n' +
+      'const detailPages = { division: 0, categoryHeadquarters: 0, categoryBranches: 0, closureHeadquarters: 0, closureBranches: 0 };\n' +
+      '\n' +
+      'function selectDashboardTab(key, { focus = false } = {}) {\n' +
+      '  dashboardTabs.forEach((tab) => {\n' +
+      '    const selected = tab.dataset.dashboardTab === key;\n' +
+      '    tab.setAttribute("aria-selected", String(selected));\n' +
+      '    tab.tabIndex = selected ? 0 : -1;\n' +
+      '    if (selected && focus) tab.focus();\n' +
+      '  });\n' +
+      '  dashboardPanels.forEach((panel) => { panel.hidden = panel.dataset.dashboardPanel !== key; });\n' +
+      '}\n' +
+      '\n' +
+      'dashboardTabs.forEach((tab, index) => {\n' +
+      '  tab.addEventListener("click", () => selectDashboardTab(tab.dataset.dashboardTab));\n' +
+      '  tab.addEventListener("keydown", (event) => {\n' +
+      '    if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;\n' +
+      '    event.preventDefault();\n' +
+      '    const direction = document.documentElement.dir === "rtl" ? -1 : 1;\n' +
+      '    let next = index;\n' +
+      '    if (event.key === "Home") next = 0;\n' +
+      '    else if (event.key === "End") next = dashboardTabs.length - 1;\n' +
+      '    else next = (index + (event.key === "ArrowRight" ? direction : -direction) + dashboardTabs.length) % dashboardTabs.length;\n' +
+      '    selectDashboardTab(dashboardTabs[next].dataset.dashboardTab, { focus: true });\n' +
+      '  });\n' +
+      '});\n' +
+      '\n' +
+      'console.info(LOG_PREFIX, "Bootstrapping mini-app", {\n' +
+      '  title: document.title,\n' +
+      '  userAgent: navigator.userAgent,\n' +
+      '  allowedOrigins: ALLOWED_HOST_ORIGINS,\n' +
+      '  xstateReady: Boolean(window.XState)\n' +
+      '});\n' +
+      '\n' +
+      'function traceState(state) {\n' +
+      '  const snapshot = {\n' +
+      '    state: state.value,\n' +
+      '    hostTimedOut: state.context.hostTimedOut,\n' +
+      '    selectedRange: state.context.selectedRange,\n' +
+      '    hasRuntime: Boolean(state.context.runtime),\n' +
+      '    requestStage: state.context.requestStage,\n' +
+      '    requestId: state.context.requestId,\n' +
+      '    error: state.context.error ? {\n' +
+      '      name: state.context.error.name,\n' +
+      '      kind: state.context.error.kind,\n' +
+      '      status: state.context.error.status,\n' +
+      '      dataset: state.context.error.dataset\n' +
+      '    } : null,\n' +
+      '    datasetCount: {\n' +
+      '      periods: state.context.periods?.length || 0\n' +
+      '    }\n' +
+      '  };\n' +
+      '  if (snapshot.state !== lastStateValue) {\n' +
+      '    console.info(LOG_PREFIX, "State transition", snapshot);\n' +
+      '    lastStateValue = snapshot.state;\n' +
+      '  }\n' +
+      '}\n' +
+      '\n' +
+      'function acceptHostContext(context, client) {\n' +
+      '    const priorSnapshot = snapshotController?.getState();\n' +
+      '    activeContext = context;\n' +
+      '    console.info(LOG_PREFIX, "Host context callback invoked", summarizeContext(context));\n' +
+      '    applyRuntimeLocale(context, document);\n' +
+      '    hostServices = createHostServices(context, client);\n' +
+      '    snapshotController?.dispose();\n' +
+      '    snapshotController = null;\n' +
+      '    if (CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED) {\n' +
+      '      snapshotController = createSnapshotController({\n' +
+      '        client: createApiClient(context),\n' +
+      '        onChange: renderSnapshot,\n' +
+      '        initialData: priorSnapshot?.lastGoodData || null,\n' +
+      '        initialRefreshedAt: priorSnapshot?.refreshedAt || null\n' +
+      '      });\n' +
+      '      void snapshotController.refresh();\n' +
+      '    } else {\n' +
+      '      renderSnapshot({ status: "disabled", data: null });\n' +
+      '    }\n' +
+      '    console.info(LOG_PREFIX, "Locale applied", {\n' +
+      '      lang: document.documentElement.lang,\n' +
+      '      dir: document.documentElement.dir\n' +
+      '    });\n' +
+      '    clearTimeout(hostTimeout);\n' +
+      '    if (service) service.send({ type: "HOST_CONTEXT_RECEIVED", context });\n' +
+      '    else pendingContext = context;\n' +
+      '}\n' +
+      '\n' +
+      'const hostBootstrap = createHostBootstrap({\n' +
+      '  windowObject: window,\n' +
+      '  onContext: acceptHostContext\n' +
+      '});\n' +
+      '\n' +
+      'const removeRevocationListener = onHostContextRevoked((context) => {\n' +
+      '  if (context !== activeContext) return;\n' +
+      '  activeContext = null;\n' +
+      '  hostServices = null;\n' +
+      '  snapshotController?.invalidate();\n' +
+      '  if (service) service.send("HOST_CONTEXT_REVOKED");\n' +
+      '});\n' +
+      '\n' +
+      'const machine = createDashboardMachine(window.XState);\n' +
+      'service = window.XState.interpret(machine).onTransition((state) => {\n' +
+      '  traceState(state);\n' +
+      '  render(state);\n' +
+      '});\n' +
+      'service.start();\n' +
+      'console.info(LOG_PREFIX, "State machine started");\n' +
+      'void hostBootstrap.connect().catch((error) => {\n' +
+      '  console.warn(LOG_PREFIX, "Verified host handshake failed", { code: error?.code || "HOST_UNAVAILABLE" });\n' +
+      '});\n' +
+      '\n' +
+      'if (pendingContext) service.send({ type: "HOST_CONTEXT_RECEIVED", context: pendingContext });\n' +
+      'hostTimeout = window.setTimeout(() => {\n' +
+      '  console.warn(LOG_PREFIX, "Host connection timed out");\n' +
+      '  service.send("HOST_TIMEOUT");\n' +
+      '}, 3000);\n' +
+      '\n' +
+      'window.addEventListener("message", (event) => {\n' +
+      '  if (!event || !event.data) return;\n' +
+      '  if (event.data?.type === "simplylog-host-ready") {\n' +
+      '    console.info(LOG_PREFIX, "Received host control ping", { origin: event.origin });\n' +
+      '  }\n' +
+      '});\n' +
+      '\n' +
+      'window.addEventListener("pagehide", () => {\n' +
+      '  console.info(LOG_PREFIX, "Page hiding; cleaning up");\n' +
+      '  clearTimeout(hostTimeout);\n' +
+      '  hostBootstrap.dispose();\n' +
+      '  removeRevocationListener();\n' +
+      '  snapshotController?.dispose();\n' +
+      '  service.stop();\n' +
+      '}, { once: true });\n' +
+      '\n' +
+      'snapshotRefreshElement.addEventListener("click", () => { void refreshAuthorization(); });\n' +
+      '\n' +
+      'function refreshAnalyticsAuthorization() {\n' +
+      '  refreshAnalyticsRequested = true;\n' +
+      '  if (refreshPending) return refreshPending;\n' +
+      '  refreshPending = (async () => {\n' +
+      '    try {\n' +
+      '      const previousContext = activeContext;\n' +
+      '      const verified = await hostBootstrap.verify();\n' +
+      '      if (verified.context !== previousContext || activeContext !== previousContext) return; // Fresh re-entry already loads its data.\n' +
+      '      if (refreshAnalyticsRequested) service.send("REFRESH");\n' +
+      '    } catch (error) {\n' +
+      '      console.warn(LOG_PREFIX, "Host reauthorization failed", { code: error?.code || "HOST_UNAVAILABLE" });\n' +
+      '    } finally {\n' +
+      '      refreshPending = null;\n' +
+      '      refreshAnalyticsRequested = false;\n' +
+      '      if (snapshotController) renderSnapshot(snapshotController.getState());\n' +
+      '      if (service) renderControls(service.state);\n' +
+      '    }\n' +
+      '  })();\n' +
+      '  snapshotRefreshElement.disabled = true;\n' +
+      '  const analyticalRefresh = controlsElement.querySelector("#refresh-button");\n' +
+      '  if (analyticalRefresh) analyticalRefresh.disabled = true;\n' +
+      '  return refreshPending;\n' +
+      '}\n' +
+      '\n' +
+      'function refreshAuthorization() { return refreshSnapshot(); }\n' +
+      '\n' +
+      'async function refreshSnapshot() {\n' +
+      '  if (refreshPending) return refreshPending;\n' +
+      '  refreshPending = (async () => {\n' +
+      '    try {\n' +
+      '      const previousContext = activeContext;\n' +
+      '      const verified = await hostBootstrap.verify();\n' +
+      '      if (verified.context === previousContext && activeContext === previousContext) await snapshotController?.refresh();\n' +
+      '    } catch (error) {\n' +
+      '      console.warn(LOG_PREFIX, "Snapshot reauthorization failed", { code: error?.code || "HOST_UNAVAILABLE" });\n' +
+      '    } finally {\n' +
+      '      refreshPending = null;\n' +
+      '      if (snapshotController) renderSnapshot(snapshotController.getState());\n' +
+      '      if (service) renderControls(service.state);\n' +
+      '    }\n' +
+      '  })();\n' +
+      '  snapshotRefreshElement.disabled = true;\n' +
+      '  return refreshPending;\n' +
+      '}\n' +
+      '\n' +
+      'async function dispatchAuthorized(event) {\n' +
+      '  try {\n' +
+      '    const previousContext = activeContext;\n' +
+      '    const verified = await hostBootstrap.verify();\n' +
+      '    if (verified.context === previousContext) service.send(event);\n' +
+      '  } catch (error) {\n' +
+      '    console.warn(LOG_PREFIX, "Host reauthorization failed", { code: error?.code || "HOST_UNAVAILABLE" });\n' +
+      '  }\n' +
+      '}\n' +
+      '\n' +
+      'function render(state) {\n' +
+      '  console.debug(LOG_PREFIX, "Rendering", {\n' +
+      '    isReady: state.matches("ready"),\n' +
+      '    state: state.value,\n' +
+      '    hasData: Boolean(state.context.data),\n' +
+      '    periods: state.context.periods?.length || 0\n' +
+      '  });\n' +
+      '  renderConnection(state);\n' +
+      '  renderControls(state);\n' +
+      '\n' +
+      '  if (state.matches("ready")) {\n' +
+      '    stateElement.replaceChildren();\n' +
+      '    if (renderedDashboardData !== state.context.data) {\n' +
+      '      renderedDashboardData = state.context.data;\n' +
+      '      Object.keys(detailPages).forEach((key) => { detailPages[key] = 0; });\n' +
+      '    }\n' +
+      '    dashboardElement.innerHTML = renderDashboard(state.context.data);\n' +
+      '    bindDetailPaging(state.context.data);\n' +
+      '    return;\n' +
+      '  }\n' +
+      '\n' +
+      '  dashboardElement.replaceChildren();\n' +
+      '  stateElement.innerHTML = renderStateCard(state);\n' +
+      '  bindStateActions();\n' +
+      '}\n' +
+      '\n' +
+      'function renderConnection(state) {\n' +
+      '  const connected = !state.mat'... 21746 more characters
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    import { israelDate } from "./israel-date.js";
+    import { ALLOWED_HOST_ORIGINS, CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED, DATASETS, NATIVE_PERMITS_ROUTE } from "./constants.js";
+    import { createApiClient } from "./api-client.js";
+    import { createDashboardMachine } from "./dashboard-machine.js";
+    import { buildInclusiveRange } from "./date-range.js";
+    import { applyRuntimeLocale, onHostContextRevoked, summarizeContext } from "./host-context.js";
+    import { createSnapshotController } from "./current-snapshot.js";
+    import { equipmentBreakdowns } from "./equipment-breakdowns.js";
+    import { createHostServices } from "./host-services.js";
+    import { createHostBootstrap } from "./host-bootstrap.js";
+    import { pageWindow } from "./pagination.js";
+    
+    const LOG_PREFIX = "[milgam-dashboard.app]";
+    
+    const CHART_COLORS = ["#2457d6", "#198f82", "#7a51b5", "#d27a1f", "#5d718f", "#b94a6b"];
+    const CHART_SCALE_STEPS = 20;
+    const DATASET_LABELS = {
+      [DATASETS.periods]: "תקופות הדיווח",
+      [DATASETS.division]: "חלוקה לפי חטיבות",
+      [DATASETS.summary]: "סיכום מטה וסניפים",
+      [DATASETS.category]: "תמהיל הקטגוריות",
+      [DATASETS.closure]: "זמני סגירה לפי קטגוריה",
+      reconciliation: "התאמת נתוני הדשבורד",
+      unknown: "נתוני הדשבורד"
+    };
+    
+    const controlsElement = document.getElementById("controls");
+    const stateElement = document.getElementById("state-region");
+    const dashboardElement = document.getElementById("dashboard");
+    const connectionElement = document.getElementById("connection-status");
+    const snapshotContentElement = document.getElementById("snapshot-content");
+    const snapshotStatusElement = document.getElementById("snapshot-status");
+    const snapshotRefreshElement = document.getElementById("snapshot-refresh");
+    const dashboardTabs = [...document.querySelectorAll("[data-dashboard-tab]")];
+    const dashboardPanels = [...document.querySelectorAll("[data-dashboard-panel]")];
+    
+    let service = null;
+    let pendingContext = null;
+    let hostTimeout = null;
+    let lastStateValue = null;
+    let snapshotController = null;
+    let hostServices = null;
+    let permitNavigationPending = false;
+    let activeContext = null;
+    let refreshPending = null;
+    let refreshAnalyticsRequested = false;
+    let renderedDashboardData = null;
+    const detailPages = { division: 0, categoryHeadquarters: 0, categoryBranches: 0, closureHeadquarters: 0, closureBranches: 0 };
+    
+    function selectDashboardTab(key, { focus = false } = {}) {
+      dashboardTabs.forEach((tab) => {
+        const selected = tab.dataset.dashboardTab === key;
+        tab.setAttribute("aria-selected", String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        if (selected && focus) tab.focus();
+      });
+      dashboardPanels.forEach((panel) => { panel.hidden = panel.dataset.dashboardPanel !== key; });
+    }
+    
+    dashboardTabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => selectDashboardTab(tab.dataset.dashboardTab));
+      tab.addEventListener("keydown", (event) => {
+        if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(event.key)) return;
+        event.preventDefault();
+        const direction = document.documentElement.dir === "rtl" ? -1 : 1;
+        let next = index;
+        if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = dashboardTabs.length - 1;
+        else next = (index + (event.key === "ArrowRight" ? direction : -direction) + dashboardTabs.length) % dashboardTabs.length;
+        selectDashboardTab(dashboardTabs[next].dataset.dashboardTab, { focus: true });
+      });
+    });
+    
+    console.info(LOG_PREFIX, "Bootstrapping mini-app", {
+      title: document.title,
+      userAgent: navigator.userAgent,
+      allowedOrigins: ALLOWED_HOST_ORIGINS,
+      xstateReady: Boolean(window.XState)
+    });
+    
+    function traceState(state) {
+      const snapshot = {
+        state: state.value,
+        hostTimedOut: state.context.hostTimedOut,
+        selectedRange: state.context.selectedRange,
+        hasRuntime: Boolean(state.context.runtime),
+        requestStage: state.context.requestStage,
+        requestId: state.context.requestId,
+        error: state.context.error ? {
+          name: state.context.error.name,
+          kind: state.context.error.kind,
+          status: state.context.error.status,
+          dataset: state.context.error.dataset
+        } : null,
+        datasetCount: {
+          periods: state.context.periods?.length || 0
+        }
+      };
+      if (snapshot.state !== lastStateValue) {
+        console.info(LOG_PREFIX, "State transition", snapshot);
+        lastStateValue = snapshot.state;
+      }
+    }
+    
+    function acceptHostContext(context, client) {
+        const priorSnapshot = snapshotController?.getState();
+        activeContext = context;
+        console.info(LOG_PREFIX, "Host context callback invoked", summarizeContext(context));
+        applyRuntimeLocale(context, document);
+        hostServices = createHostServices(context, client);
+        snapshotController?.dispose();
+        snapshotController = null;
+        if (CURRENT_SNAPSHOT_LIVE_CALLS_ENABLED) {
+          snapshotController = createSnapshotController({
+            client: createApiClient(context),
+            onChange: renderSnapshot,
+            initialData: priorSnapshot?.lastGoodData || null,
+            initialRefreshedAt: priorSnapshot?.refreshedAt || null
+          });
+          void snapshotController.refresh();
+        } else {
+          renderSnapshot({ status: "disabled", data: null });
+        }
+        console.info(LOG_PREFIX, "Locale applied", {
+          lang: document.documentElement.lang,
+          dir: document.documentElement.dir
+        });
+        clearTimeout(hostTimeout);
+        if (service) service.send({ type: "HOST_CONTEXT_RECEIVED", context });
+        else pendingContext = context;
+    }
+    
+    const hostBootstrap = createHostBootstrap({
+      windowObject: window,
+      onContext: acceptHostContext
+    });
+    
+    const removeRevocationListener = onHostContextRevoked((context) => {
+      if (context !== activeContext) return;
+      activeContext = null;
+      hostServices = null;
+      snapshotController?.invalidate();
+      if (service) service.send("HOST_CONTEXT_REVOKED");
+    });
+    
+    const machine = createDashboardMachine(window.XState);
+    service = window.XState.interpret(machine).onTransition((state) => {
+      traceState(state);
+      render(state);
+    });
+    service.start();
+    console.info(LOG_PREFIX, "State machine started");
+    void hostBootstrap.connect().catch((error) => {
+      console.warn(LOG_PREFIX, "Verified host handshake failed", { code: error?.code || "HOST_UNAVAILABLE" });
+    });
+    
+    if (pendingContext) service.send({ type: "HOST_CONTEXT_RECEIVED", context: pendingContext });
+    hostTimeout = window.setTimeout(() => {
+      console.warn(LOG_PREFIX, "Host connection timed out");
+      service.send("HOST_TIMEOUT");
+    }, 3000);
+    
+    window.addEventListener("message", (event) => {
+      if (!event || !event.data) return;
+      if (event.data?.type === "simplylog-host-ready") {
+        console.info(LOG_PREFIX, "Received host control ping", { origin: event.origin });
+      }
+    });
+    
+    window.addEventListener("pagehide", () => {
+      console.info(LOG_PREFIX, "Page hiding; cleaning up");
+      clearTimeout(hostTimeout);
+      hostBootstrap.dispose();
+      removeRevocationListener();
+      snapshotController?.dispose();
+      service.stop();
+    }, { once: true });
+    
+    snapshotRefreshElement.addEventListener("click", () => { void refreshAuthorization(); });
+    
+    function refreshAnalyticsAuthorization() {
+      refreshAnalyticsRequested = true;
+      if (refreshPending) return refreshPending;
+      refreshPending = (async () => {
+        try {
+          const previousContext = activeContext;
+          const verified = await hostBootstrap.verify();
+          if (verified.context !== previousContext || activeContext !== previousContext) return; // Fresh re-entry already loads its data.
+          if (refreshAnalyticsRequested) service.send("REFRESH");
+        } catch (error) {
+          console.warn(LOG_PREFIX, "Host reauthorization failed", { code: error?.code || "HOST_UNAVAILABLE" });
+        } finally {
+          refreshPending = null;
+          refreshAnalyticsRequested = false;
+          if (snapshotController) renderSnapshot(snapshotController.getState());
+          if (service) renderControls(service.state);
+        }
+      })();
+      snapshotRefreshElement.disabled = true;
+      const analyticalRefresh = controlsElement.querySelector("#refresh-button");
+      if (analyticalRefresh) analyticalRefresh.disabled = true;
+      return refreshPending;
+    }
+    
+    function refreshAuthorization() { return refreshSnapshot(); }
+    
+    async function refreshSnapshot() {
+      if (refreshPending) return refreshPending;
+      refreshPending = (async () => {
+        try {
+          const previousContext = activeContext;
+          const verified = await hostBootstrap.verify();
+          if (verified.context === previousContext && activeContext === previousContext) await snapshotController?.refresh();
+        } catch (error) {
+          console.warn(LOG_PREFIX, "Snapshot reauthorization failed", { code: error?.code || "HOST_UNAVAILABLE" });
+        } finally {
+          refreshPending = null;
+          if (snapshotController) renderSnapshot(snapshotController.getState());
+          if (service) renderControls(service.state);
+        }
+      })();
+      snapshotRefreshElement.disabled = true;
+      return refreshPending;
+    }
+    
+    async function dispatchAuthorized(event) {
+      try {
+        const previousContext = activeContext;
+        const verified = await hostBootstrap.verify();
+        if (verified.context === previousContext) service.send(event);
+      } catch (error) {
+        console.warn(LOG_PREFIX, "Host reauthorization failed", { code: error?.code || "HOST_UNAVAILABLE" });
+      }
+    }
+    
+    function render(state) {
+      console.debug(LOG_PREFIX, "Rendering", {
+        isReady: state.matches("ready"),
+        state: state.value,
+        hasData: Boolean(state.context.data),
+        periods: state.context.periods?.length || 0
+      });
+      renderConnection(state);
+      renderControls(state);
+    
+      if (state.matches("ready")) {
+        stateElement.replaceChildren();
+        if (renderedDashboardData !== state.context.data) {
+          renderedDashboardData = state.context.data;
+          Object.keys(detailPages).forEach((key) => { detailPages[key] = 0; });
+        }
+        dashboardElement.innerHTML = renderDashboard(state.context.data);
+        bindDetailPaging(state.context.data);
+        return;
+      }
+    
+      dashboardElement.replaceChildren();
+      stateElement.innerHTML = renderStateCard(state);
+      bindStateActions();
+    }
+    
+    function renderConnection(state) {
+      const connected = !state.matches("awaitingHost");
+      connectionElement.innerHTML = `
+        <span class="status-dot${connected ? " connected" : ""}" aria-hidden="true"></span>
+        <span>${connected ? "מחובר ל-SimplyLog" : "ממתין לחיבור מאובטח"}</span>
+      `;
+    }
+    
+    function renderControls(state) {
+      const { selectedRange, refreshedAt } = state.context;
+      const periodLoading = state.matches("awaitingHost") || state.matches("loadingPeriods") || !selectedRange;
+      const refreshed = refreshedAt ? formatDateTime(refreshedAt) : "טרם בוצע רענון";
+    
+      controlsElement.innerHTML = `
+        <div class="field">
+          <label for="from-date">מתאריך</label>
+          <input id="from-date" type="date" min="1753-01-01" max="9999-12-31" value="${selectedRange?.from || ""}" aria-describedby="range-error" ${periodLoading ? "disabled" : ""}>
+        </div>
+        <div class="field">
+          <label for="to-date">עד תאריך (כולל)</label>
+          <input id="to-date" type="date" min="1753-01-01" max="9999-12-31" value="${selectedRange?.to || ""}" aria-describedby="range-error" ${periodLoading ? "disabled" : ""}>
+        </div>
+        <button id="apply-range" class="button button-primary" type="button" ${periodLoading || refreshPending ? "disabled" : ""}>החלת טווח</button>
+        <button id="refresh-button" class="button" type="button" ${!selectedRange || refreshPending ? "disabled" : ""}>רענון נתונים</button>
+        <span class="refresh-note">עדכון אחרון: ${escapeHtml(refreshed)}</span>
+        <p id="range-error" class="range-error" role="alert" aria-live="assertive"></p>
+      `;
+    
+      controlsElement.querySelector("#apply-range")?.addEventListener("click", () => {
+        const fromInput = controlsElement.querySelector("#from-date");
+        const toInput = controlsElement.querySelector("#to-date");
+        try {
+          const range = buildInclusiveRange(fromInput.value, toInput.value);
+          fromInput.removeAttribute("aria-invalid");
+          toInput.removeAttribute("aria-invalid");
+          void dispatchAuthorized({ type: "RANGE_APPLIED", range });
+        } catch (error) {
+          const focusTarget = !fromInput.value ? fromInput : toInput;
+          focusTarget.setAttribute("aria-invalid", "true");
+          controlsElement.querySelector("#range-error").textContent = "יש להזין טווח תאריכים תקין; תאריך ההתחלה אינו יכול להיות אחרי תאריך הסיום.";
+          focusTarget.focus();
+        }
+      });
+      controlsElement.querySelector("#refresh-button")?.addEventListener("click", () => {
+        void refreshAnalyticsAuthorization();
+      });
+    }
+    
+    function renderSnapshot(state) {
+      renderEquipmentBreakdowns(state);
+      renderPermitDetails(state);
+      const terminal = state.terminalAuthorization === true;
+      snapshotRefreshElement.disabled = Boolean(refreshPending) || state.status === "loading" || state.status === "disabled" || terminal;
+      if (state.status === "disabled") {
+        snapshotStatusElement.textContent = "תמונת המצב הנוכחית אינה מופעלת בסביבה זו.";
+        snapshotContentElement.replaceChildren();
+        return;
+      }
+      if (state.status === "loading" && !state.data) {
+        snapshotStatusElement.textContent = "טוען תמונת מצב נוכחית…";
+        snapshotContentElement.replaceChildren();
+        return;
+      }
+      if (state.status === "error") {
+        snapshotStatusElement.innerHTML = terminal
+          ? "ההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים."
+          : 'לא ניתן לטעון את תמונת המצב. <button class="link-button" data-snapshot-retry type="button">נסו שוב</button>';
+        snapshotContentElement.replaceChildren();
+        snapshotStatusElement.querySelector("[data-snapshot-retry]")?.addEventListener("click", () => { void refreshSnapshot(); });
+        return;
+      }
+      if (!state.data) return;
+      const stale = state.status === "stale";
+      snapshotStatusElement.innerHTML = stale
+        ? (terminal
+          ? "הנתונים המוצגים הם העדכון התקין האחרון. ההרשאה פגה; יש להיכנס מחדש דרך SimplyLog כדי לרענן."
+          : 'הנתונים המוצגים הם העדכון התקין האחרון. הרענון נכשל. <button class="link-button" data-snapshot-retry type="button">נסו שוב</button>')
+        : `עודכן: ${escapeHtml(israelDate(state.data.events.asOf, true))}`;
+      snapshotContentElement.innerHTML = renderSnapshotContent(state.data);
+      snapshotStatusElement.querySelector("[data-snapshot-retry]")?.addEventListener("click", () => { void refreshSnapshot(); });
+      snapshotContentElement.querySelectorAll("[data-permit]").forEach((button) => button.addEventListener("click", navigateToPermits));
+    }
+    
+    function renderPermitDetails(state) {
+      const panel = document.getElementById("permit-details");
+      if (!panel) return;
+      const permits = state.data?.permits;
+      if (state.terminalAuthorization || permits?.total == null) {
+        panel.textContent = state.status === "loading" ? "טוען נתוני אישורים…" : "נתוני האישורים אינם זמינים כעת.";
+        return;
+      }
+      const rows = [
+        ["בתוקף כולל לקראת פקיעה", permits.valid], ["לקראת פקיעה", permits.approaching],
+        ["פג תוקף", permits.expired], ["פג תוקף זמן רב", permits.veryLate], ["חסר", permits.missing]
+      ];
+      const status = state.status === "stale" ? "נתונים מהעדכון התקין האחרון · " : "";
+      panel.innerHTML = `<p>${status}נכון לתאריך <bdi>${israelDate(permits.valueDate)}</bdi></p>
+        <h3>כיסוי אישורים: ${formatInteger(permits.valid)} מתוך ${formatInteger(permits.total)} (${formatPercent(permits.valid, permits.total)})</h3>
+        <table><thead><tr><th scope="col">מצב האישור</th><th scope="col">מספר דרישות</th></tr></thead><tbody>
+        ${rows.map(([label, value]) => `<tr><th scope="row">${label}</th><td>${formatInteger(value)}</td></tr>`).join("")}
+        </tbody></table><button class="link-button" type="button" data-permit="all">פתיחת לוח האישורים</button>`;
+      panel.querySelector("[data-permit]").addEventListener("click", navigateToPermits);
+    }
+    
+    function renderEquipmentBreakdowns(state) {
+      const grid = document.getElementById("equipment-breakdowns");
+      const description = document.getElementById("equipment-description");
+      if (!grid || !description) return;
+      const equipment = state.data?.equipment;
+      if (state.terminalAuthorization || !equipment || !Array.isArray(equipment.facts)) {
+        grid.replaceChildren();
+        description.textContent = state.status === "loading" ? "טוען נתוני ציוד…" : "נתוני הציוד אינם זמינים כעת.";
+        return;
+      }
+      const prefix = state.status === "stale" ? "נתונים מהעדכון התקין האחרון. " : "";
+      description.textContent = prefix + (equipment.total
+        ? `בכל פילוח נספרים אותם ${formatInteger(equipment.total)} פריטי ציוד פעם אחת. מצב הפעילות הוא כפי שנרשם; התאריכים הם התאריכים הרשומים בכרטיס הציוד לפי חודש לוח השנה בישראל. סוג ציוד מוצג רק כשסופק שם מאומת; אחרת מוצג "סוג ציוד לא זמין".`
+        : "לא נמצאו פריטי ציוד.");
+      grid.innerHTML = equipment.total ? equipmentBreakdowns(equipment.facts).map(({ title, rows }) =>
+        `<article class="panel"><h3>${escapeHtml(title)}</h3><table><thead><tr><th scope="col">קבוצה</th><th scope="col">פריטי ציוד</th></tr></thead><tbody>${rows.map(([label, count]) =>
+          `<tr><th scope="row">${escapeHtml(label)}</th><td>${formatInteger(count)}</td></tr>`).join("")}</tbody></table></article>`
+      ).join("") : "";
+    }
+    
+    function renderSnapshotContent(data) {
+      const eventRow = (label, value) => `<div class="snapshot-event"><strong>${label}</strong><span>${formatInteger(value.total)} סה״כ · ${formatInteger(value.open)} פתוחים</span></div>`;
+      const permit = (key, label, value) => `<button class="permit-metric" type="button" data-permit="${key}" aria-label="${label}: ${formatInteger(value)}; פתיחת לוח האישורים"><span>${label}</span><strong>${formatInteger(value)}</strong><small>פתיחת לוח האישורים</small></button>`;
+      return `<div class="snapshot-grid">
+        <article class="snapshot-card"><h3>אירועים בכל התקופות</h3>${eventRow("כלל האתרים", data.events.overall)}${eventRow("מטה", data.events.headquarters)}${eventRow("סניפים", data.events.branches)}</article>
+        <article class="snapshot-card"><h3>אישורים</h3><div class="permit-grid">${permit("valid", "בתוקף כולל לקראת פקיעה", data.permits.valid)}${permit("missing", "חסרים", data.permits.missing)}${permit("overdue", "באיחור", data.permits.overdue)}</div><p class="snapshot-date">נדרשים: ${formatInteger(data.permits.total)} · תאריך הערכה: ${escapeHtml(israelDate(data.permits.valueDate))}</p></article>
+        <article class="snapshot-card"><h3>ציוד</h3><p class="equipment-total"><strong>${formatInteger(data.equipment.total)}</strong> פריטי ציוד</p><p>סיווג טיפול בתוקף / באיחור: <strong>לא זמין</strong></p></article>
+      </div>`;
+    }
+    
+    async function navigateToPermits(event) {
+      if (permitNavigationPending) return;
+      const activatingElement = event.currentTarget;
+      permitNavigationPending = true;
+      const buttons = [...snapshotContentElement.querySelectorAll("[data-permit]")];
+      buttons.forEach((button) => { button.disabled = true; button.setAttribute("aria-busy", "true"); });
+      try {
+        await hostBootstrap.verify();
+        const services = hostServices;
+        if (!services) throw Object.assign(new Error("Host service unavailable"), { code: "HOST_UNAVAILABLE" });
+        await services.ready();
+        await services.executeCommand("Navigate", { Url: NATIVE_PERMITS_ROUTE });
+      } catch {
+        snapshotStatusElement.textContent = "לא ניתן לפתוח כעת את לוח האישורים. הנתונים נשארו זמינים.";
+      } finally {
+        permitNavigationPending = false;
+        buttons.forEach((button) => {
+          if (!button.isConnected) return;
+          button.disabled = false;
+          button.removeAttribute("aria-busy");
+        });
+        if (activatingElement?.isConnected && !activatingElement.disabled && typeof activatingElement.focus === "function") {
+          activatingElement.focus();
+        }
+      }
+    }
+    
+    function renderStateCard(state) {
+      if (state.matches("awaitingHost")) {
+        if (state.context.hostTimedOut) {
+          return stateCard({
+            icon: "M",
+            title: "הדשבורד זמין מתוך SimplyLog",
+            text: "יש לפתוח את ‎/App/milgam-dashboard‎ מתוך SimplyLog. הדף יתחבר אוטומטית כשיתקבל הקשר מארח מאומת."
+          });
+        }
+        return loadingCard("מתחבר ל-SimplyLog", "ממתין להקשר מארח מאומת לפני טעינת נתונים.");
+      }
+      if (state.matches("loadingPeriods")) {
+        return loadingCard("טוען תקופות זמינות", "מאתר את החודש האחרון שבו קיימים נתונים.");
+      }
+      if (state.matches("loadingDashboard")) {
+        const range = state.context.selectedRange;
+        const label = range ? `${range.from} – ${range.to}` : "הטווח שנבחר";
+        return loadingCard("טוען את נתוני הדשבורד", label);
+      }
+      if (state.matches("empty")) {
+        return stateCard({
+          icon: "0",
+          title: "אין נתונים לתקופה שנבחרה",
+          text: state.context.emptyReason === "periods"
+            ? "לא נמצאו נתונים בטווח הדיווח."
+            : "אפשר לבחור טווח אחר או לנסות לרענן את הנתונים.",
+          action: "נסה שוב"
+        });
+      }
+    
+      const error = errorCopy(state);
+      return stateCard({ icon: "!", title: error.title, text: error.text, action: "נסה שוב" });
+    }
+    
+    function loadingCard(title, text) {
+      return `
+        <div class="state-card" role="status">
+          <span class="spinner" aria-hidden="true"></span>
+          <h2>${escapeHtml(title)}</h2>
+          <p>${escapeHtml(text)}</p>
+        </div>
+      `;
+    }
+    
+    function stateCard({ icon, title, text, action = null }) {
+      return `
+        <div class="state-card">
+          <span class="state-icon" aria-hidden="true">${escapeHtml(icon)}</span>
+          <h2>${escapeHtml(title)}</h2>
+          <p>${escapeHtml(text)}</p>
+          ${action ? `<button class="button button-primary" data-action="retry" type="button">${escapeHtml(action)}</button>` : ""}
+        </div>
+      `;
+    }
+    
+    function bindStateActions() {
+      stateElement.querySelector('[data-action="retry"]')?.addEventListener("click", () => { void dispatchAuthorized("RETRY"); });
+    }
+    
+    function errorCopy(state) {
+      const dataset = DATASET_LABELS[state.context.error?.dataset] || DATASET_LABELS.unknown;
+      if (state.matches("unauthorized")) {
+        return { title: "החיבור פג", text: `לא ניתן לטעון את ${dataset}. יש להתחבר מחדש ל-SimplyLog.` };
+      }
+      if (state.matches("forbidden")) {
+        return { title: "אין הרשאה להצגת הנתונים", text: `אין למשתמש הנוכחי הרשאה עבור ${dataset}.` };
+      }
+      if (state.matches("badRequest")) {
+        return { title: "שגיאה בהגדרת דוח", text: `הבקשה עבור ${dataset} נדחתה. יש לבדוק את הגדרת דוח הישות.` };
+      }
+      if (state.matches("serverError")) {
+        return { title: "שגיאת שרת", text: `אירעה שגיאה בעת הפקת ${dataset}. אפשר לנסות שוב.` };
+      }
+      if (state.matches("networkError")) {
+        return { title: "בעיית תקשורת", text: `לא ניתן להגיע אל ${dataset}. בדקו את החיבור ונסו שוב.` };
+      }
+      if (state.matches("invalidResponse")) {
+        return { title: "התקבלה תשובה לא תקינה", text: `הנתונים עבור ${dataset} אינם שלמים או אינם תואמים לחוזה הדוח.` };
+      }
+      return { title: "לא ניתן לטעון את הדשבורד", text: `אירעה שגיאה בטעינת ${dataset}. אפשר לנסות שוב.` };
+    }
+    
+    function renderDashboard(data) {
+      const headquarters = data.summary.find((row) => row.key === "headquarters");
+      const branches = data.summary.find((row) => row.key === "branches");
+      return `
+        <div class="dashboard-grid">
+          ${renderDivision(data.division, "division")}
+          ${renderScopeSummary(data.summary)}
+        </div>
+        <div class="dashboard-grid">
+          ${renderCategory("תמהיל קריאות מטה", data.category.headquarters, "headquarters", "categoryHeadquarters")}
+          ${renderCategory("תמהיל קריאות סניפים", data.category.branches, "branches", "categoryBranches")}
+        </div>
+        <div class="dashboard-grid">
+          ${renderClosureSection("ממוצע ימים לסגירת קריאה – מטה", headquarters, data.closure.headquarters, "closureHeadquarters")}
+          ${renderClosureSection("ממוצע ימים לסגירת קריאה – סניפים", branches, data.closure.branches, "closureBranches")}
+        </div>
+      `;
+    }
+    
+    function renderDivision(rows, pageKey) {
+      const total = sum(rows, "count");
+      if (total === 0) return panel("חלוקה לפי חטיבות", emptyInline("אין נתוני חטיבות לתקופה זו"));
+      const window = pageWindow(rows, detailPages[pageKey]);
+      detailPages[pageKey] = window.page;
+      let cursor = 0;
+      const visibleTotal = sum(window.items, "count");
+      const chartRows = window.end < rows.length ? [...window.items, { label: "פריטים נוספים", count: total - visibleTotal }] : window.items;
+      const segments = chartRows.map((row, index) => {
+        const percentage = (row.count / total) * 100;
+        const offset = -cursor;
+        cursor += percentage;
+        return `<circle class="donut-segment color-${index % CHART_COLORS.length}" cx="21" cy="21" r="15.9155" pathLength="100" stroke-dasharray="${percentage} ${100 - percentage}" stroke-dashoffset="${offset}"></circle>`;
+      }).join("");
+      const aria = `סה״כ ${formatInteger(total)}; מוצגים ${rangeText(window)}`;
+      const legend = window.items.map((row, index) => `
+        <li>
+          <span class="swatch color-${index % CHART_COLORS.length}" aria-hidden="true"></span>
+          <span class="legend-label">${escapeHtml(row.label)}</span>
+          <span class="legend-value">${formatInteger(row.count)} · ${formatPercent(row.count, total)}</span>
+        </li>
+      `).join("");
+    
+      return panel("חלוקה לפי חטיבות", `
+        <figure class="donut-layout">
+          <div class="donut" role="img" tabindex="0" aria-label="${escapeAttribute(aria)}">
+            <svg class="donut-svg" viewBox="0 0 42 42" aria-hidden="true" focusable="false">
+              <circle class="donut-track" cx="21" cy="21" r="15.9155"></circle>
+              ${segments}
+            </svg>
+            <strong class="donut-total" aria-hidden="true">${formatInteger(total)}</strong>
+          </div>
+          <figcaption><ul class="legend">${legend}</ul>${renderPager(pageKey, window)}</figcaption>
+        </figure>
+      `);
+    }
+    
+    function magnitudeClass(value, maximum) {
+      if (value <= 0 || maximum <= 0) return "magnitude-0";
+      return `magnitude-${Math.max(1, Math.min(CHART_SCALE_STEPS, Math.ceil((value / maximum) * CHART_SCALE_STEPS)))}`;
+    }
+    
+    function renderScopeSummary(rows) {
+      const total = sum(rows, "eventCount");
+      if (total === 0) return panel("בניין מטה מול סניפים", emptyInline("אין נתוני מטה וסניפים לתקופה זו"));
+    
+      const segments = rows.map((row) => `
+        <div class="stack-segment ${row.key} ${magnitudeClass(row.eventCount, total)}" role="img" aria-label="${escapeAttribute(`${row.label}: ${formatInteger(row.eventCount)}, ${formatPercent(row.eventCount, total)}`)}">
+          <strong>${escapeHtml(row.label)}</strong>
+          <span>${formatPercent(row.eventCount, total)}</span>
+        </div>
+      `).join("");
+      const legend = rows.map((row, index) => `
+        <span><span class="swatch color-${index % 2}" aria-hidden="true"></span>
+          ${escapeHtml(row.label)}: ${formatInteger(row.eventCount)} · ${formatPercent(row.eventCount, total)}</span>
+      `).join("");
+    
+      return panel("בניין מטה מול סניפים", `
+        <div class="stacked-chart" aria-label="התפלגות אירועים בין מטה וסניפים">${segments}</div>
+        <div class="stack-legend" aria-label="מקרא מטה וסניפים">${legend}</div>
+      `);
+    }
+    
+    function renderCategory(title, rows, scope, pageKey) {
+      if (rows.length === 0) return panel(title, emptyInline("אין נתוני קטגוריות לתקופה זו"), scope === "branches" ? "branch-panel" : "");
+      const maximum = Math.max(...rows.map((row) => row.count), 1);
+      const window = pageWindow(rows, detailPages[pageKey]);
+      detailPages[pageKey] = window.page;
+      const bars = window.items.map((row) => `
+        <li class="bar-row" aria-label="${escapeAttribute(`${row.label}: ${formatInteger(row.count)}`)}">
+          <span class="bar-label">${escapeHtml(row.label)}</span>
+          <span class="bar-track" aria-hidden="true"><span class="bar-fill ${magnitudeClass(row.count, maximum)}"></span></span>
+          <span class="bar-count">${formatInteger(row.count)}</span>
+        </li>
+      `).join("");
+      return panel(title, `<ul class="bar-list" aria-label="${escapeAttribute(title)}">${bars}</ul>${renderPager(pageKey, window)}`, scope === "branches" ? "branch-panel" : "");
+    }
+    
+    function renderClosureSection(title, summary, rows, pageKey) {
+      const window = pageWindow(rows, detailPages[pageKey]);
+      detailPages[pageKey] = window.page;
+      const tableContent = rows.length === 0 ? emptyInline("אין נתוני סגירה לפי קטגוריה") : `
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">${escapeHtml(title)} לפי קטגוריה</caption>
+            <thead><tr><th scope="col">קטגוריה</th><th scope="col">ממוצע זמן סגירה (ימים)</th></tr></thead>
+            <tbody>${window.items.map((row) => `
+              <tr><td>${escapeHtml(row.label)}</td><td>${formatAverage(row.averageCloseDays, false)}</td></tr>
+            `).join("")}</tbody>
+          </table>
+        </div>
+        ${renderPager(pageKey, window)}
+      `;
+    
+      return `
+        <section class="closure-section" aria-labelledby="${summary.key}-closure-title">
+          <h2 id="${summary.key}-closure-title">${escapeHtml(title)}</h2>
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <span class="kpi-label">סה״כ קריאות סגורות</span>
+              <strong class="kpi-value">${formatInteger(summary.closedCount)}</strong>
+            </article>
+            <article class="kpi-card">
+              <span class="kpi-label">ממוצע זמן סגירה</span>
+              <strong class="kpi-value">${formatAverage(summary.averageCloseDays, true)}</strong>
+            </article>
+          </div>
+          ${tableContent}
+        </section>
+      `;
+    }
+    
+    function rangeText(window) {
+      return window.total === 0 ? "0 מתוך 0" : `${formatInteger(window.start + 1)}–${formatInteger(window.end)} מתוך ${formatInteger(window.total)}`;
+    }
+    
+    function renderPager(key, window) {
+      if (window.total <= window.items.length) return "";
+      return `<nav class="detail-pager" data-page-key="${key}" aria-label="ניווט בפרטי ${escapeAttribute(key)}">
+        <button class="button" type="button" data-page-step="-1" ${window.hasPrevious ? "" : "disabled"}>הקודם</button>
+        <span class="detail-range" role="status" aria-live="polite">${rangeText(window)}</span>
+        <button class="button" type="button" data-page-step="1" ${window.hasNext ? "" : "disabled"}>הבא</button>
+      </nav>`;
+    }
+    
+    function bindDetailPaging(data) {
+      dashboardElement.querySelectorAll("[data-page-step]").forEach((button) => button.addEventListener("click", () => {
+        const pager = button.closest("[data-page-key]");
+        const key = pager?.dataset.pageKey;
+        if (!key || !(key in detailPages)) return;
+        detailPages[key] += Number(button.dataset.pageStep);
+        dashboardElement.innerHTML = renderDashboard(data);
+        bindDetailPaging(data);
+        const replacement = dashboardElement.querySelector(`[data-page-key="${key}"] [data-page-step="${button.dataset.pageStep}"]`);
+        replacement?.focus();
+      }));
+    }
+    
+    function panel(title, content, className = "") {
+      return `<section class="panel ${className}"><h2>${escapeHtml(title)}</h2>${content}</section>`;
+    }
+    
+    function emptyInline(message) {
+      return `<p class="empty-inline">${escapeHtml(message)}</p>`;
+    }
+    
+    function formatInteger(value) {
+      return new Intl.NumberFormat(currentLocale(), { maximumFractionDigits: 0 }).format(value);
+    }
+    
+    function formatYear(value) {
+      return String(value);
+    }
+    
+    function formatPercent(value, total) {
+      const percentage = total === 0 ? 0 : (value / total) * 100;
+      return `${new Intl.NumberFormat(currentLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(percentage)}%`;
+    }
+    
+    function formatAverage(value, includeUnit) {
+      if (value === null) return "—";
+      const formatted = new Intl.NumberFormat(currentLocale(), { minimumFractionDigits: 1, maximumFractionDigits: 1 }).format(value);
+      return includeUnit ? `${formatted} ימים` : formatted;
+    }
+    
+    function formatDateTime(date) {
+      return israelDate(date, true);
+    }
+    
+    function currentLocale() {
+      const language = document.documentElement.lang || "he";
+      return language === "he" ? "he-IL" : language;
+    }
+    
+    function sum(rows, field) {
+      return rows.reduce((total, row) => total + row[field], 0);
+    }
+    
+    function escapeHtml(value) {
+      return String(value)
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;")
+        .replaceAll("'", "&#039;");
+    }
+    
+    function escapeAttribute(value) {
+      return escapeHtml(value).replaceAll("`", "&#096;");
+    }
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js:397:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: T-201/T-204/T-202: executable dependency is same-origin and static headers enforce a token-realm CSP
+ok 53 - T-201/T-204/T-202: executable dependency is same-origin and static headers enforce a token-realm CSP
+  ---
+  duration_ms: 2.2559
+  ...
+# Subtest: T-203/T-204: source-level responsive, zoom, bidi, accessibility and bounded aggregate UI contracts
+ok 54 - T-203/T-204: source-level responsive, zoom, bidi, accessibility and bounded aggregate UI contracts
+  ---
+  duration_ms: 1.519
+  ...
+# Subtest: T-201/T-204: analytical body builder and snapshot transport remain isolated
+ok 55 - T-201/T-204: analytical body builder and snapshot transport remain isolated
+  ---
+  duration_ms: 1.1921
+  ...
+# Subtest: T-201: delivered release candidate keeps current-snapshot live calls enabled
+ok 56 - T-201: delivered release candidate keeps current-snapshot live calls enabled
+  ---
+  duration_ms: 0.1438
+  ...
+# Subtest: T-202: analytical chart markup is CSP-safe and retains exact accessible values
+ok 57 - T-202: analytical chart markup is CSP-safe and retains exact accessible values
+  ---
+  duration_ms: 1.6528
+  ...
+# Subtest: T-202/T-204: response-header CSP remains strict without executable relaxations
+ok 58 - T-202/T-204: response-header CSP remains strict without executable relaxations
+  ---
+  duration_ms: 1.0882
+  ...
+# Subtest: QC-401..QC-408 trace every shared structure task
+ok 59 - QC-401..QC-408 trace every shared structure task
+  ---
+  duration_ms: 1.5198
+  ...
+# Subtest: T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+ok 60 - T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+  ---
+  duration_ms: 6.3462
+  ...
+# Subtest: T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+ok 61 - T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+  ---
+  duration_ms: 2.353
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'missing ApiAddress or access token' }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: false,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+ok 62 - T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+  ---
+  duration_ms: 2.6409
+  ...
+# Subtest: T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+ok 63 - T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+  ---
+  duration_ms: 3.0829
+  ...
+# Subtest: T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+not ok 64 - T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+  ---
+  duration_ms: 3.4018
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/three-dashboard-qc.test.mjs:108:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /executeCommand\("Navigate", \{ Url: "#\/Permits\/Dashboard" \}\)/. Input:
+    
+    'async function navigateToPermits(event) {\n' +
+      '  if (permitNavigationPending) return;\n' +
+      '  const activatingElement = event.currentTarget;\n' +
+      '  permitNavigationPending = true;\n' +
+      '  const buttons = [...snapshotContentElement.querySelectorAll("[data-permit]")];\n' +
+      '  buttons.forEach((button) => { button.disabled = true; button.setAttribute("aria-busy", "true"); });\n' +
+      '  try {\n' +
+      '    await hostBootstrap.verify();\n' +
+      '    const services = hostServices;\n' +
+      '    if (!services) throw Object.assign(new Error("Host service unavailable"), { code: "HOST_UNAVAILABLE" });\n' +
+      '    await services.ready();\n' +
+      '    await services.executeCommand("Navigate", { Url: NATIVE_PERMITS_ROUTE });\n' +
+      '  } catch {\n' +
+      '    snapshotStatusElement.textContent = "לא ניתן לפתוח כעת את לוח האישורים. הנתונים נשארו זמינים.";\n' +
+      '  } finally {\n' +
+      '    permitNavigationPending = false;\n' +
+      '    buttons.forEach((button) => {\n' +
+      '      if (!button.isConnected) return;\n' +
+      '      button.disabled = false;\n' +
+      '      button.removeAttribute("aria-busy");\n' +
+      '    });\n' +
+      '    if (activatingElement?.isConnected && !activatingElement.disabled && typeof activatingElement.focus === "function") {\n' +
+      '      activatingElement.focus();\n' +
+      '    }\n' +
+      '  }\n' +
+      '}\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    async function navigateToPermits(event) {
+      if (permitNavigationPending) return;
+      const activatingElement = event.currentTarget;
+      permitNavigationPending = true;
+      const buttons = [...snapshotContentElement.querySelectorAll("[data-permit]")];
+      buttons.forEach((button) => { button.disabled = true; button.setAttribute("aria-busy", "true"); });
+      try {
+        await hostBootstrap.verify();
+        const services = hostServices;
+        if (!services) throw Object.assign(new Error("Host service unavailable"), { code: "HOST_UNAVAILABLE" });
+        await services.ready();
+        await services.executeCommand("Navigate", { Url: NATIVE_PERMITS_ROUTE });
+      } catch {
+        snapshotStatusElement.textContent = "לא ניתן לפתוח כעת את לוח האישורים. הנתונים נשארו זמינים.";
+      } finally {
+        permitNavigationPending = false;
+        buttons.forEach((button) => {
+          if (!button.isConnected) return;
+          button.disabled = false;
+          button.removeAttribute("aria-busy");
+        });
+        if (activatingElement?.isConnected && !activatingElement.disabled && typeof activatingElement.focus === "function") {
+          activatingElement.focus();
+        }
+      }
+    }
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc/three-dashboard-qc.test.mjs:116:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+ok 65 - T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+  ---
+  duration_ms: 48.7492
+  ...
+# Subtest: T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+ok 66 - T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+  ---
+  duration_ms: 15.8937
+  ...
+1..66
+# tests 66
+# suites 0
+# pass 62
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 348.1104

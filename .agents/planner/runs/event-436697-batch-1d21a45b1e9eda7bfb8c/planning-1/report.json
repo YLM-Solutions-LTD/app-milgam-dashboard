@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "planning",
+  "cycle": 1,
+  "attempt": 1,
+  "role": "planner",
+  "verdict": "approve_with_findings",
+  "planRevision": 11,
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json",
+    "/workspace/.simplyvibe/input/pending-actions.json",
+    "/workspace/.simplyvibe/input/event.json",
+    "/workspace/.simplyvibe/input/attachments.json",
+    "/workspace/.simplyvibe/input/previous-review-results",
+    "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+    "/workspace/src/apps/milgam-dashboard/AGENTS.md",
+    "/workspace/src/apps/milgam-dashboard/site",
+    "/workspace/src/apps/milgam-dashboard/tests"
+  ],
+  "findings": [
+    {
+      "fingerprint": "planner-preview-identity-unavailable-event436697-batch-1d21a45b1e9eda7bfb8c",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-505"],
+      "status": "deferred_to_preview_review",
+      "resolution": "No exact new preview identity was invented; later review must bind URL, candidate/head, runtime/asset stamp, timestamp, and evidence. This blocks final preview/release readiness, not this plan artifact."
+    },
+    {
+      "fingerprint": "planner-observable-revocation-signal-required-584665",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-503", "T-504", "T-505"],
+      "status": "addressed_in_plan_pending_implementation_and_fresh_gates",
+      "resolution": "Silent detach is not treated as visible revocation proof; the plan preserves denied held-command/re-entry checks and requires a real authorization event or in-flight 401/403 for terminal-state assertions."
+    },
+    {
+      "fingerprint": "planner-performance-budgets-explicit-584658",
+      "severity": "medium",
+      "confidence": "high",
+      "taskIds": ["T-502", "T-504", "T-505"],
+      "status": "registered_pending_measurement",
+      "resolution": "The shared plan registers numeric maxima for requests, calls, single-flight, bytes, rows, DOM, render, long tasks, footer, direction, and viewport behavior; later gates must measure them."
+    },
+    {
+      "fingerprint": "planner-local-browser-and-command-root-evidence-carried",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "status": "pending_fresh_local_execution",
+      "resolution": "The plan requires actual app-page binding under the trusted intercepted origin, installed Playwright discovery, real SDK/GuestBridge, correct app/site roots, complete 18-cell evidence, and truthful unsupported reporting on bind failure."
+    }
+  ],
+  "execution": {
+    "performed": false,
+    "reason": "Planning-only stage; no application source, tests, site files, Git state, deployment, merge, provider/lifecycle call, preview, or controller transition was changed or executed.",
+    "taskBoardValidation": "pass"
+  },
+  "readiness": "planning-ready structural board; implementation, fresh local gates, exact preview identity, preview review, and production release remain pending"
+}
