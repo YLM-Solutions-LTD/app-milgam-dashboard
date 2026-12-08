@@ -1,0 +1,149 @@
+TAP version 13
+# Subtest: T-501/T-502/T-503/T-504/T-505 exact preview matrix
+not ok 1 - T-501/T-502/T-503/T-504/T-505 exact preview matrix
+  ---
+  duration_ms: 38235.832955
+  location: '/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-qc.mjs:106:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    touch target violations [{"mode":"error","direction":"rtl","width":320,"violations":[{"text":"נסו שוב","aria":null,"w":60.453125,"h":21,"html":"<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"}]},{"mode":"error","direction":"rtl","width":390,"violations":[{"text":"נסו שוב","aria":null,"w":60.453125,"h":21,"html":"<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"}]},{"mode":"error","direction":"rtl","width":1440,"violations":[{"text":"נסו שוב","aria":null,"w":60.453125,"h":21,"html":"<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"}]},{"mode":"error","direction":"ltr","width":320,"violations":[{"text":"נסו שוב","aria":null,"w":60.453125,"h":21,"html":"<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"}]},{"mode":"error","direction":"ltr","width":390,"violations":[{"text":"נסו שוב","aria":null,"w":60.453125,"h":21,"html":"<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"}]},{"mode":"error","direction":"ltr","width":1440,"violations":[{"text":"נסו שוב","aria":null,"w":60.453125,"h":21,"html":"<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"}]}]
+    + actual - expected ... Lines skipped
+    
+    + [
+    +   {
+    +     direction: 'rtl',
+    +     mode: 'error',
+    +     violations: [
+    +       {
+    +         aria: null,
+    +         h: 21,
+    +         html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>',
+    +         text: 'נסו שוב',
+    +         w: 60.453125
+    +       }
+    +     ],
+    +     width: 320
+    +   },
+    +   {
+    +     direction: 'rtl',
+    +     mode: 'error',
+    +     violations: [
+    +       {
+    +         aria: null,
+    +         h: 21,
+    +         html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>',
+    +         text: 'נסו שוב',
+    +         w: 60.453125
+    +       }
+    +     ],
+    +     width: 390
+    +   },
+    +   {
+    +     direction: 'rtl',
+    +     mode: 'error',
+    +     violations: [
+    +       {
+    +         aria: null,
+    +         h: 21,
+    +         html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>',
+    +         text: 'נסו שוב',
+    +         w: 60.453125
+    +       }
+    +     ],
+    +     width: 1440
+    +   },
+    +   {
+    +     direction: 'ltr',
+    +     mode: 'error',
+    +     violations: [
+    +       {
+    +         aria: null,
+    +         h: 21,
+    ...
+    - []
+    ...
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual:
+    0:
+      mode: 'error'
+      direction: 'rtl'
+      width: 320
+      violations:
+        0:
+          text: 'נסו שוב'
+          aria: ~
+          w: 60.453125
+          h: 21
+          html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>'
+    1:
+      mode: 'error'
+      direction: 'rtl'
+      width: 390
+      violations:
+        0:
+          text: 'נסו שוב'
+          aria: ~
+          w: 60.453125
+          h: 21
+          html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>'
+    2:
+      mode: 'error'
+      direction: 'rtl'
+      width: 1440
+      violations:
+        0:
+          text: 'נסו שוב'
+          aria: ~
+          w: 60.453125
+          h: 21
+          html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>'
+    3:
+      mode: 'error'
+      direction: 'ltr'
+      width: 320
+      violations:
+        0:
+          text: 'נסו שוב'
+          aria: ~
+          w: 60.453125
+          h: 21
+          html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>'
+    4:
+      mode: 'error'
+      direction: 'ltr'
+      width: 390
+      violations:
+        0:
+          text: 'נסו שוב'
+          aria: ~
+          w: 60.453125
+          h: 21
+          html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>'
+    5:
+      mode: 'error'
+      direction: 'ltr'
+      width: 1440
+      violations:
+        0:
+          text: 'נסו שוב'
+          aria: ~
+          w: 60.453125
+          h: 21
+          html: '<button class="link-button" data-snapshot-retry="" type="button">נסו שוב</button>'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-qc.mjs:118:10)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 38568.957355

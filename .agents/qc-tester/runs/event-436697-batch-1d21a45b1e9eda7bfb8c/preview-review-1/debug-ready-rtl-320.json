@@ -1,0 +1,133 @@
+{
+  "frames": [
+    "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Faf3639ff.app-milgam-dashboard.pages.dev%2Findex.html",
+    "https://af3639ff.app-milgam-dashboard.pages.dev/"
+  ],
+  "pageUrl": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Faf3639ff.app-milgam-dashboard.pages.dev%2Findex.html",
+  "errors": [],
+  "failed": [],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Faf3639ff.app-milgam-dashboard.pages.dev%2Findex.html"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/index.html"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/release-footer.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/israel-date.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/constants.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/api-client.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/dashboard-machine.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/date-range.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/host-context.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/current-snapshot.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/equipment-breakdowns.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/host-services.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/host-bootstrap.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/pagination.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/dashboard-data.js"
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/data-mappers.js"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search"
+    }
+  ],
+  "body": "",
+  "error": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('footer[data-simplyvibe-release]') to be visible\u001b[22m\n"
+}

@@ -1,0 +1,162 @@
+{
+  "pageUrl": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Faf3639ff.app-milgam-dashboard.pages.dev%2Findex.html%3Fmode%3Dready",
+  "frames": [
+    "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Faf3639ff.app-milgam-dashboard.pages.dev%2Findex.html%3Fmode%3Dready",
+    "https://af3639ff.app-milgam-dashboard.pages.dev/?mode=ready"
+  ],
+  "errors": [],
+  "failed": [],
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Faf3639ff.app-milgam-dashboard.pages.dev%2Findex.html%3Fmode%3Dready",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/index.html?mode=ready",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/?mode=ready",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/app.css?v=full-width-1&sv-css=f96c05b8b2c8bc41",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/release-footer.css?sv-css=f96c05b8b2c8bc41",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/xstate-4.38.3.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/simplyvibe-client.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/app.js?v=permits-il-3",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/assets/release-footer.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/israel-date.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/constants.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/api-client.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/date-range.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/host-context.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/current-snapshot.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/host-services.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/host-bootstrap.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/pagination.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/dashboard-data.js",
+      "body": null
+    },
+    {
+      "method": "GET",
+      "url": "https://af3639ff.app-milgam-dashboard.pages.dev/data-mappers.js",
+      "body": null
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+    }
+  ],
+  "body": ""
+}

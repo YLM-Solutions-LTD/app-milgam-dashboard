@@ -1,5 +1,12 @@
 # UI designer memory
 
+## Active run — event-436697-batch-1d21a45b1e9eda7bfb8c, preview-review-1, cycle 1, attempt 2
+
+- Exact preview/head supplied for review: `https://af3639ff.app-milgam-dashboard.pages.dev` / `03c47862e320c73db39d3f714007eea7231ba49f`.
+- Frozen handled action IDs are exactly `[583618, 584366, 584470, 584539, 584565]`; shared task IDs are `T-501` through `T-505`.
+- Writes are restricted to this UI-designer home and the current run folder. Site, tests, shared files, other role homes, Git, provider/deployment state, and SimplyLog lifecycle state remain read-only.
+- Recheck prior cycle findings against observable UI only; silent host detach is not treated as a guest-observable revocation signal.
+
 ## Active run — event-436697-batch-5a6e325840280d32c0d0, preview-review-3, cycle 3, attempt 2
 
 - Exact preview/head: `https://653a70f2.app-milgam-dashboard.pages.dev` / `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; handled actions `[583618, 584366, 584470, 584539, 584565]`.
@@ -244,3 +251,9 @@
 - Current plan covers RTL/LTR, responsive 320×844/390×844/1440×900 behavior, keyboard/focus/44px targets, all runtime states, chart equivalents, truthful all-state footer, real SDK/host harness, observable revocation versus silent detach, numeric performance budgets, complete local test inventory, and exact-preview binding.
 - Fresh ImageGen design evidence is non-runtime guidance; current-run evidence/design-review.md is normative for this review.
 - Outcome: approve at plan level; no stable UI-plan finding. Planning readiness is distinct from local-gate completion, exact-preview review, production release, and controller completion.
+# Active run — event-436697-batch-1d21a45b1e9eda7bfb8c, preview-review-1, attempt 1
+
+- Exact preview: `https://af3639ff.app-milgam-dashboard.pages.dev`; supplied PR head `03c47862e320c73db39d3f714007eea7231ba49f`.
+- Review is UI-only for the current shared tasks and frozen actions. Writes are limited to this role home and the current run folder; no source/tests/shared board/Git/deploy/provider/lifecycle changes.
+- Fresh evidence will use synthetic host/API fixtures, the packaged GuestBridge/SDK, bounded Playwright from `/tmp`, and the SimplyLog design baseline. ImageGen availability will be recorded.
+- Outcome: `reject`; exact-preview in-flight synthetic HTTP 403 reproduces `ui-preview-revocation-403-retains-connecting-state-cycle1-v1` (high severity/high confidence) because the UI shows permission-expired copy while retaining waiting/connecting labels instead of a distinct terminal revoked state. Responsive containment, visible focus, no-context zero API calls, and singular footer checks passed.

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 1,
+  "attempt": 2,
+  "role": "uat-tester",
+  "verdict": "reject",
+  "preview": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "authorizedHead": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "summary": "23/23 exact-preview UAT records completed, but observable in-flight 403 revocation leaves connecting/loading UI instead of a distinct terminal revoked state.",
+  "evidence": [
+    "preview-review-1/run-preview-attempt-2.mjs",
+    "preview-review-1/evidence/browser-run-attempt-2.log",
+    "preview-review-1/evidence/observations.json",
+    "preview-review-1/evidence/summary-attempt-2.md"
+  ],
+  "findings": [
+    {
+      "fingerprint": "uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1",
+      "role": "uat-tester",
+      "title": "Observable in-flight 403 revocation leaves connecting/loading state",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "exactPreview": "https://af3639ff.app-milgam-dashboard.pages.dev",
+      "evidenceRef": "evidence/observations.json#UAT-PREVIEW-AUTH-INFLIGHT-403-01",
+      "evidence": "Delayed POST /api/Entity/MilgamDashboardCurrentEvents/Search returned the expected 403. The expiry message and disabled controls appeared, but the visible state remained connecting/waiting for authenticated host context rather than a distinct terminal revoked state.",
+      "reproduction": "Run run-preview-attempt-2.mjs, inspect UAT-PREVIEW-AUTH-INFLIGHT-403-01 after the 900ms delayed 403 and before re-entry."
+    }
+  ],
+  "limitations": [
+    "The full SHA was not exposed by preview headers; runtime footer stamp 03c47862e320 matched the supplied head prefix.",
+    "Synthetic fixtures prove browser workflow behavior and host lifecycle handling, not real tenant authorization or production data.",
+    "Expected browser Failed to load resource messages were present only for deliberate 403/500/abort stimuli and were classified accordingly."
+  ],
+  "controllerCompletion": false
+}

@@ -1,0 +1,38 @@
+{
+  "preview": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "head": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "requests": [
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search"
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search"
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search"
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "status": 401
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "evidence": {
+    "stateRegion": "מתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.",
+    "connection": "ממתין לחיבור מאובטח",
+    "snapshotStatus": "ההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.",
+    "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+    "apiCalls": 4
+  }
+}

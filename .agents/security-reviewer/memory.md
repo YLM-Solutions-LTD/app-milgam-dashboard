@@ -1,5 +1,25 @@
 # Security reviewer memory
 
+## Current assignment — event-436697-batch-1d21a45b1e9eda7bfb8c preview-review-1 attempt 2
+
+- Exact preview: `https://af3639ff.app-milgam-dashboard.pages.dev`; exact supplied head: `03c47862e320c73db39d3f714007eea7231ba49f`.
+- Review is read-only for shared plan/tasks, frozen inputs, source, tests, preview, and all other role homes. Authorized writes are this memory and `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/` only.
+- Frozen action IDs for this review are exactly `583618`, `584366`, `584470`, `584539`, `584565`; report task IDs `T-501` through `T-505`.
+- Use real packaged SDK/GuestBridge with synthetic host/API interception only; no real tenant token, deployment, Git, provider or SimplyLog lifecycle calls.
+
+## Preview review result — event-436697-batch-1d21a45b1e9eda7bfb8c
+
+- Exact preview/head were reviewed with real packaged SDK/GuestBridge and synthetic API fixtures. Origin/source binding, approved API bearer confinement, strict CSP, no-context denial, escaped hostile labels, fixed Navigate semantics, and truthful singular footer behavior were supported.
+- Verdict: reject across `T-501` through `T-505` because `simplyvibe:preview:authorization-revocation-generic-waiting-state:v1` remains reproducible: an in-flight synthetic 401 produces the snapshot expiry message but leaves the main dashboard in generic host-waiting/loading UI instead of a distinct terminal revoked state.
+- Full structured result: `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/report.json`; detailed artifacts are under the same run's `evidence/` directory.
+
+## Current assignment — event-436697-batch-1d21a45b1e9eda7bfb8c preview-review-1
+
+- Exact preview: `https://af3639ff.app-milgam-dashboard.pages.dev`; exact supplied head: `03c47862e320c73db39d3f714007eea7231ba49f`.
+- Scope is read-only security review of shared tasks `T-501` through `T-505` and the supplied preview/source. Writes are limited to this memory and the current run folder.
+- Must inspect the real packaged SDK/GuestBridge path and use only synthetic local fixtures if runtime checks are needed. No real tenant token, lifecycle API, deployment, Git, or app/test/shared-artifact edits.
+- Security focus: parent/source/origin binding, bearer/API-origin confinement, direct/rejected-context denial, generation/revocation isolation, safe untrusted rendering, exact navigation, CSP/executable provenance, diagnostics, and sensitive metadata.
+
 ## Current assignment — event-436697-batch-1d21a45b1e9eda7bfb8c
 
 - Batch `event-436697-batch-1d21a45b1e9eda7bfb8c`; app `milgam-dashboard`; stage `plan-review`; cycle 1; process attempt 1.

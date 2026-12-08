@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 1,
+  "processAttempt": 2,
+  "previewUrl": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "candidateHead": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "verdict": "reject",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "confidence": "high",
+  "evidence": [
+    ".agents/security-reviewer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence.md",
+    ".agents/security-reviewer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/401-revocation.json",
+    ".agents/security-reviewer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/footer-states.json",
+    ".agents/security-reviewer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/security-preview.test.mjs"
+  ],
+  "findings": [
+    {
+      "fingerprint": "simplyvibe:preview:authorization-revocation-generic-waiting-state:v1",
+      "title": "Observable authorization revocation leaves the main dashboard in generic waiting state",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "evidence": "At the exact preview/head, a synthetic in-flight 401 on CurrentEvents produced the expected snapshot authorization-expired message but the main state region rendered the generic connection-waiting text (`מתחבר ל-SimplyLog` / `ממתין להקשר מארח מאומת לפני טעינת נתונים.`), with no distinct terminal revoked state.",
+      "reproduction": "Run the retained Playwright probe with the controller-owned synthetic host/API fixture. Inspect `evidence/401-revocation.json`. Source path: `site/app.js:151-157` sends `HOST_CONTEXT_REVOKED`; `site/dashboard-machine.js:156-159` targets `awaitingHost`; `site/app.js:450-458` renders that state as loading/host-waiting rather than terminal revoked.",
+      "impact": "After a real observable authorization loss, the guest does not expose the required terminal revoked state or a clear authorization boundary for the main dashboard. This can leave the user in an ambiguous connected/loading workflow and violates the frozen revocation contract for disabling and clearly terminating the old authorization generation.",
+      "recommendation": "Introduce a distinct terminal revoked state for observable AuthorizationRevoked and in-flight 401/403 signals, clear sensitive stale data, disable retry/commands, and permit only explicit fresh re-entry to create a new generation."
+    }
+  ],
+  "stableFindingFingerprints": ["simplyvibe:preview:authorization-revocation-generic-waiting-state:v1"],
+  "summary": "Reject. The exact preview passed the reviewed origin/source binding, API bearer confinement, CSP, no-context, safe rendering, and truthful footer checks, but the required observable authorization-revocation flow still renders the generic waiting state in the main dashboard after a synthetic in-flight 401. This role does not claim tenant authorization, deployment, release authorization, or controller completion."
+}

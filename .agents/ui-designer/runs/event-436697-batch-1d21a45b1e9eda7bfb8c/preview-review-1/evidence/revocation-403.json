@@ -1,0 +1,47 @@
+{
+  "preview": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "requests": [
+    {
+      "key": "events",
+      "at": 1796766385403
+    },
+    {
+      "key": "permits",
+      "at": 1796766385404
+    },
+    {
+      "key": "equipment",
+      "at": 1796766385405
+    },
+    {
+      "key": "periods",
+      "at": 1796766385407
+    },
+    {
+      "key": "division",
+      "at": 1796766385414
+    },
+    {
+      "key": "summary",
+      "at": 1796766385415
+    },
+    {
+      "key": "category",
+      "at": 1796766385416
+    },
+    {
+      "key": "category",
+      "at": 1796766385417
+    }
+  ],
+  "body": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+  "aria": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: ממתין לחיבור מאובטח\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\" [disabled]\n    - status: ההרשאה לתמונת המצב פגה. יש להיכנס מחדש דרך SimplyLog כדי לחדש את הנתונים.\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\" [disabled]: 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\" [disabled]: 2026-11-30\n      - button \"החלת טווח\" [disabled]\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - status:\n      - heading \"מתחבר ל-SimplyLog\" [level=2]\n      - paragraph: ממתין להקשר מארח מאומת לפני טעינת נתונים.\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 03c47862e320 (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 8.12.2026, 21:41\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+  "footerCount": 1,
+  "screenshot": "/tmp/milgam-revocation-Wy82PL/inflight-403-rtl-390.png",
+  "state": "מתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.",
+  "header": "ממתין לחיבור מאובטח",
+  "reentry": {
+    "auth": true,
+    "gen": 2
+  }
+}

@@ -400,3 +400,13 @@
 - Planned complete inventory discovery, four corrected repository-root commands, real packaged SDK/GuestBridge app-page harness coverage, 18-cell ready/error/no-context RTL/LTR matrix, synthetic API/error/revocation fixtures, accessibility/visual/responsive/console/network/footer/performance gates, and exact-preview handoff requirements.
 - Accepted implementer findings for category/closure zero-byte responses and unmeasured numeric performance budgets remain open implementation/test-authoring requirements. Missing future preview URL/SHA is deferred to preview-review and is not a local planning blocker.
 - Current planning verdict: `approve_with_findings`; this is planning readiness only and never controller completion or release authorization.
+# QC tester memory
+
+- Current review: event-436697-batch-1d21a45b1e9eda7bfb8c, app milgam-dashboard, preview-review cycle 1 attempt 1.
+- Exact controller preview: https://af3639ff.app-milgam-dashboard.pages.dev
+- Exact controller-supplied head: 03c47862e320c73db39d3f714007eea7231ba49f.
+- Keep site/, shared board, other role homes, git/.github, and lifecycle/provider state read-only.
+- Current evidence belongs only in runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/.
+- Active assignment: preview-review cycle 1, process attempt 2 for batch `event-436697-batch-1d21a45b1e9eda7bfb8c`, exact head `03c47862e320c73db39d3f714007eea7231ba49f`, preview `https://af3639ff.app-milgam-dashboard.pages.dev`, role `qc-tester`.
+- Scope is controller-supplied preview only; preserve frozen handled action IDs `[583618,584366,584470,584539,584565]` and task IDs T-501 through T-505. Read-only plan, app, shared inputs, tests, other role homes, Git/provider/deployment/lifecycle state.
+- Current writable evidence is only `/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/`; prior attempt artifacts remain immutable. Use real packaged SDK/GuestBridge with synthetic intercepted host/API fixtures, exact preview public assets, bounded Playwright and guaranteed teardown.
