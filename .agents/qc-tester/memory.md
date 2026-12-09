@@ -1,5 +1,13 @@
 # QC tester memory
 
+# 2026-12-09 — event-436697-batch-1d21a45b1e9eda7bfb8c / preview-review-3 / attempt 1
+
+- Exact controller preview `https://eef5be9c.app-milgam-dashboard.pages.dev` matched reviewed head `309dd7955d3aad6b938ff6ba1bcea4283f4ab6c`; footer showed `309dd7955d3a (תצוגה מקדימה)`, fixed update `9.12.2026, 0:18`, and `טרם פורסם`.
+- Fresh exact-preview real-SDK/GuestBridge browser run passed 40/40 loading, ready, 500-error, no-context, and 401-revocation/re-entry cells at 320/390/768/1440 RTL/LTR. Expected 401/500 resource errors were classified as stimuli; no unexpected console/page errors occurred.
+- No-context made zero API calls; revocation cleared content and disabled refresh before generation-2 re-entry. Footer was verified in loading/error/no-context/revoked/ready. Max observed DOM was 264, overflow was zero, and observed long tasks were zero.
+- Corrected repository-root suites passed site 74/74, QC 70/70, UAT 51/51, controller harness 2/2 with zero skips. Current stale-terminal fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1` is closed by current evidence; its site-owned assertion was not edited by QC.
+- Verdict: `approve`, preview scope only; no controller completion or release authorization claimed. Evidence/report are in `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-3/`.
+
 ## 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-3 / cycle 3 / active
 
 - Controller scope is QC test-authoring for `milgam-dashboard`, tasks T-501 through T-505, with frozen action order `[583618,584366,584470,584539,584565,584658,584665]`.

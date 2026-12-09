@@ -1,0 +1,91 @@
+{
+  "mode": "auth403",
+  "status": 403,
+  "dir": "rtl",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "head": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+  "httpStatus": 200,
+  "footerCount": 1,
+  "footer": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+  "metrics": {
+    "dir": "rtl",
+    "scrollWidth": 374,
+    "clientWidth": 374,
+    "dom": 69
+  },
+  "requests": [
+    {
+      "key": "events",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search"
+    },
+    {
+      "key": "permits",
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard"
+    },
+    {
+      "key": "equipment",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search"
+    },
+    {
+      "key": "periods",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search"
+    },
+    {
+      "key": "division",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search"
+    },
+    {
+      "key": "summary",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search"
+    },
+    {
+      "key": "category",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search"
+    },
+    {
+      "key": "closure",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search"
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+    "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardSummary, status: 200, bodyBytes: 0}",
+    "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByCategory, status: 403, bodyBytes: 0}"
+  ],
+  "focus": {
+    "tag": "A",
+    "outline": "rgb(239, 141, 34) solid 3px",
+    "boxShadow": "none",
+    "rect": {
+      "w": 150.890625,
+      "h": 39.78125
+    }
+  },
+  "permits": 0,
+  "nav": null,
+  "revocation": {
+    "state": "!\nההרשאה בוטלה\n\nהחיבור המאומת הסתיים והנתונים נמחקו מהתצוגה. יש להיכנס מחדש דרך SimplyLog כדי להמשיך.",
+    "header": "ההרשאה בוטלה",
+    "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nההרשאה בוטלה\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב בוטלה. יש להיכנס מחדש דרך SimplyLog כדי לטעון נתונים חדשים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nההרשאה בוטלה\n\nהחיבור המאומת הסתיים והנתונים נמחקו מהתצוגה. יש להיכנס מחדש דרך SimplyLog כדי להמשיך.\n\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+    "reentry": {
+      "authorized": true,
+      "generation": 2,
+      "effects": []
+    }
+  },
+  "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nההרשאה בוטלה\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב בוטלה. יש להיכנס מחדש דרך SimplyLog כדי לטעון נתונים חדשים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nההרשאה בוטלה\n\nהחיבור המאומת הסתיים והנתונים נמחקו מהתצוגה. יש להיכנס מחדש דרך SimplyLog כדי להמשיך.\n\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+  "aria": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: ההרשאה בוטלה\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\" [disabled]\n    - status: ההרשאה לתמונת המצב בוטלה. יש להיכנס מחדש דרך SimplyLog כדי לטעון נתונים חדשים.\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\" [disabled]\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\" [disabled]\n      - button \"החלת טווח\" [disabled]\n      - button \"רענון נתונים\" [disabled]\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"ההרשאה בוטלה\" [level=2]\n    - paragraph: החיבור המאומת הסתיים והנתונים נמחקו מהתצוגה. יש להיכנס מחדש דרך SimplyLog כדי להמשיך.\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: 309dd7955d3a (תצוגה מקדימה)\n  - term: \"עדכון אחרון:\"\n  - definition: 9.12.2026, 0:18\n  - term: \"תאריך שחרור:\"\n  - definition: טרם פורסם",
+  "screenshot": "/tmp/milgam-ui-preview-3-GwwHqd/auth403-rtl-390.png"
+}

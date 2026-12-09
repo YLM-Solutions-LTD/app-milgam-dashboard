@@ -233,12 +233,12 @@
         },
         {
           "method": "GET",
-          "url": "https://milgam.ylm.co.il/controller-host-fixture/host-fixture.js",
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/vendor/guest-bridge.js",
           "status": 200
         },
         {
           "method": "GET",
-          "url": "https://milgam.ylm.co.il/controller-host-fixture/vendor/guest-bridge.js",
+          "url": "https://milgam.ylm.co.il/controller-host-fixture/host-fixture.js",
           "status": 200
         },
         {
@@ -248,12 +248,12 @@
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/assets/release-footer.css",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/app.css?v=full-width-1",
           "status": 200
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/app.css?v=full-width-1",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/assets/release-footer.css",
           "status": 200
         },
         {
@@ -293,12 +293,12 @@
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/dashboard-machine.js",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/date-range.js",
           "status": 200
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/date-range.js",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/dashboard-machine.js",
           "status": 200
         },
         {
@@ -313,12 +313,12 @@
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/host-services.js",
           "status": 200
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/host-services.js",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/equipment-breakdowns.js",
           "status": 200
         },
         {
@@ -455,12 +455,12 @@
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/host-context.js",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/current-snapshot.js",
           "status": 200
         },
         {
           "method": "GET",
-          "url": "https://fixture.app-milgam-dashboard.pages.dev/current-snapshot.js",
+          "url": "https://fixture.app-milgam-dashboard.pages.dev/host-context.js",
           "status": 200
         },
         {
@@ -499,13 +499,13 @@
           "status": 500
         },
         {
-          "method": "GET",
-          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
           "status": 200
         },
         {
-          "method": "POST",
-          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
           "status": 200
         },
         {

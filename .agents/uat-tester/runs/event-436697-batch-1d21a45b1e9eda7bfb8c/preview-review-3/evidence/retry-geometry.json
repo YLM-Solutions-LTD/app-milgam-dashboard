@@ -1,0 +1,276 @@
+{
+  "errors": [
+    {
+      "id": "UAT-PREVIEW-07",
+      "dir": "ltr",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 108.015625,
+          "height": 76.59375,
+          "disabled": false
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 246,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-08",
+      "dir": "ltr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 134.453125,
+          "height": 57.59375,
+          "disabled": false
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 316,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-09",
+      "dir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 148.890625,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 113.453125,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-10",
+      "dir": "rtl",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 108.015625,
+          "height": 76.59375,
+          "disabled": false
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 246,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-11",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 134.453125,
+          "height": 57.59375,
+          "disabled": false
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 316,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44,
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-12",
+      "dir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 148.890625,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 113.453125,
+          "height": 44,
+          "disabled": false
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44,
+          "disabled": false
+        }
+      ]
+    }
+  ],
+  "loading": [
+    {
+      "id": "UAT-PREVIEW-13",
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 108.015625,
+          "height": 76.59375,
+          "disabled": true
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 246,
+          "height": 44,
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-14",
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 134.453125,
+          "height": 57.59375,
+          "disabled": true
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 316,
+          "height": 44,
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-15",
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 148.890625,
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 113.453125,
+          "height": 44,
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-16",
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 108.015625,
+          "height": 76.59375,
+          "disabled": true
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 246,
+          "height": 44,
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-17",
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 134.453125,
+          "height": 57.59375,
+          "disabled": true
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 316,
+          "height": 44,
+          "disabled": true
+        }
+      ]
+    },
+    {
+      "id": "UAT-PREVIEW-18",
+      "retryControls": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 148.890625,
+          "height": 44,
+          "disabled": true
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 113.453125,
+          "height": 44,
+          "disabled": true
+        }
+      ]
+    }
+  ]
+}

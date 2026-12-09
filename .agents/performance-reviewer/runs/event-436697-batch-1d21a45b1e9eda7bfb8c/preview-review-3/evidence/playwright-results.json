@@ -1,0 +1,686 @@
+{
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "head": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+  "results": [
+    {
+      "mode": "ready",
+      "dir": "rtl",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "requestCount": 8,
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "bytes": 249
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "bytes": 372
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "bytes": 95
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "bytes": 83
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "bytes": 68
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "bytes": 364
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "bytes": 240
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "bytes": 386
+        }
+      ],
+      "maxInFlight": 4,
+      "renderAfterFinalResponseMs": 2186,
+      "metrics": {
+        "domNodes": 255,
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "scrollHeight": 3432,
+        "clientHeight": 802
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 00:00\nאירועים בכל התקופות\nכלל האתרים\n12 סה״כ · 5 פתוחים\nמטה\n4 סה״כ · 2 פתוחים\nסניפים\n8 סה״כ · 3 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n1 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 02:24\nחלוקה לפי חטיבות\n12\nMilgam\n12 · 100.0%\nבניין מטה מול סניפים\nמטה\n25.0%\nסניפים\n75.0%\nמטה: 3 · 25.0%\nסניפים: 9 · 75.0%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n9\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 2685
+    },
+    {
+      "mode": "ready",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "requestCount": 8,
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "bytes": 249
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "bytes": 372
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "bytes": 95
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "bytes": 83
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "bytes": 68
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "bytes": 364
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "bytes": 240
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "bytes": 386
+        }
+      ],
+      "maxInFlight": 4,
+      "renderAfterFinalResponseMs": 2315,
+      "metrics": {
+        "domNodes": 255,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "scrollHeight": 3238,
+        "clientHeight": 802
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 00:00\nאירועים בכל התקופות\nכלל האתרים\n12 סה״כ · 5 פתוחים\nמטה\n4 סה״כ · 2 פתוחים\nסניפים\n8 סה״כ · 3 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n1 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 02:24\nחלוקה לפי חטיבות\n12\nMilgam\n12 · 100.0%\nבניין מטה מול סניפים\nמטה\n25.0%\nסניפים\n75.0%\nמטה: 3 · 25.0%\nסניפים: 9 · 75.0%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n9\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 2665
+    },
+    {
+      "mode": "ready",
+      "dir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "requestCount": 8,
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "bytes": 249
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "bytes": 372
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "bytes": 95
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "bytes": 83
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "bytes": 68
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "bytes": 364
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200,
+          "bytes": 240
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200,
+          "bytes": 386
+        }
+      ],
+      "maxInFlight": 4,
+      "renderAfterFinalResponseMs": 2439,
+      "metrics": {
+        "domNodes": 255,
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "scrollHeight": 1600,
+        "clientHeight": 855
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 00:00\nאירועים בכל התקופות\nכלל האתרים\n12 סה״כ · 5 פתוחים\nמטה\n4 סה״כ · 2 פתוחים\nסניפים\n8 סה״כ · 3 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n1 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 02:24\nחלוקה לפי חטיבות\n12\nMilgam\n12 · 100.0%\nבניין מטה מול סניפים\nמטה\n25.0%\nסניפים\n75.0%\nמטה: 3 · 25.0%\nסניפים: 9 · 75.0%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n9\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 2666
+    },
+    {
+      "mode": "loading",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "requestCount": 4,
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [],
+      "maxInFlight": 4,
+      "renderAfterFinalResponseMs": null,
+      "metrics": {
+        "domNodes": 69,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "scrollHeight": 1173,
+        "clientHeight": 802
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nטוען תמונת מצב נוכחית…\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nטוען תקופות זמינות\n\nמאתר את החודש האחרון שבו קיימים נתונים.\n\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 250
+    },
+    {
+      "mode": "error",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "requestCount": 8,
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200,
+          "bytes": 249
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 200,
+          "bytes": 372
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200,
+          "bytes": 95
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200,
+          "bytes": 83
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200,
+          "bytes": 68
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200,
+          "bytes": 364
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 500,
+          "bytes": 21
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 500,
+          "bytes": 21
+        }
+      ],
+      "maxInFlight": 4,
+      "renderAfterFinalResponseMs": 2438,
+      "metrics": {
+        "domNodes": 173,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "scrollHeight": 1918,
+        "clientHeight": 802
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByCategory, status: 500, bodyBytes: 21}",
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardClosureByCategory, status: 500, bodyBytes: 0}"
+      ],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 00:00\nאירועים בכל התקופות\nכלל האתרים\n12 סה״כ · 5 פתוחים\nמטה\n4 סה״כ · 2 פתוחים\nסניפים\n8 סה״כ · 3 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n1 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תמהיל הקטגוריות. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 2667
+    },
+    {
+      "mode": "auth401",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "requestCount": 4,
+      "requests": [
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "path": "/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "path": "/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 401,
+          "bytes": 0
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard",
+          "status": 401,
+          "bytes": 0
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 401,
+          "bytes": 0
+        }
+      ],
+      "maxInFlight": 4,
+      "renderAfterFinalResponseMs": 2479,
+      "metrics": {
+        "domNodes": 69,
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "scrollHeight": 1270,
+        "clientHeight": 802
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nההרשאה בוטלה\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nההרשאה לתמונת המצב בוטלה. יש להיכנס מחדש דרך SimplyLog כדי לטעון נתונים חדשים.\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nההרשאה בוטלה\n\nהחיבור המאומת הסתיים והנתונים נמחקו מהתצוגה. יש להיכנס מחדש דרך SimplyLog כדי להמשיך.\n\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 2668
+    },
+    {
+      "mode": "no-context",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "requestCount": 0,
+      "requests": [],
+      "responses": [],
+      "maxInFlight": 0,
+      "renderAfterFinalResponseMs": null,
+      "metrics": {
+        "domNodes": 69,
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "scrollHeight": 1173,
+        "clientHeight": 844
+      },
+      "longTasks": [],
+      "footerCount": 1,
+      "footerText": "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    ",
+      "errors": [],
+      "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+      "elapsedMs": 2929
+    },
+    {
+      "before": 8,
+      "revoked": {
+        "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 00:00\nאירועים בכל התקופות\nכלל האתרים\n12 סה״כ · 5 פתוחים\nמטה\n4 סה״כ · 2 פתוחים\nסניפים\n8 סה״כ · 3 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n1 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 02:24\nחלוקה לפי חטיבות\n12\nMilgam\n12 · 100.0%\nבניין מטה מול סניפים\nמטה\n25.0%\nסניפים\n75.0%\nמטה: 3 · 25.0%\nסניפים: 9 · 75.0%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n9\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nגרסה\n309dd7955d3a (תצוגה מקדימה)\nעדכון אחרון\n9.12.2026, 0:18\nתאריך שחרור\nטרם פורסם",
+        "reqAfterRevoke": 0,
+        "dom": {
+          "domNodes": 255,
+          "scrollWidth": 374,
+          "clientWidth": 374,
+          "scrollHeight": 3238,
+          "clientHeight": 802
+        },
+        "footer": [
+          "\n      \n        גרסה309dd7955d3a (תצוגה מקדימה)\n        עדכון אחרון9.12.2026, 0:18\n        תאריך שחרורטרם פורסם\n      \n    "
+        ]
+      },
+      "reentry": {
+        "state": {
+          "authorized": true,
+          "generation": 2,
+          "effects": []
+        },
+        "requests": [
+          {
+            "path": "/api/Entity/MilgamDashboardCurrentEvents/Search"
+          },
+          {
+            "path": "/api/EventStatistics/permitsDashboard"
+          },
+          {
+            "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search"
+          },
+          {
+            "path": "/api/Entity/MilgamDashboardByMonth/Search"
+          },
+          {
+            "path": "/api/Entity/MilgamDashboardByDivision/Search"
+          },
+          {
+            "path": "/api/Entity/MilgamDashboardSummary/Search"
+          },
+          {
+            "path": "/api/Entity/MilgamDashboardByCategory/Search"
+          },
+          {
+            "path": "/api/Entity/MilgamDashboardClosureByCategory/Search"
+          }
+        ],
+        "effects": [],
+        "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 00:00\nאירועים בכל התקופות\nכלל האתרים\n12 סה״כ · 5 פתוחים\nמטה\n4 סה״כ · 2 פתוחים\nסניפים\n8 סה״כ · 3 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n1 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 02:24\nחלוקה לפי חטיבות\n12\nMilgam\n12 · 100.0%\nבניין מטה מול סניפים\nמטה\n25.0%\nסניפים\n75.0%\nמטה: 3 · 25.0%\nסניפים: 9 · 75.0%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n9\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמ"
+      },
+      "allRequests": [
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search"
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByMonth/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByDivision/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardSummary/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByCategory/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEvents/Search"
+        },
+        {
+          "path": "/api/EventStatistics/permitsDashboard"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByMonth/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByDivision/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardSummary/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardByCategory/Search"
+        },
+        {
+          "path": "/api/Entity/MilgamDashboardClosureByCategory/Search"
+        }
+      ]
+    }
+  ]
+}

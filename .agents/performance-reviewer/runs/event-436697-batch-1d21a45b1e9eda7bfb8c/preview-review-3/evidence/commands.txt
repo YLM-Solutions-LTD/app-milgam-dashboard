@@ -1,0 +1,1 @@
+command -v playwright; playwright --version; npm root -g; node /tmp/milgam-perf-review-309dd795/probe.mjs > /tmp/milgam-playwright-output/probe-final2.json

@@ -373,3 +373,10 @@
 - Exact preview was exercised with the controller unmodified GuestBridge and host fixture under trusted synthetic `https://milgam.ylm.co.il`; all API routes were local fixtures and no real tenant token/traffic was used.
 - Verdict: approve across `T-501`–`T-505`; no stable security finding opened. Preview identity matched the supplied head prefix, preview footer stamp, runtime update stamp, and capture date.
 - Direct/no-context made zero API requests and showed one truthful Preview/Not released footer. Ready synthetic flow used real SDK/GuestBridge, bearer only to `https://api.ylm.co.il`, non-empty category/closure JSON envelopes, and rendered data. Synthetic 403 revoked authorization; held Navigate released after revoke produced zero effects. Ready/error/no-context all retained one truthful footer.
+## Preview review cycle 3 — batch event-436697-batch-1d21a45b1e9eda7bfb8c
+
+- Exact head `309dd7955d3aad6b938ff6ba1bcea4283f4ab6c9`; exact preview `https://eef5be9c.app-milgam-dashboard.pages.dev`; attempt 1.
+- Verdict: `approve` across `T-501` through `T-505`; no concrete client-side security finding. Full structured result: `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-3/report.json`.
+- Real SDK/GuestBridge probe with synthetic API fixtures passed API-origin bearer confinement, direct forged-context denial, terminal 401 revocation/data clearing, silent-detach held-command denial, generation-2 re-entry, strict CSP/executable provenance, diagnostics redaction, and truthful footer metadata.
+- Current remediation fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1` is closed by current site-owned assertion lines 112-127 and a 74/74 site suite pass; it is not a security finding.
+- No tenant token, tenant permission, deployment, Git, provider, lifecycle API, or release authorization was used or inferred.

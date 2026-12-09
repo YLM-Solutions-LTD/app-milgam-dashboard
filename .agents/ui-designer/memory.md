@@ -1,5 +1,13 @@
 # UI designer memory
 
+## Active run — event-436697-batch-1d21a45b1e9eda7bfb8c, preview-review-3, cycle 3, attempt 1
+
+- Exact preview/head: `https://eef5be9c.app-milgam-dashboard.pages.dev` / `309dd7955d3aad6b938ff6ba1bcea4283f4ab6c`.
+- Frozen action order acknowledged exactly: `[583618, 584366, 584470, 584539, 584565, 584658, 584665]`; shared tasks reviewed: `T-501`–`T-505`.
+- Used the controller-host harness guidance, packaged GuestBridge, synthetic postMessage context, locally intercepted API fixtures, and Playwright from `/tmp`; no real tenant token or live tenant traffic.
+- Outcome: `approve`; no stable UI finding. Ready six-cell RTL/LTR responsive matrix, loading, recoverable error, no-context, footer metadata, focus, native permit navigation, and in-flight 401/403 terminal revocation/re-entry passed. Current cycle-3 site-owned stale assertion was acknowledged and not reassigned or waived.
+- Durable evidence is confined to `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-3/`; ImageGen reference is `evidence/imagegen-reference.png`. No site, tests, shared board, other role home, Git, provider, deployment, lifecycle, or SimplyLog state was changed.
+
 ## Active run — event-436697-batch-1d21a45b1e9eda7bfb8c, preview-review-1, cycle 1, attempt 2
 
 - Exact preview/head supplied for review: `https://af3639ff.app-milgam-dashboard.pages.dev` / `03c47862e320c73db39d3f714007eea7231ba49f`.

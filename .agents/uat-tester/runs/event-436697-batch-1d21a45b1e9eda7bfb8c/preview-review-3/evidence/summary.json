@@ -1,0 +1,308 @@
+{
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "expectedHead": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+  "identity": {
+    "previewResponse": {
+      "status": 200,
+      "headers": {
+        "content-length": "9272",
+        "content-type": "text/html"
+      }
+    },
+    "previewUrl": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+    "suppliedHead": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+    "bindingVerifiedByPreview": false
+  },
+  "cases": [
+    {
+      "id": "UAT-PREVIEW-01",
+      "pass": true,
+      "mode": "ready",
+      "dir": "ltr",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-02",
+      "pass": true,
+      "mode": "ready",
+      "dir": "ltr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-03",
+      "pass": true,
+      "mode": "ready",
+      "dir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-04",
+      "pass": true,
+      "mode": "ready",
+      "dir": "rtl",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-05",
+      "pass": true,
+      "mode": "ready",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-06",
+      "pass": true,
+      "mode": "ready",
+      "dir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-07",
+      "pass": true,
+      "mode": "error",
+      "dir": "ltr",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-08",
+      "pass": true,
+      "mode": "error",
+      "dir": "ltr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-09",
+      "pass": true,
+      "mode": "error",
+      "dir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-10",
+      "pass": true,
+      "mode": "error",
+      "dir": "rtl",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-11",
+      "pass": true,
+      "mode": "error",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-12",
+      "pass": true,
+      "mode": "error",
+      "dir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-13",
+      "pass": true,
+      "mode": "loading",
+      "dir": "ltr",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-14",
+      "pass": true,
+      "mode": "loading",
+      "dir": "ltr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-15",
+      "pass": true,
+      "mode": "loading",
+      "dir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-16",
+      "pass": true,
+      "mode": "loading",
+      "dir": "rtl",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-17",
+      "pass": true,
+      "mode": "loading",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-18",
+      "pass": true,
+      "mode": "loading",
+      "dir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "footerCount": 1,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-LIFECYCLE-01",
+      "pass": true,
+      "mode": null,
+      "dir": null,
+      "viewport": null,
+      "footerCount": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-OBSERVABLE-REVOCATION-01",
+      "pass": true,
+      "mode": null,
+      "dir": null,
+      "viewport": null,
+      "footerCount": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-AUTH-403-01",
+      "pass": true,
+      "mode": "auth",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 1,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-ABORT-01",
+      "pass": true,
+      "mode": "abort",
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "footerCount": 1,
+      "consoleErrors": 5,
+      "pageErrors": 0
+    },
+    {
+      "id": "UAT-PREVIEW-NOCONTEXT-01",
+      "pass": true,
+      "mode": null,
+      "dir": null,
+      "viewport": null,
+      "footerCount": 0,
+      "consoleErrors": 0,
+      "pageErrors": 0
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 3,
+  "attempt": 1,
+  "verdict": "approve",
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "authorizedHead": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "result": {"cases": 23, "passed": 23, "failed": 0, "skipped": 0},
+  "identity": {"httpStatus": 200, "footerRuntimePrefix": "309dd7955d3a", "fullShaExposedByPreview": false},
+  "findings": [],
+  "evidence": [
+    "preview-review-3/evidence/observations.json",
+    "preview-review-3/evidence/summary.json",
+    "preview-review-3/evidence/browser-run.log",
+    "preview-review-3/evidence/run-preview-observable.mjs",
+    "preview-review-3/evidence/retry-geometry.json",
+    "preview-review-3/evidence/run-preview-matrix-geometry.mjs",
+    "preview-review-3/evidence/no-context.png"
+  ],
+  "controllerCompletion": false
+}
