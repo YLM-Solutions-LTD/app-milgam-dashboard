@@ -1,0 +1,249 @@
+[
+  {
+    "target": "category",
+    "mode": "positive",
+    "responseCount": 2,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": null
+      },
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 386
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  {
+    "target": "category",
+    "mode": "empty",
+    "responseCount": 2,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": null
+      },
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 386
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByDivision, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardSummary, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "category",
+    "mode": "malformed",
+    "responseCount": 2,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": null
+      },
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 386
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 9}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "category",
+    "mode": "schema-invalid",
+    "responseCount": 2,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": null
+      },
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 386
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DatasetValidationError, errorKind: invalid-response, errorStatus: null}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "category",
+    "mode": "http-error",
+    "responseCount": 2,
+    "responses": [
+      {
+        "status": 500,
+        "contentType": "application/json",
+        "bytes": null
+      },
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 29
+      }
+    ],
+    "requestFailures": [
+      "POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED"
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByCategory, status: 500, bodyBytes: 29}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "category",
+    "mode": "abort",
+    "responseCount": 1,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": null
+      }
+    ],
+    "requestFailures": [
+      "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search net::ERR_FAILED",
+      "POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_ABORTED"
+    ],
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "[milgam-dashboard.api] Network error {dataset: MilgamDashboardByCategory, kind: network}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: network, errorStatus: null}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByDivision, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardSummary, status: 200, bodyBytes: 0}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "closure",
+    "mode": "positive",
+    "responseCount": 1,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 386
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [],
+    "pageErrors": []
+  },
+  {
+    "target": "closure",
+    "mode": "empty",
+    "responseCount": 1,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 0
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByDivision, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardSummary, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "closure",
+    "mode": "malformed",
+    "responseCount": 1,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 9
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 9}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "closure",
+    "mode": "schema-invalid",
+    "responseCount": 1,
+    "responses": [
+      {
+        "status": 200,
+        "contentType": "application/json",
+        "bytes": 29
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DatasetValidationError, errorKind: invalid-response, errorStatus: null}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "closure",
+    "mode": "http-error",
+    "responseCount": 1,
+    "responses": [
+      {
+        "status": 500,
+        "contentType": "application/json",
+        "bytes": 29
+      }
+    ],
+    "requestFailures": [],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardClosureByCategory, status: 500, bodyBytes: 29}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+    ],
+    "pageErrors": []
+  },
+  {
+    "target": "closure",
+    "mode": "abort",
+    "responseCount": 0,
+    "responses": [],
+    "requestFailures": [
+      "POST https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search net::ERR_FAILED"
+    ],
+    "consoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "[milgam-dashboard.api] Network error {dataset: MilgamDashboardClosureByCategory, kind: network}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: network, errorStatus: null}"
+    ],
+    "pageErrors": []
+  }
+]

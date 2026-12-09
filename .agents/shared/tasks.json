@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
   "appName": "milgam-dashboard",
-  "planRevision": 11,
-  "summary": "Plan-only recovery for Milgam contracts, trusted lifecycle, native permits, equipment semantics, footer, observable revocation, complete local gates, and exact-preview deferral.",
+  "planRevision": 13,
+  "summary": "Plan-only remediation for the cycle-3 site-owned stale terminal-revocation assertion, observable authorization revocation, distinct terminal UI, recoverable retry hit areas, all-state footer, Milgam contracts, trusted lifecycle, and exact-preview deferral.",
   "source": {"includeDescription": false, "actionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665]},
   "assumptions": [
     "Later frozen actions supersede conflicting historical requirements while exact frozen order remains authoritative.",
@@ -24,18 +24,21 @@
         "Use only a new controller-published candidate when available; never treat PR #11 or its old commit as current identity.",
         "Package and instantiate the real SimplyVibeClient/GuestBridge with static https://milgam.ylm.co.il and reject runtime origin/source/session substitution.",
         "Keep event/equipment POST Search bodies exactly {} and native permit GET /api/EventStatistics/permitsDashboard separate from obsolete CurrentPermits Search.",
-        "Carry prior SDK bootstrap, fail-closed contract, stale assertion, browser-matrix, performance, and preview-identity findings; remain browser-only."
+        "Carry prior SDK bootstrap, fail-closed contract, stale assertion, browser-matrix, performance, and preview-identity findings; remain browser-only.",
+        "Trace `uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1` and `simplyvibe-preview-authorization-revocation-generic-waiting-state-v1` to the real event/401/403 observable trigger; silent GuestBridge detach remains a denied-command/re-entry scenario only."
       ],
       "acceptanceCriteria": [
         "Plan/evidence identifies all seven frozen action IDs in exact order and distinguishes superseded history.",
         "No server, database, SQL, new endpoint, real tenant traffic, fake adapter/readiness, injected command executor, deployment, merge, lifecycle call, or action completion is introduced.",
         "Wrong origin/source/context/session, missing contract, malformed payload, stale generation, and synthetic preview identity fail closed.",
-        "Future preview review requires exact URL, candidate/head, explicit binding, runtime/asset stamp, timestamp, and task-bound evidence; absent identity blocks final release only."
+        "Future preview review requires exact URL, candidate/head, explicit binding, runtime/asset stamp, timestamp, and task-bound evidence; absent identity blocks final release only.",
+        "For a current-generation `SimplyVibe.AuthorizationRevoked` event or authenticated in-flight 401/403, the lifecycle emits one invalidation transition to T-504's terminal state; stale-generation signals cannot emit a second transition or any API/command/render effect."
       ],
       "validationScenarios": [
         "Probe real SDK bootstrap through the intercepted host harness and record handshake, ready, rotation, disposal, and trusted-origin behavior.",
         "Attempt hostile runtime origin/source/context and confirm no API request, disclosure, or host command.",
-        "Before preview assertions, compare controller-supplied candidate identity and runtime stamp."
+        "Before preview assertions, compare controller-supplied candidate identity and runtime stamp.",
+        "Delay an authenticated request, fulfill it with 401 and separately 403, and deliver the documented AuthorizationRevoked event; record the trigger, generation, zero late effects, and transition to the distinct terminal state before re-entry."
       ]
     },
     {
@@ -94,22 +97,28 @@
       "dependsOn": ["T-501", "T-502", "T-503"],
       "requirements": [
         "Model waiting, no-context, loading, ready, empty, stale, recoverable error, and terminal revoked states with isolated loading/error state and generation guards.",
-        "On real AuthorizationRevoked or in-flight 401/403, clear sensitive data, cancel/ignore reads, disable commands, remove connected/loading labels, and render terminal state; silent detach is tested only for denied commands/re-entry.",
+        "On real AuthorizationRevoked or in-flight 401/403, clear sensitive data, cancel/ignore reads, disable commands, remove connected/loading labels, and synchronously render a distinct terminal authorization/revoked card/status; silent detach is tested only for denied commands/re-entry.",
         "Ensure re-entry disposes/rotates old session and fetches fresh data; no calls before trusted context or after revocation.",
         "Render exactly one footer in every state with Version, Last update, Release date; preview is Preview/Not released and malformed metadata is Unavailable.",
-        "Use non-empty application/json Items envelopes for category and closure routes plus empty, malformed, schema-invalid, HTTP-error, and aborted fixtures; test roots remain authorized."
+        "Use non-empty application/json Items envelopes for category and closure routes plus empty, malformed, schema-invalid, HTTP-error, and aborted fixtures; test roots remain authorized.",
+        "For `qc-preview-error-retry-touch-target-60x21-v1`, preserve the visible retry design but make the actionable retry target at least 44×44 CSS px (including keyboard focus area) in every recoverable-error cell; do not solve the defect by hiding, clipping, or replacing the control with an unlabelled wrapper.",
+        "Use packaged release-footer reference/assets at site/index.html:62-73, site/assets/release-footer.js:6-40, and site/assets/release-footer.css:1-21; footer remains present in loading, no-context, error, revoked, and ready states.",
+        "For current fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1`, update the implementation-owned obsolete assertion at `site/tests/current-snapshot.test.js:112-126` from stale to terminal revoked with data and `lastGoodData` cleared; preserve retry-blocking and recoverable-500 retention checks. This site-owned correction belongs to implementation, not QC/UAT."
       ],
       "acceptanceCriteria": [
         "Real intercepted harness observes handshake, readiness, rotation, disposal, expiry/revocation, denied held-command behavior, re-entry, and exact Navigate without fakes.",
-        "All required states and RTL/LTR at 320x844, 390x844, and 1440x900 have one truthful footer, no overflow, headings/labels, focus, 44px targets, bidi-safe text, and chart alternatives.",
+        "After a current-generation AuthorizationRevoked event or delayed authenticated 401/403, the visible state is terminal revoked/authorization—not connecting, host-waiting, generic loading, or connected; sensitive stale values are cleared, commands are disabled, no retry is offered before re-entry, and re-entry alone creates a fresh generation and restores loading/ready.",
+        "All required states and RTL/LTR at 320x844, 390x844, and 1440x900 have one truthful footer, no horizontal overflow, headings/labels, focus, 44px targets, bidi-safe text, and chart alternatives; ordinary vertical document flow remains allowed.",
+        "Every recoverable-error retry control measures at least 44×44 CSS px in all six recoverable-error cells, remains visibly recognizable, keyboard-focusable, and operable by touch without changing the surrounding visual hierarchy.",
         "Ready analytical cells have non-empty parseable application/json, Items, integer TotalCount, zero invalid-response/console/aborted errors, and no false error; negative fixtures never become ready.",
         "The 18-cell matrix is ready/recoverable-error/no-context x RTL/LTR x three viewports; no-context makes zero API calls and every cell records accessibility, visual, console, network, footer, and performance evidence.",
-        "Measured limits pass: <=8 simultaneous requests, endpoint single-flight, <=10 MiB/10,000 rows per endpoint, <=2,000 live DOM nodes, <=2,000 ms post-final-response render, and no task >250 ms."
+        "Measured limits pass: <=8 simultaneous requests, endpoint single-flight, <=10 MiB/10,000 rows per endpoint, <=2,000 live DOM nodes, <=2,000 ms post-final-response render, and no task >250 ms.",
+        "The site-owned terminal assertion at `site/tests/current-snapshot.test.js:112-126` expects revoked and verifies data/`lastGoodData` are cleared without deleting retry-blocking or recoverable-500 retention coverage; no QC/UAT task owns this failure."
       ],
       "validationScenarios": [
-        "Delay requests and test an observable authorization event and actual in-flight 401/403 before re-entry; separately hold/release a command after silent detach and assert no navigation.",
+        "Delay requests and test an observable AuthorizationRevoked event plus actual in-flight 401 and 403 before re-entry; capture the visible terminal state before re-entry, verify no connected/loading copy, no stale sensitive data, no old-generation calls/effects, and fresh data only after re-entry; separately hold/release a command after silent detach and assert no navigation.",
         "Traverse every tab through loading, ready, empty, stale, error, no-context, revoked, refresh, re-entry, and hidden-panel cases in both directions.",
-        "Inspect intercepted method/path/body/content-type/body bytes, disclosure, concurrency, footer side effects, and teardown."
+        "Measure retry bounding boxes and focus rings in each of the six recoverable-error matrix cells; inspect intercepted method/path/body/content-type/body bytes, disclosure, concurrency, footer side effects, and teardown."
       ]
     },
     {
@@ -122,12 +131,16 @@
         "Rediscover all test/spec extensions before execution and reconcile actual app-root/site-root files; never invent site/tests/qc or site/tests/uat.",
         "Run site package, app-root QC, app-root UAT, and controller harness commands from actual roots; probe global Playwright, use one worker/bounded timeouts/local interception/finally teardown, and record truthful results.",
         "Keep QC changes in tests/qc, UAT changes in tests/uat, shared tests/permit-fixture.mjs read-only; retain contract, name, permit, lifecycle, footer, accessibility, disclosure, performance, and navigation coverage.",
-        "Bind future preview evidence to exact URL, candidate/head, runtime/asset stamp, capture timestamp, and task IDs; no preview/production claim is made in planning."
+        "Bind future preview evidence to exact URL, candidate/head, runtime/asset stamp, capture timestamp, and task IDs; no preview/production claim is made in planning.",
+        "Carry the cycle-3 fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1` with exact evidence `site/tests/current-snapshot.test.js:112-126`, `/workspace/.simplyvibe/input/remediation-cycle-3.json`, and reproduction `cd /workspace/src/apps/milgam-dashboard/site && npm test`; site-owned assertion repair is implementation-owned and must not be handed to QC/UAT.",
+        "Carry all four cycle-2 fingerprints with their provenance roles and exact-preview evidence paths; deferred exact-preview checks do not waive locally reproducible terminal-state or retry-geometry defects."
       ],
       "acceptanceCriteria": [
         "Inventory exactly matches executed files and four commands, recording cwd, command, result, skips, failures, and ownership; no skipped/failed check passes.",
-        "Full 18-cell app-page matrix and host harness use real packaged SDK, trusted intercepted origin, synthetic APIs, and required accessibility/visual/console/network/footer/performance artifacts.",
+        "Full 18-cell app-page matrix and host harness use real packaged SDK, trusted intercepted origin, synthetic APIs, and required accessibility/visual/console/network/footer/performance artifacts; the six recoverable-error cells include computed retry width/height evidence at or above 44×44 CSS px.",
+        "The revocation records include the exact trigger (AuthorizationRevoked, 401, or 403), pre/post state, generation, visible terminal text/state, footer presence, disabled controls, late-callback result, and re-entry result; silent detach records only denied held-command and re-entry behavior.",
         "Missing contracts, ownership violations, budget excess, unexplained bind failure, or absent exact preview identity block the relevant gate.",
+        "The inventory and reports identify the cycle-3 site assertion as implementation-owned; QC/UAT retain only independent browser proof of actual revocation, retry behavior, and fresh re-entry.",
         "Planning readiness is reported separately from production release readiness; release remains blocked until exact preview review and controller approval."
       ],
       "validationScenarios": [

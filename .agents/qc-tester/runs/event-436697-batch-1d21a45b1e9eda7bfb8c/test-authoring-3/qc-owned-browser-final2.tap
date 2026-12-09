@@ -1,0 +1,15 @@
+TAP version 13
+# Subtest: T-501..T-505: real SDK app-page states, revocation/re-entry, footer, responsive and console/network checks
+ok 1 - T-501..T-505: real SDK app-page states, revocation/re-entry, footer, responsive and console/network checks
+  ---
+  duration_ms: 13061.008922
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 13311.717024

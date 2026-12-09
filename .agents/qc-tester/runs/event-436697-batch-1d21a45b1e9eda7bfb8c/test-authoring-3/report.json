@@ -1,0 +1,39 @@
+{
+  "role": "qc-tester",
+  "verdict": "approve_with_findings",
+  "batch": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "app": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 3,
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "counts": {
+    "site": {"passed": 74, "failed": 0, "cancelled": 0, "skipped": 0},
+    "configuredQc": {"passed": 70, "failed": 0, "cancelled": 0, "skipped": 0},
+    "qcOwnedBrowser": {"passed": 1, "failed": 0, "cancelled": 0, "skipped": 0},
+    "controllerHarness": {"passed": 2, "failed": 0, "cancelled": 0, "skipped": 0},
+    "uat": {"passed": 51, "failed": 0, "cancelled": 0, "skipped": 0}
+  },
+  "findings": [
+    {
+      "fingerprint": "qc-preview-identity-deferred-event436697-cycle3-v1",
+      "severity": "low",
+      "confidence": "high",
+      "title": "Exact preview identity deferred to preview-review",
+      "tasks": ["T-501", "T-504", "T-505"],
+      "disposition": "deferred-not-local-blocker"
+    }
+  ],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/tests/qc/cycle-3-browser.test.mjs",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/evidence.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/final-qc-corrected-rerun.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/final-uat-corrected.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/final-qc-owned-corrected.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/browser-artifacts-final2"
+  ],
+  "limitations": ["Exact preview URL/SHA is deferred to preview-review"],
+  "sourceChanges": false,
+  "deployment": false,
+  "controllerCompletion": false
+}

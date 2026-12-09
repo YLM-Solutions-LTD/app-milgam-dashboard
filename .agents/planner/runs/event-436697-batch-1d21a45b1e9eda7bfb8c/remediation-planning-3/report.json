@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "remediation-planning",
+  "cycle": 3,
+  "processAttempt": 1,
+  "role": "planner",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "summary": "Approved plan revision 13. The cycle-3 site-owned stale terminal-revocation assertion is explicitly assigned to implementation, with revoked/data/lastGoodData-cleared expectations and preserved retry-blocking and recoverable-500 retention. QC/UAT are not assigned this failure. No implementation or preview verification is claimed.",
+  "evidence": [
+    ".agents/shared/plan.md",
+    ".agents/shared/tasks.json",
+    ".simplyvibe/input/remediation-cycle-3.json",
+    ".simplyvibe/input/pending-actions.json",
+    ".simplyvibe/input/event.json",
+    ".simplyvibe/input/previous-review-results",
+    ".simplyvibe/input/controller-host-harness/README.md",
+    "site/tests/current-snapshot.test.js:112-126",
+    "tests/uat/current-snapshot.uat.test.mjs:246-249",
+    "task-board.schema.json structural validation: pass"
+  ],
+  "findings": [
+    {
+      "fingerprint": "qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1",
+      "role": "qc-tester",
+      "title": "Configured site suite retains an obsolete terminal-revocation assertion",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-504", "T-505"],
+      "status": "open_implementation",
+      "evidence": "site/tests/current-snapshot.test.js:112-126 expects stale after synthetic HTTP 401/403; approved contract is terminal revoked with data and lastGoodData cleared. The site suite result was 73 passed, 1 failed. Focused UAT at tests/uat/current-snapshot.uat.test.mjs:246-249 passes.",
+      "ownership": "implementation-owned site assertion; do not hand to QC/UAT",
+      "carryForward": true
+    },
+    {
+      "fingerprint": "uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "status": "carry_forward_to_implementation_and_exact_preview"
+    },
+    {
+      "fingerprint": "simplyvibe-preview-authorization-revocation-generic-waiting-state-v1",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "status": "carry_forward_to_implementation_and_exact_preview"
+    },
+    {
+      "fingerprint": "ui-preview-revocation-terminal-state-missing-v1",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "status": "carry_forward_to_implementation_and_exact_preview"
+    },
+    {
+      "fingerprint": "qc-preview-error-retry-touch-target-60x21-v1",
+      "taskIds": ["T-504", "T-505"],
+      "status": "carry_forward_to_implementation_and_exact_preview"
+    }
+  ],
+  "execution": {
+    "performed": false,
+    "reason": "Planning-only stage; no application source, tests, preview, deployment, merge, provider/lifecycle call, Git state, or controller transition was changed or executed.",
+    "taskBoardValidation": "pass"
+  },
+  "readiness": "planning-ready structural board; implementation, fresh local gates, exact preview identity, preview review, and production release remain pending"
+}

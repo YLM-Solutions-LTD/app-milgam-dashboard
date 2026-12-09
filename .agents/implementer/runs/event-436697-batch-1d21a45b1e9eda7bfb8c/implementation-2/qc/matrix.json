@@ -1,0 +1,313 @@
+{
+  "cells": [
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/ready-rtl-320.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1438
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/ready-rtl-390.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1383
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/ready-rtl-1440.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1368
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/ready-ltr-320.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1373
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/ready-ltr-390.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1369
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/ready-ltr-1440.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1372
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/error-rtl-320.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "failedRequests": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 1345
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/error-rtl-390.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "failedRequests": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 1355
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/error-rtl-1440.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "failedRequests": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 1353
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/error-ltr-320.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "failedRequests": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 1355
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/error-ltr-390.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "failedRequests": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 1355
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/error-ltr-1440.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "failedRequests": [
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search net::ERR_ABORTED",
+        "GET https://api.ylm.co.il/api/EventStatistics/permitsDashboard net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search net::ERR_ABORTED",
+        "POST https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search net::ERR_ABORTED"
+      ],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 1354
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/no-context-rtl-320.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3599
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/no-context-rtl-390.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3591
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/no-context-rtl-1440.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3618
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/no-context-ltr-320.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3590
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/no-context-ltr-390.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3608
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-2/qc/no-context-ltr-1440.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3605
+    }
+  ],
+  "fixtureSha256": "d7259039445e95edc275c2a37adb04a22b86c6edb45da857c3fac97fa3de9460"
+}

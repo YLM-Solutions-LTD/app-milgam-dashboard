@@ -148,12 +148,14 @@ const hostBootstrap = createHostBootstrap({
   onContext: acceptHostContext
 });
 
-const removeRevocationListener = onHostContextRevoked((context) => {
+const removeRevocationListener = onHostContextRevoked((context, metadata) => {
   if (context !== activeContext) return;
   activeContext = null;
   hostServices = null;
   snapshotController?.invalidate();
-  if (service) service.send("HOST_CONTEXT_REVOKED");
+  const reason = metadata?.reason || "revoked";
+  const observableAuthorizationRevocation = reason === "host-event" || reason === "http-401" || reason === "http-403";
+  if (service) service.send(observableAuthorizationRevocation ? "AUTHORIZATION_REVOKED" : "HOST_CONTEXT_REVOKED");
 });
 
 const machine = createDashboardMachine(window.XState);
@@ -273,16 +275,18 @@ function render(state) {
 }
 
 function renderConnection(state) {
-  const connected = !state.matches("awaitingHost");
+  const connected = !state.matches("awaitingHost") && !state.matches("authorizationRevoked");
+  const label = state.matches("authorizationRevoked") ? "ההרשאה בוטלה" : (connected ? "מחובר ל-SimplyLog" : "ממתין לחיבור מאובטח");
   connectionElement.innerHTML = `
     <span class="status-dot${connected ? " connected" : ""}" aria-hidden="true"></span>
-    <span>${connected ? "מחובר ל-SimplyLog" : "ממתין לחיבור מאובטח"}</span>
+    <span>${label}</span>
   `;
 }
 
 function renderControls(state) {
   const { selectedRange, refreshedAt } = state.context;
-  const periodLoading = state.matches("awaitingHost") || state.matches("loadingPeriods") || !selectedRange;
+  const terminal = state.matches("authorizationRevoked");
+  const periodLoading = terminal || state.matches("awaitingHost") || state.matches("loadingPeriods") || !selectedRange;
   const refreshed = refreshedAt ? formatDateTime(refreshedAt) : "טרם בוצע רענון";
 
   controlsElement.innerHTML = `
@@ -295,7 +299,7 @@ function renderControls(state) {
       <input id="to-date" type="date" min="1753-01-01" max="9999-12-31" value="${selectedRange?.to || ""}" aria-describedby="range-error" ${periodLoading ? "disabled" : ""}>
     </div>
     <button id="apply-range" class="button button-primary" type="button" ${periodLoading || refreshPending ? "disabled" : ""}>החלת טווח</button>
-    <button id="refresh-button" class="button" type="button" ${!selectedRange || refreshPending ? "disabled" : ""}>רענון נתונים</button>
+    <button id="refresh-button" class="button" type="button" ${terminal || !selectedRange || refreshPending ? "disabled" : ""}>רענון נתונים</button>
     <span class="refresh-note">עדכון אחרון: ${escapeHtml(refreshed)}</span>
     <p id="range-error" class="range-error" role="alert" aria-live="assertive"></p>
   `;
@@ -327,6 +331,11 @@ function renderSnapshot(state) {
   snapshotRefreshElement.disabled = Boolean(refreshPending) || state.status === "loading" || state.status === "disabled" || terminal;
   if (state.status === "disabled") {
     snapshotStatusElement.textContent = "תמונת המצב הנוכחית אינה מופעלת בסביבה זו.";
+    snapshotContentElement.replaceChildren();
+    return;
+  }
+  if (state.status === "revoked") {
+    snapshotStatusElement.textContent = "ההרשאה לתמונת המצב בוטלה. יש להיכנס מחדש דרך SimplyLog כדי לטעון נתונים חדשים.";
     snapshotContentElement.replaceChildren();
     return;
   }
@@ -434,6 +443,9 @@ async function navigateToPermits(event) {
 }
 
 function renderStateCard(state) {
+  if (state.matches("authorizationRevoked")) {
+    return stateCard({ icon: "!", title: "ההרשאה בוטלה", text: "החיבור המאומת הסתיים והנתונים נמחקו מהתצוגה. יש להיכנס מחדש דרך SimplyLog כדי להמשיך." });
+  }
   if (state.matches("awaitingHost")) {
     if (state.context.hostTimedOut) {
       return stateCard({

@@ -1,0 +1,1863 @@
+$ node --check
+$ source-check.mjs
+{"revokedState":true,"dataCleared":true,"retryHitArea":"44x44","oneFooter":true}
+$ focused site tests
+TAP version 13
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByMonth', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByDivision',
+#   endpoint: '/api/Entity/MilgamDashboardByDivision/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByDivision',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByDivision', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardSummary', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByCategory',
+#   endpoint: '/api/Entity/MilgamDashboardByCategory/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByCategory',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByCategory', itemCount: 0 }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardClosureByCategory',
+#   endpoint: '/api/Entity/MilgamDashboardClosureByCategory/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardClosureByCategory',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardClosureByCategory', itemCount: 0 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 27
+# }
+# [milgam-dashboard.api] Request successful { dataset: 'MilgamDashboardByMonth', itemCount: 0 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 400,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 400, bodyBytes: 90 }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 401,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 401, bodyBytes: 90 }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 403, bodyBytes: 90 }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 403,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardSummary',
+#   endpoint: '/api/Entity/MilgamDashboardSummary/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardSummary',
+#   status: 500,
+#   ok: false,
+#   bodyBytes: 69
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByDivision',
+#   endpoint: '/api/Entity/MilgamDashboardByDivision/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByDivision',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 8
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByCategory',
+#   endpoint: '/api/Entity/MilgamDashboardByCategory/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# [milgam-dashboard.api] HTTP error { dataset: 'MilgamDashboardSummary', status: 500, bodyBytes: 90 }
+# [milgam-dashboard.api] Invalid response content type { dataset: 'MilgamDashboardByDivision', status: 200, bodyBytes: 8 }
+# [milgam-dashboard.api] Network error { dataset: 'MilgamDashboardClosureByCategory', kind: 'network' }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByCategory',
+#   status: 200,
+#   ok: true,
+#   bodyBytes: 13
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: 'TokenScheme',
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardClosureByCategory',
+#   endpoint: '/api/Entity/MilgamDashboardClosureByCategory/Search',
+#   range: {
+#     fromDate: '2026-08-01T00:00:00',
+#     toDate: '2026-08-31T23:59:59.997'
+#   }
+# }
+# Subtest: date helpers construct exact selected-month and discovery ranges, including leap years
+ok 1 - date helpers construct exact selected-month and discovery ranges, including leap years
+  ---
+  duration_ms: 2.6722
+  ...
+# Subtest: search body has the exact contract keys and selected-month dates
+ok 2 - search body has the exact contract keys and selected-month dates
+  ---
+  duration_ms: 0.2975
+  ...
+# Subtest: client calls every exact endpoint with host base URL, headers, and JSON body
+ok 3 - client calls every exact endpoint with host base URL, headers, and JSON body
+  ---
+  duration_ms: 96.2588
+  ...
+# Subtest: client defaults token type to Bearer
+ok 4 - client defaults token type to Bearer
+  ---
+  duration_ms: 1.2507
+  ...
+# Subtest: unbound host-shaped objects are rejected before fetch
+ok 5 - unbound host-shaped objects are rejected before fetch
+  ---
+  duration_ms: 0.4107
+  ...
+# Subtest: revoked clients issue no request and late responses cannot commit
+ok 6 - revoked clients issue no request and late responses cannot commit
+  ---
+  duration_ms: 1.2028
+  ...
+# Subtest: Items is required, empty Items is valid, and incomplete pages are rejected
+ok 7 - Items is required, empty Items is valid, and incomplete pages are rejected
+  ---
+  duration_ms: 0.2317
+  ...
+# Subtest: HTTP 400 preserves bounded metadata without retaining response fields
+ok 8 - HTTP 400 preserves bounded metadata without retaining response fields
+  ---
+  duration_ms: 1.0678
+  ...
+# Subtest: HTTP 401 preserves bounded metadata without retaining response fields
+ok 9 - HTTP 401 preserves bounded metadata without retaining response fields
+  ---
+  duration_ms: 1.0494
+  ...
+# Subtest: HTTP 403 preserves bounded metadata without retaining response fields
+ok 10 - HTTP 403 preserves bounded metadata without retaining response fields
+  ---
+  duration_ms: 0.9104
+  ...
+# Subtest: HTTP 500 preserves bounded metadata without retaining response fields
+ok 11 - HTTP 500 preserves bounded metadata without retaining response fields
+  ---
+  duration_ms: 0.8019
+  ...
+# Subtest: invalid JSON and invalid envelope are dataset-specific invalid-response errors
+ok 12 - invalid JSON and invalid envelope are dataset-specific invalid-response errors
+  ---
+  duration_ms: 1.5436
+  ...
+# Subtest: network failures are handled without leaking token data
+ok 13 - network failures are handled without leaking token data
+  ---
+  duration_ms: 0.5638
+  ...
+# Subtest: period discovery uses the long discovery range and latest available month
+ok 14 - period discovery uses the long discovery range and latest available month
+  ---
+  duration_ms: 3.2239
+  ...
+# Subtest: four analytical datasets start in parallel with the exact same inclusive range and signal
+ok 15 - four analytical datasets start in parallel with the exact same inclusive range and signal
+  ---
+  duration_ms: 1.8756
+  ...
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service failed {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   errorName: undefined,
+#   errorKind: 'http',
+#   errorStatus: 400
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service failed {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   errorName: undefined,
+#   errorKind: 'http',
+#   errorStatus: 401
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service failed {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   errorName: undefined,
+#   errorKind: 'http',
+#   errorStatus: 403
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service failed {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   errorName: undefined,
+#   errorKind: 'http',
+#   errorStatus: 500
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service failed {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   errorName: undefined,
+#   errorKind: 'network',
+#   errorStatus: null
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service failed {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   errorName: undefined,
+#   errorKind: 'invalid-response',
+#   errorStatus: 200
+# }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# Subtest: XState lifecycle waits for host, exposes recoverable timeout, then reaches ready
+ok 16 - XState lifecycle waits for host, exposes recoverable timeout, then reaches ready
+  ---
+  duration_ms: 78.2252
+  ...
+# Subtest: valid empty period result and empty dashboard result transition to empty
+    # Subtest: no periods
+    ok 1 - no periods
+      ---
+      duration_ms: 2.952
+      ...
+    # Subtest: selected month has no events
+    ok 2 - selected month has no events
+      ---
+      duration_ms: 2.2557
+      ...
+    1..2
+ok 17 - valid empty period result and empty dashboard result transition to empty
+  ---
+  duration_ms: 6.294
+  ...
+# Subtest: XState transitions a http/400 failure to badRequest
+ok 18 - XState transitions a http/400 failure to badRequest
+  ---
+  duration_ms: 2.2131
+  ...
+# Subtest: XState transitions a http/401 failure to unauthorized
+ok 19 - XState transitions a http/401 failure to unauthorized
+  ---
+  duration_ms: 1.9564
+  ...
+# Subtest: XState transitions a http/403 failure to forbidden
+ok 20 - XState transitions a http/403 failure to forbidden
+  ---
+  duration_ms: 1.798399
+  ...
+# Subtest: XState transitions a http/500 failure to serverError
+ok 21 - XState transitions a http/500 failure to serverError
+  ---
+  duration_ms: 2.298
+  ...
+# Subtest: XState transitions a network/none failure to networkError
+ok 22 - XState transitions a network/none failure to networkError
+  ---
+  duration_ms: 1.5885
+  ...
+# Subtest: XState transitions a invalid-response/200 failure to invalidResponse
+ok 23 - XState transitions a invalid-response/200 failure to invalidResponse
+  ---
+  duration_ms: 1.8839
+  ...
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 3,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 3 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'PERIODS_LOADED',
+#   requestId: 1,
+#   requestStage: 'periods'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 2,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 3,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 3 }
+# [milgam-dashboard.machine] Service started {
+#   successType: 'DASHBOARD_LOADED',
+#   requestId: 4,
+#   requestStage: 'dashboard'
+# }
+# [milgam-dashboard.machine] Service completed { successType: 'DASHBOARD_LOADED', requestId: 4 }
+# Subtest: applying a range aborts the superseded request and stale completion cannot replace current data
+ok 24 - applying a range aborts the superseded request and stale completion cannot replace current data
+  ---
+  duration_ms: 10.6118
+  ...
+# Subtest: applied range is retained by analytical refresh
+ok 25 - applied range is retained by analytical refresh
+  ---
+  duration_ms: 2.3771
+  ...
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 3 }
+# [milgam-dashboard.machine] Service aborted { successType: 'PERIODS_LOADED', requestId: 1 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 2 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 3 }
+# [milgam-dashboard.machine] Service aborted { successType: 'DASHBOARD_LOADED', requestId: 4 }
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# [milgam-dashboard.mappers] Invalid MilgamDashboardByDivision data: Row 0 field EventCount must be numeric
+# [milgam-dashboard.mappers] Invalid MilgamDashboardByCategory data: Row 0 contains an invalid ScopeKey
+# [milgam-dashboard.mappers] Invalid reconciliation data: Division total does not equal summary total
+# [milgam-dashboard.mappers] Invalid reconciliation data: Category total does not equal headquarters summary total
+# [milgam-dashboard.mappers] Invalid reconciliation data: headquarters weighted closure average does not match summary
+# Subtest: MilgamDashboardByMonth maps exact fields and chooses latest available period
+ok 26 - MilgamDashboardByMonth maps exact fields and chooses latest available period
+  ---
+  duration_ms: 1.8654
+  ...
+# Subtest: MilgamDashboardByDivision maps exact fields and sorts counts descending
+ok 27 - MilgamDashboardByDivision maps exact fields and sorts counts descending
+  ---
+  duration_ms: 1.2676
+  ...
+# Subtest: MilgamDashboardSummary maps visible metrics and retains duration validation counts
+ok 28 - MilgamDashboardSummary maps visible metrics and retains duration validation counts
+  ---
+  duration_ms: 0.5957
+  ...
+# Subtest: MilgamDashboardByCategory filters exact ScopeKey values into both category charts
+ok 29 - MilgamDashboardByCategory filters exact ScopeKey values into both category charts
+  ---
+  duration_ms: 0.4147
+  ...
+# Subtest: MilgamDashboardClosureByCategory filters scopes and retains all reconciliation counts
+ok 30 - MilgamDashboardClosureByCategory filters scopes and retains all reconciliation counts
+  ---
+  duration_ms: 0.4225
+  ...
+# Subtest: dashboard mapping reconciles division, summary, category, and weighted closure totals
+ok 31 - dashboard mapping reconciles division, summary, category, and weighted closure totals
+  ---
+  duration_ms: 0.7522
+  ...
+# Subtest: valid empty selected-month datasets map to an empty dashboard without fabricating data
+ok 32 - valid empty selected-month datasets map to an empty dashboard without fabricating data
+  ---
+  duration_ms: 0.4094
+  ...
+# Subtest: missing scopes, invalid fields, and reconciliation mismatches are rejected dataset-specifically
+ok 33 - missing scopes, invalid fields, and reconciliation mismatches are rejected dataset-specifically
+  ---
+  duration_ms: 2.9996
+  ...
+# Subtest: null closure averages are retained and never coerced to zero
+ok 34 - null closure averages are retained and never coerced to zero
+  ---
+  duration_ms: 0.4906
+  ...
+# Subtest: inclusive ranges support one day and cross-year values without timezone suffix
+ok 35 - inclusive ranges support one day and cross-year values without timezone suffix
+  ---
+  duration_ms: 2.6442
+  ...
+# Subtest: inclusive ranges reject missing, impossible, reversed, and out-of-bound values
+ok 36 - inclusive ranges reject missing, impossible, reversed, and out-of-bound values
+  ---
+  duration_ms: 0.478
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: verified SDK bootstrap binds exact browser parent origin and keeps ordinary reconnect idempotent
+ok 37 - verified SDK bootstrap binds exact browser parent origin and keeps ordinary reconnect idempotent
+  ---
+  duration_ms: 4.2411
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: HTTP authorization rejection taints the unchanged session until a distinct Ready source re-enters
+ok 38 - HTTP authorization rejection taints the unchanged session until a distinct Ready source re-enters
+  ---
+  duration_ms: 4.0108
+  ...
+# Subtest: host session-source replacement revokes the active SDK generation
+ok 39 - host session-source replacement revokes the active SDK generation
+  ---
+  duration_ms: 2.1012
+  ...
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://not-allowed.example',
+#   allowedOrigins: [ 'https://localhost:5500' ]
+# }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://not-allowed.example',
+#   allowedOrigins: [ 'https://localhost:5500' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://not-allowed.example' }
+# [milgam-dashboard.host-context] Failed to parse host message payload
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://bad.example',
+#   allowedOrigins: [ 'https://localhost:5500' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://bad.example' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'missing ApiAddress or access token' }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: false,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://bad.example' }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://localhost:5500' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: host context accepts object and JSON string payloads from a fixed allowed origin
+ok 40 - host context accepts object and JSON string payloads from a fixed allowed origin
+  ---
+  duration_ms: 6.5218
+  ...
+# Subtest: host context requires a usable API address and access token
+ok 41 - host context requires a usable API address and access token
+  ---
+  duration_ms: 0.5067
+  ...
+# Subtest: accepted context is an immutable capability and nested input mutation cannot change it
+ok 42 - accepted context is an immutable capability and nested input mutation cannot change it
+  ---
+  duration_ms: 0.6134
+  ...
+# Subtest: listener ignores invalid messages, revokes replacements, and accepts fresh re-entry
+ok 43 - listener ignores invalid messages, revokes replacements, and accepts fresh re-entry
+  ---
+  duration_ms: 67.3861
+  ...
+# Subtest: revocation is idempotent and makes the private capability unusable
+ok 44 - revocation is idempotent and makes the private capability unusable
+  ---
+  duration_ms: 0.3615
+  ...
+# Subtest: runtime direction honors explicit RTL/LTR and otherwise infers language
+ok 45 - runtime direction honors explicit RTL/LTR and otherwise infers language
+  ---
+  duration_ms: 0.4776
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: host services reject commands after capability revocation
+ok 46 - host services reject commands after capability revocation
+  ---
+  duration_ms: 5.7495
+  ...
+# Subtest: late command completion is rejected when its generation is revoked
+ok 47 - late command completion is rejected when its generation is revoked
+  ---
+  duration_ms: 0.5591
+  ...
+# Subtest: analytical pages are bounded, stable, complete, and clamp safely
+ok 48 - analytical pages are bounded, stable, complete, and clamp safely
+  ---
+  duration_ms: 2.5594
+  ...
+# Subtest: empty and partial analytical pages expose correct ranges
+ok 49 - empty and partial analytical pages expose correct ranges
+  ---
+  duration_ms: 1.0672
+  ...
+# Subtest: footer exposes no facts for missing or unsupported environments
+ok 50 - footer exposes no facts for missing or unsupported environments
+  ---
+  duration_ms: 2.5301
+  ...
+# Subtest: footer distinguishes preview from production using only stamped metadata
+ok 51 - footer distinguishes preview from production using only stamped metadata
+  ---
+  duration_ms: 83.195
+  ...
+# Subtest: T-401/T-402/T-403/T-404: exposes three semantic dashboards and truthful gated states
+ok 52 - T-401/T-402/T-403/T-404: exposes three semantic dashboards and truthful gated states
+  ---
+  duration_ms: 8.3972
+  ...
+# Subtest: T-406: the single release footer remains outside every dashboard panel
+ok 53 - T-406: the single release footer remains outside every dashboard panel
+  ---
+  duration_ms: 1.8517
+  ...
+# Subtest: static app pins same-origin XState 4.38.3 and exposes Hebrew-first accessible shell
+ok 54 - static app pins same-origin XState 4.38.3 and exposes Hebrew-first accessible shell
+  ---
+  duration_ms: 76.968
+  ...
+# Subtest: static response policy confines executable code and the reviewed dependency is shipped
+ok 55 - static response policy confines executable code and the reviewed dependency is shipped
+  ---
+  duration_ms: 1.7645
+  ...
+# Subtest: verified same-origin SimplyVibe SDK is packaged without a public injected adapter
+ok 56 - verified same-origin SimplyVibe SDK is packaged without a public injected adapter
+  ---
+  duration_ms: 2.4891
+  ...
+# Subtest: permit cleanup captures the control before awaits and guards focus
+ok 57 - permit cleanup captures the control before awaits and guards focus
+  ---
+  duration_ms: 1.1654
+  ...
+# Subtest: renderer contains all eight dashboard components and null-average em dash
+ok 58 - renderer contains all eight dashboard components and null-average em dash
+  ---
+  duration_ms: 1.191
+  ...
+# Subtest: styles use the required background, responsive layouts, logical properties, focus, and reduced motion
+ok 59 - styles use the required background, responsive layouts, logical properties, focus, and reduced motion
+  ---
+  duration_ms: 1.2995
+  ...
+# Subtest: chart rendering uses CSP-safe local classes and SVG presentation attributes
+ok 60 - chart rendering uses CSP-safe local classes and SVG presentation attributes
+  ---
+  duration_ms: 1.395
+  ...
+# Subtest: production source contains no forbidden endpoint or data fallback
+ok 61 - production source contains no forbidden endpoint or data fallback
+  ---
+  duration_ms: 1.258
+  ...
+# Subtest: release footer is same-origin, unique, semantic, and defaults to unavailable
+ok 62 - release footer is same-origin, unique, semantic, and defaults to unavailable
+  ---
+  duration_ms: 1.6443
+  ...
+# Subtest: analytical detail is bounded by accessible paging and terminal snapshot copy omits retry
+ok 63 - analytical detail is bounded by accessible paging and terminal snapshot copy omits retry
+  ---
+  duration_ms: 1.3788
+  ...
+1..63
+# tests 65
+# suites 0
+# pass 65
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 188.498298
+$ focused QC tests
+TAP version 13
+# Subtest: T-504/T-505: category and closure app-page bodies reject every invalid fixture
+ok 1 - T-504/T-505: category and closure app-page bodies reject every invalid fixture
+  ---
+  duration_ms: 16523.784905
+  ...
+# Subtest: T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+ok 2 - T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+  ---
+  duration_ms: 39433.943556
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+ok 3 - T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+  ---
+  duration_ms: 17.7163
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+ok 4 - T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+  ---
+  duration_ms: 142.140599
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+ok 5 - T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+  ---
+  duration_ms: 13.668
+  ...
+# Subtest: T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+ok 6 - T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+  ---
+  duration_ms: 32.7498
+  ...
+# Subtest: QC-301..QC-308 trace every shared task
+ok 7 - QC-301..QC-308 trace every shared task
+  ---
+  duration_ms: 1.6761
+  ...
+# Subtest: T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+ok 8 - T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+  ---
+  duration_ms: 0.7668
+  ...
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# [milgam-dashboard.mappers] Invalid MilgamDashboardByDivision data: Row 0 field DivisionName must be text
+# Subtest: T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+ok 9 - T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+  ---
+  duration_ms: 6.005699
+  ...
+# Subtest: T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+ok 10 - T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+  ---
+  duration_ms: 0.828
+  ...
+# Subtest: T-303: aggregate decimal strings normalize only for five count fields
+ok 11 - T-303: aggregate decimal strings normalize only for five count fields
+  ---
+  duration_ms: 0.5546
+  ...
+# Subtest: T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+ok 12 - T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+  ---
+  duration_ms: 0.5281
+  ...
+# Subtest: T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+ok 13 - T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+  ---
+  duration_ms: 3.2012
+  ...
+# Subtest: T-305: footer truth table localizes unavailable, preview and production without invented current time
+ok 14 - T-305: footer truth table localizes unavailable, preview and production without invented current time
+  ---
+  duration_ms: 54.69
+  ...
+# Subtest: T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+ok 15 - T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+  ---
+  duration_ms: 2.0405
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+ok 16 - T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+  ---
+  duration_ms: 1.9986
+  ...
+# Subtest: T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+ok 17 - T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+  ---
+  duration_ms: 0.2554
+  ...
+# Subtest: T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+ok 18 - T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+  ---
+  duration_ms: 6.7207
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+ok 19 - T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+  ---
+  duration_ms: 63.9818
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'http://localhost:5500',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'http://localhost:5500' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Parsing JSON message payload
+# [milgam-dashboard.host-context] Failed to parse host message payload
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Message event received { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Host context accepted
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# QC_EQUIPMENT_METRICS [{"rows":0,"decodedBytes":27,"durationsMs":[0.005,0.006,0.002,0.002,0.002]},{"rows":1,"decodedBytes":231,"durationsMs":[0.008,0.008,0.007,0.007,0.006]},{"rows":1000,"decodedBytes":207422,"durationsMs":[3.311,3.329,3.787,4.416,2.86]},{"rows":10000,"decodedBytes":2083924,"durationsMs":[45.751,27.68,32.517,46.267,29.796]}]
+# Subtest: QC-201..QC-212 traceability preserves every shared task ID
+ok 20 - QC-201..QC-212 traceability preserves every shared task ID
+  ---
+  duration_ms: 1.4857
+  ...
+# Subtest: T-201/T-203: accepted synthetic postMessage context fans out exactly three concurrent empty-body calls
+ok 21 - T-201/T-203: accepted synthetic postMessage context fans out exactly three concurrent empty-body calls
+  ---
+  duration_ms: 3.8375
+  ...
+# Subtest: T-201/T-205: an unbound object cannot construct an authorization-bearing API client
+ok 22 - T-201/T-205: an unbound object cannot construct an authorization-bearing API client
+  ---
+  duration_ms: 0.3622
+  ...
+# Subtest: T-201/T-205: synthetic postMessage trust rejects wrong source, origin, HTTP, and cross-environment API
+ok 23 - T-201/T-205: synthetic postMessage trust rejects wrong source, origin, HTTP, and cross-environment API
+  ---
+  duration_ms: 0.895
+  ...
+# Subtest: T-201/T-203/T-205: public markers, direct access and mutation cannot cross the host capability boundary
+ok 24 - T-201/T-203/T-205: public markers, direct access and mutation cannot cross the host capability boundary
+  ---
+  duration_ms: 0.5603
+  ...
+# Subtest: T-201/T-203: late valid host message recovers once after rejected and malformed messages
+ok 25 - T-201/T-203: late valid host message recovers once after rejected and malformed messages
+  ---
+  duration_ms: 1.2354
+  ...
+# Subtest: T-201/T-203/T-205: replacement authorization revokes the old generation and admits fresh re-entry
+ok 26 - T-201/T-203/T-205: replacement authorization revokes the old generation and admits fresh re-entry
+  ---
+  duration_ms: 0.6755
+  ...
+# Subtest: T-201/T-203/T-205: revocation denies late API and host-command completion
+ok 27 - T-201/T-203/T-205: revocation denies late API and host-command completion
+  ---
+  duration_ms: 0.6884
+  ...
+# Subtest: T-203: identical equipment rows deduplicate to the complete population while conflicts reject
+ok 28 - T-203: identical equipment rows deduplicate to the complete population while conflicts reject
+  ---
+  duration_ms: 0.3515
+  ...
+# Subtest: T-203: current-equipment transport preserves duplicate rows for mapper deduplication
+ok 29 - T-203: current-equipment transport preserves duplicate rows for mapper deduplication
+  ---
+  duration_ms: 45.3006
+  ...
+# Subtest: T-203/T-203: strict event and permit adapters reject semantic lies and preserve valid zero
+ok 30 - T-203/T-203: strict event and permit adapters reject semantic lies and preserve valid zero
+  ---
+  duration_ms: 0.566
+  ...
+# Subtest: T-203/T-204: representative equipment volumes stay linear, nullable and aggregate-only
+ok 31 - T-203/T-204: representative equipment volumes stay linear, nullable and aggregate-only
+  ---
+  duration_ms: 244.242798
+  ...
+# Subtest: T-203: newest refresh wins and failed refresh retains only last good snapshot
+ok 32 - T-203: newest refresh wins and failed refresh retains only last good snapshot
+  ---
+  duration_ms: 1.0127
+  ...
+# Subtest: T-203/T-204: burst of ten refreshes commits generation ten with no retry storm
+ok 33 - T-203/T-204: burst of ten refreshes commits generation ten with no retry storm
+  ---
+  duration_ms: 0.7881
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-302/T-303/T-304: authorization verification is single-flight while analytical and snapshot refreshes stay isolated
+ok 34 - T-302/T-303/T-304: authorization verification is single-flight while analytical and snapshot refreshes stay isolated
+  ---
+  duration_ms: 11.3804
+  ...
+# Subtest: T-205: host date and navigation boundaries preserve exact arguments and sequencing
+ok 35 - T-205: host date and navigation boundaries preserve exact arguments and sequencing
+  ---
+  duration_ms: 0.8822
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-203/T-204: static UI contract exposes one polite non-atomic status, semantic controls, focus, responsive stack and bidi
+ok 36 - T-203/T-204: static UI contract exposes one polite non-atomic status, semantic controls, focus, responsive stack and bidi
+  ---
+  duration_ms: 2.2435
+  ...
+# Subtest: T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid-zero responses stay distinguishable
+ok 37 - T-201/T-203/T-204: HTTP, offline, timeout-like abort, malformed, and valid-zero responses stay distinguishable
+  ---
+  duration_ms: 2.5244
+  ...
+# Subtest: T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order
+ok 38 - T-205/T-203: repeated permit activation performs one ready-command pair per activation in stable order
+  ---
+  duration_ms: 0.3831
+  ...
+# Subtest: T-205/T-203/T-204: permit navigation is exact, pending-locked, recoverable and retains focus contract
+ok 39 - T-205/T-203/T-204: permit navigation is exact, pending-locked, recoverable and retains focus contract
+  ---
+  duration_ms: 36.388399
+  ...
+# Subtest: T-201/T-204/T-202: executable dependency is same-origin and static headers enforce a token-realm CSP
+ok 40 - T-201/T-204/T-202: executable dependency is same-origin and static headers enforce a token-realm CSP
+  ---
+  duration_ms: 1.4131
+  ...
+# Subtest: T-203/T-204: source-level responsive, zoom, bidi, accessibility and bounded aggregate UI contracts
+ok 41 - T-203/T-204: source-level responsive, zoom, bidi, accessibility and bounded aggregate UI contracts
+  ---
+  duration_ms: 1.6554
+  ...
+# Subtest: T-201/T-204: analytical body builder and snapshot transport remain isolated
+ok 42 - T-201/T-204: analytical body builder and snapshot transport remain isolated
+  ---
+  duration_ms: 1.3223
+  ...
+# Subtest: T-201: delivered release candidate keeps current-snapshot live calls enabled
+ok 43 - T-201: delivered release candidate keeps current-snapshot live calls enabled
+  ---
+  duration_ms: 0.1706
+  ...
+# Subtest: T-202: analytical chart markup is CSP-safe and retains exact accessible values
+ok 44 - T-202: analytical chart markup is CSP-safe and retains exact accessible values
+  ---
+  duration_ms: 1.9263
+  ...
+# Subtest: T-202/T-204: response-header CSP remains strict without executable relaxations
+ok 45 - T-202/T-204: response-header CSP remains strict without executable relaxations
+  ---
+  duration_ms: 1.0728
+  ...
+# Subtest: QC-401..QC-408 trace every shared structure task
+ok 46 - QC-401..QC-408 trace every shared structure task
+  ---
+  duration_ms: 1.5689
+  ...
+# Subtest: T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+ok 47 - T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+  ---
+  duration_ms: 6.1653
+  ...
+# Subtest: T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+ok 48 - T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+  ---
+  duration_ms: 2.6034
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'missing ApiAddress or access token' }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: false,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+ok 49 - T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+  ---
+  duration_ms: 2.6308
+  ...
+# Subtest: T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+ok 50 - T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+  ---
+  duration_ms: 47.9322
+  ...
+# Subtest: T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+ok 51 - T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+  ---
+  duration_ms: 2.2761
+  ...
+# Subtest: T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+ok 52 - T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+  ---
+  duration_ms: 2.4453
+  ...
+# Subtest: T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+ok 53 - T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+  ---
+  duration_ms: 15.6839
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 53
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 39758.248053
+$ focused UAT tests
+TAP version 13
+# Subtest: UAT-BROWSER-001..003 exact 18-cell app-page matrix uses real SDK, synthetic APIs, and current-run evidence
+ok 1 - UAT-BROWSER-001..003 exact 18-cell app-page matrix uses real SDK, synthetic APIs, and current-run evidence
+  ---
+  duration_ms: 43421.453591
+  ...
+# Subtest: UAT-BROWSER-004 category and closure routes reject every required synthetic negative response
+ok 2 - UAT-BROWSER-004 category and closure routes reject every required synthetic negative response
+  ---
+  duration_ms: 6870.908783
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: null,
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: UAT-501/503/505: current dashboard enters through the native permit contract
+ok 3 - UAT-501/503/505: current dashboard enters through the native permit contract
+  ---
+  duration_ms: 22.9551
+  ...
+# Subtest: UAT-503: keyed omitted values are zero, while missing or malformed series stays unavailable
+ok 4 - UAT-503: keyed omitted values are zero, while missing or malformed series stays unavailable
+  ---
+  duration_ms: 0.5736
+  ...
+# Subtest: UAT-501/503/504: native 401/403 and revocation stop subsequent data effects
+ok 5 - UAT-501/503/504: native 401/403 and revocation stop subsequent data effects
+  ---
+  duration_ms: 1.6403
+  ...
+# Subtest: UAT-502/504/505: refresh generations retain last-good data and reject stale work
+ok 6 - UAT-502/504/505: refresh generations retain last-good data and reject stale work
+  ---
+  duration_ms: 0.6134
+  ...
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# Subtest: UAT-301 through UAT-305 trace every revision-12 task
+ok 7 - UAT-301 through UAT-305 trace every revision-12 task
+  ---
+  duration_ms: 1.5032
+  ...
+# Subtest: UAT-301 accepts inclusive boundary, leap-day, one-day, and cross-year ranges
+ok 8 - UAT-301 accepts inclusive boundary, leap-day, one-day, and cross-year ranges
+  ---
+  duration_ms: 0.6438
+  ...
+# Subtest: UAT-302 empty discovery seeds a usable default and an Apply loads exactly four identical bodies
+ok 9 - UAT-302 empty discovery seeds a usable default and an Apply loads exactly four identical bodies
+  ---
+  duration_ms: 1.8427
+  ...
+# Subtest: UAT-303 HTTP-200 decimal strings normalize end-to-end while unsafe forms fail closed
+ok 10 - UAT-303 HTTP-200 decimal strings normalize end-to-end while unsafe forms fail closed
+  ---
+  duration_ms: 0.846
+  ...
+# Subtest: UAT-304 source preserves analytics/snapshot isolation, enabled live calls, and exact Navigate
+ok 11 - UAT-304 source preserves analytics/snapshot isolation, enabled live calls, and exact Navigate
+  ---
+  duration_ms: 6.3843
+  ...
+# Subtest: UAT-305 release footer is singular, external to main, packaged unchanged, and network independent
+ok 12 - UAT-305 release footer is singular, external to main, packaged unchanged, and network independent
+  ---
+  duration_ms: 15.5582
+  ...
+# Subtest: UAT-401 through UAT-408 trace every shared structure task
+ok 13 - UAT-401 through UAT-408 trace every shared structure task
+  ---
+  duration_ms: 1.4602
+  ...
+# Subtest: UAT-401 keyboard and pointer users receive three isolated semantic dashboard panels
+ok 14 - UAT-401 keyboard and pointer users receive three isolated semantic dashboard panels
+  ---
+  duration_ms: 6.5747
+  ...
+# Subtest: UAT-402 management preserves verified facts and truthfully gates undefined SLA and trend contracts
+ok 15 - UAT-402 management preserves verified facts and truthfully gates undefined SLA and trend contracts
+  ---
+  duration_ms: 1.0843
+  ...
+# Subtest: UAT-403 each equipment breakdown counts the same population including missing values
+ok 16 - UAT-403 each equipment breakdown counts the same population including missing values
+  ---
+  duration_ms: 9.3357
+  ...
+# Subtest: UAT-403 equipment identity conflicts and incomplete populations fail closed with bounded diagnostics
+ok 17 - UAT-403 equipment identity conflicts and incomplete populations fail closed with bounded diagnostics
+  ---
+  duration_ms: 4.1661
+  ...
+# Subtest: UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable
+ok 18 - UAT-404 approvals preserve verified counts and exact permit Navigate while coverage stays unavailable
+  ---
+  duration_ms: 1.8722
+  ...
+# Subtest: UAT-407 one packaged footer remains visible for loading, error, no-context, and ready content
+ok 19 - UAT-407 one packaged footer remains visible for loading, error, no-context, and ready content
+  ---
+  duration_ms: 2.1906
+  ...
+# Subtest: UAT-407 trusted frozen stamps distinguish preview, production, and malformed metadata
+ok 20 - UAT-407 trusted frozen stamps distinguish preview, production, and malformed metadata
+  ---
+  duration_ms: 7.4019
+  ...
+# Subtest: UAT-405/UAT-406 actual packaged SDK and local harness remain the only host bridge path
+ok 21 - UAT-405/UAT-406 actual packaged SDK and local harness remain the only host bridge path
+  ---
+  duration_ms: 2.1552
+  ...
+# Subtest: UAT-408 configured inventory includes every supported extension and real XState
+ok 22 - UAT-408 configured inventory includes every supported extension and real XState
+  ---
+  duration_ms: 1.5614
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 healthy verification burst shares one live SDK handshake
+ok 23 - UAT-208 healthy verification burst shares one live SDK handshake
+  ---
+  duration_ms: 22.5634
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 silent bridge loss blocks effects until distinct controller re-entry
+ok 24 - UAT-208 silent bridge loss blocks effects until distinct controller re-entry
+  ---
+  duration_ms: 316.001102
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-206 packaged verified SDK reaches the real GuestBridge Navigate path
+ok 25 - UAT-206 packaged verified SDK reaches the real GuestBridge Navigate path
+  ---
+  duration_ms: 4.3535
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208/UAT-209 bridge revocation denies old commands and requires fresh SDK generation
+ok 26 - UAT-208/UAT-209 bridge revocation denies old commands and requires fresh SDK generation
+  ---
+  duration_ms: 25.537501
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 fresh bridge re-entry automatically starts all three snapshot routes
+ok 27 - UAT-208 fresh bridge re-entry automatically starts all three snapshot routes
+  ---
+  duration_ms: 35.6449
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot recovery
+ok 28 - UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot recovery
+  ---
+  duration_ms: 23.7928
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: UAT-209 reset, pending handshake, command rejection, and disposal emit no unhandled rejection
+ok 29 - UAT-209 reset, pending handshake, command rejection, and disposal emit no unhandled rejection
+  ---
+  duration_ms: 33.6272
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.api] Starting request {
+#   dataset: 'MilgamDashboardByMonth',
+#   endpoint: '/api/Entity/MilgamDashboardByMonth/Search',
+#   range: { fromDate: '2026-01-01T00:00:00', toDate: '2026-01-31T23:59:59' }
+# }
+# [milgam-dashboard.api] Response received {
+#   dataset: 'MilgamDashboardByMonth',
+#   status: 500,
+#   ok: false,
+#   bodyBytes: 80
+# }
+# Subtest: UAT-205 synthetic API error bodies stay out of logs and serialized errors
+ok 30 - UAT-205 synthetic API error bodies stay out of logs and serialized errors
+  ---
+  duration_ms: 4.1006
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 50541.057876

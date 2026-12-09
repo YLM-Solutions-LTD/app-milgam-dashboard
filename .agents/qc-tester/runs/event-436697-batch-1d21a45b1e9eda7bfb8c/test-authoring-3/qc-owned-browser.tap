@@ -1,0 +1,27 @@
+TAP version 13
+# Subtest: T-501..T-505: real SDK app-page states, revocation/re-entry, footer, responsive and console/network checks
+not ok 1 - T-501..T-505: real SDK app-page states, revocation/re-entry, footer, responsive and console/network checks
+  ---
+  duration_ms: 5125.113611
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/cycle-3-browser.test.mjs:92:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.waitFor: Timeout 5000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('footer[data-simplyvibe-release]') to be visible[22m
+    
+  code: 'ERR_TEST_FAILURE'
+  name: 'TimeoutError'
+  stack: |-
+    runCase (/workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/cycle-3-browser.test.mjs:61:58)
+    async TestContext.<anonymous> (/workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/cycle-3-browser.test.mjs:96:58)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5741.058613

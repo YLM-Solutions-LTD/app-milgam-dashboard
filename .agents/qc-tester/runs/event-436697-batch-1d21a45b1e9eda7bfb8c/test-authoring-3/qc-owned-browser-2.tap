@@ -1,0 +1,28 @@
+TAP version 13
+# Subtest: T-501..T-505: real SDK app-page states, revocation/re-entry, footer, responsive and console/network checks
+not ok 1 - T-501..T-505: real SDK app-page states, revocation/re-entry, footer, responsive and console/network checks
+  ---
+  duration_ms: 5125.7322
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/cycle-3-browser.test.mjs:96:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    locator.waitFor: Timeout 5000ms exceeded.
+    Call log:
+    [2m  - waiting for locator('footer[data-simplyvibe-release]') to be visible[22m
+    ; frames=["https://milgam.ylm.co.il/controller-host-fixture/index.html?preview=https%3A%2F%2Ffixture.app-milgam-dashboard.pages.dev%2Findex.html","https://fixture.app-milgam-dashboard.pages.dev/index.html"]; console=["[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DatasetValidationError, errorKind: invalid-response, errorStatus: null}"]; pageErrors=[]
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    runCase (file:///workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/cycle-3-browser.test.mjs:64:13)
+    async TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/cycle-3-browser.test.mjs:100:58)
+    async Test.run (node:internal/test_runner/test:797:9)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 0
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5723.9666

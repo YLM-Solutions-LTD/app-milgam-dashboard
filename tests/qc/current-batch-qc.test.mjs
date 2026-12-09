@@ -106,7 +106,7 @@ test("T-504: untrusted synthetic postMessage cannot create an authorization cont
   ]) assert.equal(contextFromMessage(message, [HOST], parent), null);
 });
 
-test("T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects", async () => {
+test("T-504: revoked snapshot clears sensitive facts and blocks repeated authenticated effects", async () => {
   let calls = 0;
   const lastGood = { marker: "synthetic" };
   const controller = createSnapshotController({
@@ -115,9 +115,9 @@ test("T-504: revoked snapshot retains stale facts and blocks repeated authentica
   });
   await controller.refresh();
   const state = controller.getState();
-  assert.equal(state.status, "stale");
+  assert.equal(state.status, "revoked");
   assert.equal(state.terminalAuthorization, true);
-  assert.deepEqual(state.data, lastGood);
+  assert.equal(state.data, null);
   await Promise.all(Array.from({ length: 10 }, () => controller.refresh()));
   assert.equal(calls, 1);
 });

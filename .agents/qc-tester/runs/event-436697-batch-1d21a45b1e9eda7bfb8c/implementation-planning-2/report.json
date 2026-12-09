@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "implementation-planning",
+  "cycle": 2,
+  "processAttempt": 1,
+  "role": "qc-tester",
+  "verdict": "approve_with_findings",
+  "outcome": "planning_ready_with_open_implementation_requirements",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "summary": "QC defines acceptance-traceable local functional, responsive, accessibility, visual, console/network, footer, lifecycle, disclosure, and performance checks for T-501 through T-505 using the packaged real SDK/GuestBridge and synthetic intercepted fixtures. Planning executed no browser or test suites. The four controller-supplied remediation fingerprints remain open implementation/test-authoring requirements.",
+  "evidence": [
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-2/approach.md",
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-2/cases.md",
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-2/evidence.md"
+  ],
+  "findings": [
+    {"fingerprint":"uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1","severity":"high","confidence":"high","status":"implementation_required","taskIds":["T-501","T-502","T-503","T-504","T-505"],"source":"remediation-cycle-2.json; shared/plan.md cycle-2 remediation register"},
+    {"fingerprint":"simplyvibe-preview-authorization-revocation-generic-waiting-state-v1","severity":"high","confidence":"high","status":"implementation_required","taskIds":["T-501","T-504","T-505"],"source":"remediation-cycle-2.json; shared/plan.md cycle-2 remediation register"},
+    {"fingerprint":"ui-preview-revocation-terminal-state-missing-v1","severity":"high","confidence":"high","status":"implementation_required","taskIds":["T-501","T-504","T-505"],"source":"remediation-cycle-2.json; shared/plan.md cycle-2 remediation register"},
+    {"fingerprint":"qc-preview-error-retry-touch-target-60x21-v1","severity":"medium","confidence":"high","status":"implementation_required","taskIds":["T-504","T-505"],"source":"remediation-cycle-2.json; shared/plan.md cycle-2 remediation register"}
+  ],
+  "limitations": [
+    "No exact controller-supplied preview identity is available; URL/SHA/head/runtime binding is deferred to preview-review and cannot be claimed here.",
+    "No local execution was authorized in this planning stage; all checks remain planned and must run afresh during test-authoring.",
+    "Synthetic fixture permissions do not prove tenant permissions; no release approval, deployment, provider/lifecycle action, Git action, or controller completion is claimed."
+  ]
+}

@@ -1,5 +1,48 @@
 # QC tester memory
 
+## 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-3 / cycle 3 / active
+
+- Controller scope is QC test-authoring for `milgam-dashboard`, tasks T-501 through T-505, with frozen action order `[583618,584366,584470,584539,584565,584658,584665]`.
+- This run writes only under the controller-authorized QC test root `/workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR/`, this memory file, and `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/`; app/site source, site tests, shared inputs/plan/tests, UAT, other role homes, preview, Git/provider/lifecycle state remain read-only.
+- Required fresh work: discover every applicable test extension, run the complete configured site/QC/UAT/controller inventory with exact bounded commands, probe installed Playwright/runtime, and execute a real-SDK/GuestBridge app-page harness using only synthetic postMessage/API interception with guaranteed teardown.
+- Required coverage includes loading/error/no-context/revoked/ready footer, lifecycle/revocation/re-entry, authorization/isolation/pagination/error/privacy, console/network classification, accessibility, visual/responsive RTL/LTR, and performance budgets. Silent detach is denied-held-command/re-entry evidence only; terminal revoked requires real AuthorizationRevoked or current-generation in-flight 401/403.
+- The cycle-3 site-owned stale assertion is out of QC scope and must not be edited or handed off. Exact future preview URL/SHA is deferred to preview-review and is not a local blocker; local defects and unavailable required checks remain blockers.
+
+## 2026-12-09 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-3 / remediation result
+
+- Recreated the QC browser harness at `/workspace/src/apps/milgam-dashboard/tests/qc/cycle-3-browser.test.mjs`, removed only the newly created unauthorized `tests/qc-tester_DIR` path, and verified it is absent.
+- Final local runs: site 74/74, configured QC 70/70, relocated QC browser harness 1/1, controller harness 2/2. Complete UAT inventory was run after UAT editing ended and returned 49/51 with two failures: stale 12-test inventory assertion and cycle-3 browser preview-root bind timeout.
+- Updated verdict is `reject` for local consolidation. Evidence/report remain under the current run folder; no source, shared files, deployment, Git, or lifecycle state was changed.
+
+## 2026-12-09 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-3 / final corrected result
+
+- UAT was verified idle before execution. Complete UAT inventory passed 51/51; configured QC rerun passed 70/70; authorized QC browser harness passed 1/1. Site remains 74/74 and controller harness 2/2 from the completed run.
+- Superseded UAT failure findings were removed from the current report/evidence. Final verdict is `approve_with_findings`; only exact preview identity remains deferred to preview-review.
+- Authorized harness remains `/workspace/src/apps/milgam-dashboard/tests/qc/cycle-3-browser.test.mjs`; `/workspace/src/apps/milgam-dashboard/tests/qc-tester_DIR` remains absent.
+
+## 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-2 / cycle 2 / attempt 1
+
+- Controller scope is QC test-authoring for `milgam-dashboard`, tasks T-501 through T-505, with frozen action order `[583618,584366,584470,584539,584565,584658,584665]`.
+- This run is restricted to `/workspace/src/apps/milgam-dashboard/tests/qc/`, this role home, and `/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-2/`; app source, site tests/source, shared inputs, UAT, other role homes, preview, Git, provider/lifecycle state, and deployment remain read-only.
+- Required local work includes fresh extension inventory, global Playwright probe, configured site/QC/UAT/controller suites, and real-SDK/GuestBridge app-page functional, responsive, accessibility, visual, console/network, privacy, footer, and performance checks with synthetic intercepted host/API fixtures and bounded teardown.
+- Current fingerprints to verify with concrete evidence: `uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1`, `simplyvibe-preview-authorization-revocation-generic-waiting-state-v1`, `ui-preview-revocation-terminal-state-missing-v1`, `qc-preview-error-retry-touch-target-60x21-v1`. Silent detach is only denied-held-command/re-entry evidence; terminal revocation requires real AuthorizationRevoked or current-generation in-flight 401/403.
+- Fresh current-run evidence and verdict are pending; missing future preview URL/SHA is deferred to preview-review only.
+
+## 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-2 / cycle 2 / attempt 1 result
+
+- Fresh inventory executed: 13 site tests, 10 QC tests, 8 UAT tests, and 1 controller harness; no CJS/spec extensions. Global Playwright v1.55.0 was available and the packaged browser ran with bounded one-worker teardown.
+- QC-owned suite passed 69/69 after updating only QC-owned assertions/harness: real app-page matrix passed 18/18, including ready/recoverable-500/no-context × RTL/LTR × 320/390/1440; six retry controls measured 72.453×44 CSS px. Observable in-flight 401 terminal revocation/re-entry passed; silent detach remained denied-command/re-entry only. Controller harness passed 2/2.
+- Required configured site suite failed 73/74 at `site/tests/current-snapshot.test.js:122` because its stale expectation conflicts with required terminal `revoked`; UAT failed 49/50 at `tests/uat/current-snapshot.uat.test.mjs:249` because its 401 lastGoodData expectation conflicts with required sensitive-data clearing. Those read-only suites were not changed.
+- Verdict: `reject` for local readiness due those configured-suite failures. The four controller-carried fingerprints are closed locally with evidence; exact preview URL/SHA/candidate/runtime binding remains deferred to preview-review and no release/controller completion is claimed.
+
+## 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / implementation-planning-2 / cycle 2 / attempt 1
+
+- Read the controller-supplied remediation manifest, pending actions, event, host-harness README, shared plan/tasks, accepted prior role reports, QC checklist, and prior-review-results. Frozen handled action order is `[583618, 584366, 584470, 584539, 584565, 584658, 584665]`; shared task IDs are T-501 through T-505.
+- Planning-only writes are confined to `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-2/` plus this QC memory. Site, tests, shared board, controller inputs, other role homes, preview, Git, provider/lifecycle state, and deployment remain read-only.
+- Defined real-SDK/GuestBridge synthetic-fixture coverage for bootstrap, observable AuthorizationRevoked/401/403 terminal state, silent-detach denied command/re-entry, fresh generations, API contracts, permit reconstruction, equipment/analytics bounds, 18-cell RTL/LTR responsive/accessibility/visual matrix, console/network classification, footer, disclosure, and performance budgets. No browser or local suite was run, as required for planning.
+- Current fingerprints remain open implementation/test requirements: `uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1`, `simplyvibe-preview-authorization-revocation-generic-waiting-state-v1`, `ui-preview-revocation-terminal-state-missing-v1`, and `qc-preview-error-retry-touch-target-60x21-v1`.
+- Verdict: `approve_with_findings` for planning readiness only. Exact future preview identity is deferred to preview-review; no release or controller-completion claim.
+
 ## 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / test-authoring-1 / cycle 1 / fresh controller-scoped execution
 
 - Re-read the current shared plan/tasks, pending actions, event, harness README, QC checklist, and prior accepted reports before execution. Frozen handled action order is `[583618, 584366, 584470, 584539, 584565, 584658, 584665]`.
@@ -410,3 +453,12 @@
 - Active assignment: preview-review cycle 1, process attempt 2 for batch `event-436697-batch-1d21a45b1e9eda7bfb8c`, exact head `03c47862e320c73db39d3f714007eea7231ba49f`, preview `https://af3639ff.app-milgam-dashboard.pages.dev`, role `qc-tester`.
 - Scope is controller-supplied preview only; preserve frozen handled action IDs `[583618,584366,584470,584539,584565]` and task IDs T-501 through T-505. Read-only plan, app, shared inputs, tests, other role homes, Git/provider/deployment/lifecycle state.
 - Current writable evidence is only `/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/`; prior attempt artifacts remain immutable. Use real packaged SDK/GuestBridge with synthetic intercepted host/API fixtures, exact preview public assets, bounded Playwright and guaranteed teardown.
+# 2026-12-08 — event-436697-batch-1d21a45b1e9eda7bfb8c / implementation-planning-3
+
+- Read the complete `$simplyvibe-qc-tester` skill and checklist. Scope was only the controller-supplied implementation-planning stage.
+- Verified frozen handledActionIds exactly as `[583618,584366,584470,584539,584565,584658,584665]`; tasks are T-501–T-505.
+- Fresh read-only inventory: 13 site tests, 10 QC tests, 8 UAT tests, 1 controller harness test; 32 total; no CJS/spec files. No `site/tests` was created or modified.
+- Wrote only the current run folder `implementation-planning-3/` plus this role memory. No source/test/shared-board/other-home changes and no suite execution.
+- Current open cycle-3 fingerprint is `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1`, owned by implementer at `site/tests/current-snapshot.test.js:112-126`. QC independently tests actual revocation and fresh re-entry; it does not own or edit the site assertion.
+- Inherited revocation/terminal/retry fingerprints and baseline empty-response/performance requirements remain execution obligations; prior local evidence is not current closure. Future preview identity is deferred, not a local planning blocker.
+- Structured result: `approve_with_findings`, planning ready with open implementation/execution requirements; no release or controller completion claimed.

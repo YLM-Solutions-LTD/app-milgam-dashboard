@@ -1,0 +1,14 @@
+{
+  "role": "uat-tester",
+  "stage": "test-authoring",
+  "cycle": 3,
+  "batch": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "app": "milgam-dashboard",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "counts": {"authorizedUatInventory": {"passed": 51, "failed": 0, "cancelled": 0, "durationMs": 55050}, "controllerRealSdkHarness": {"passed": 2, "failed": 0}, "cycle3BrowserRunner": {"passed": 1, "failed": 0}},
+  "findings": [],
+  "limitations": ["Exact preview URL/SHA is deferred to preview-review.", "Expected synthetic HTTP 401/500 browser resource errors were classified as stimuli; ready/success remained console-clean.", "No real tenant traffic, provider/lifecycle APIs, deployment, Git, site/shared files, or other role tests were modified.", "The accidental tests/uat-tester_DIR path was removed and verified absent."],
+  "commands": ["command -v playwright", "playwright --version", "npm root -g", "cd /workspace/src/apps/milgam-dashboard && UAT_RUN_DIR=/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3 timeout 180s node --test --test-concurrency=1 --test-timeout=120000 tests/uat/*.test.mjs", "node --test --test-concurrency=1 --test-timeout=30000 /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs", "cd /workspace/src/apps/milgam-dashboard && UAT_RUN_DIR=/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3 node --test --test-concurrency=1 --test-timeout=45000 tests/uat/uat-tester-cycle-3.test.mjs"],
+  "evidencePaths": ["/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/uat-inventory-final-bounded120s.log", "/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/harness-final.log", "/workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-3/cycle-runner-final.log", "/workspace/src/apps/milgam-dashboard/tests/uat/batch-traceability.uat.test.mjs", "/workspace/src/apps/milgam-dashboard/tests/uat/uat-tester-cycle-3.test.mjs"]
+}

@@ -35,7 +35,7 @@ test("UAT-307 representative 1,000-row analytical detail stays in bounded ten-it
   assert.deepEqual(pageWindow(rows, 10_000).items.map(({ id }) => id), rows.slice(-10).map(({ id }) => id));
 });
 
-test("UAT-308 terminal 401 retains last-good data and admits no retry in the rejected generation", async () => {
+test("UAT-308 terminal 401 clears sensitive data and admits no retry in the rejected generation", async () => {
   let loads = 0;
   const committed = Object.freeze({ marker: "synthetic-last-good" });
   const controller = createSnapshotController({ client: {}, load: async () => {
@@ -47,8 +47,8 @@ test("UAT-308 terminal 401 retains last-good data and admits no retry in the rej
   await controller.refresh();
   await controller.refresh();
   const denied = controller.getState();
-  assert.equal(denied.status, "stale");
-  assert.equal(denied.data, committed);
+  assert.equal(denied.status, "revoked");
+  assert.equal(denied.data, null, "terminal authorization state must clear sensitive stale data");
   assert.equal(denied.terminalAuthorization, true);
   assert.deepEqual(denied.error, { kind: "http", status: 401, dataset: "MilgamDashboardCurrentEvents" });
 

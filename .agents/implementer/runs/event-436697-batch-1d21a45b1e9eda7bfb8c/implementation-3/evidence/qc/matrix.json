@@ -1,0 +1,1073 @@
+{
+  "cells": [
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/ready-rtl-320.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1387
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/ready-rtl-390.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1368
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/ready-rtl-1440.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1370
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/ready-ltr-320.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1369
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/ready-ltr-390.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1368
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/ready-ltr-1440.png",
+      "requests": 29,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "width": 64,
+          "height": 248.15625
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 274,
+        "longTasks": 0
+      },
+      "elapsedMs": 1372
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/error-rtl-320.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 41}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "נסו שוב",
+          "width": 72.453125,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": {
+        "x": 208.546875,
+        "y": 287.78125,
+        "width": 72.453125,
+        "height": 44
+      },
+      "perf": {
+        "dom": 81,
+        "longTasks": 0
+      },
+      "elapsedMs": 1366
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/error-rtl-390.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 41}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "נסו שוב",
+          "width": 72.453125,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": {
+        "x": 208.546875,
+        "y": 287.78125,
+        "width": 72.453125,
+        "height": 44
+      },
+      "perf": {
+        "dom": 81,
+        "longTasks": 0
+      },
+      "elapsedMs": 1369
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/error-rtl-1440.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 41}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "נסו שוב",
+          "width": 72.453125,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": {
+        "x": 208.546875,
+        "y": 287.78125,
+        "width": 72.453125,
+        "height": 44
+      },
+      "perf": {
+        "dom": 81,
+        "longTasks": 0
+      },
+      "elapsedMs": 1369
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/error-ltr-320.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 41}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "נסו שוב",
+          "width": 72.453125,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": {
+        "x": 39,
+        "y": 287.78125,
+        "width": 72.453125,
+        "height": 44
+      },
+      "perf": {
+        "dom": 81,
+        "longTasks": 0
+      },
+      "elapsedMs": 1369
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/error-ltr-390.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 41}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "נסו שוב",
+          "width": 72.453125,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": {
+        "x": 39,
+        "y": 287.78125,
+        "width": 72.453125,
+        "height": 44
+      },
+      "perf": {
+        "dom": 81,
+        "longTasks": 0
+      },
+      "elapsedMs": 1353
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/error-ltr-1440.png",
+      "requests": 25,
+      "consoleErrors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 41}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 106.5,
+          "height": 76.59375
+        },
+        {
+          "text": "נסו שוב",
+          "width": 72.453125,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 88.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 88.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 242,
+          "height": 44
+        },
+        {
+          "text": "נסה שוב",
+          "width": 88.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": {
+        "x": 39,
+        "y": 287.78125,
+        "width": 72.453125,
+        "height": 44
+      },
+      "perf": {
+        "dom": 81,
+        "longTasks": 0
+      },
+      "elapsedMs": 1370
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/no-context-rtl-320.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 114.0625,
+          "height": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "width": 95.328125,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 95.328125,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 95.34375,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 262,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 262,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3589
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/no-context-rtl-390.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 140.5,
+          "height": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "width": 118.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 118.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 118.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 332,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 332,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3608
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/no-context-rtl-1440.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 148.890625,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 459.0625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 459.078125,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 459.0625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 106.453125,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 113.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3601
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 320,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/no-context-ltr-320.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 114.0625,
+          "height": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "width": 95.328125,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 95.328125,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 95.34375,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 262,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 262,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3608
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 390,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/no-context-ltr-390.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 140.5,
+          "height": 57.59375
+        },
+        {
+          "text": "הנהלה",
+          "width": 118.65625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 118.671875,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 118.65625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 332,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 332,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3590
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 1440,
+      "screenshot": "/workspace/src/apps/milgam-dashboard/.agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-3/evidence/qc/no-context-ltr-1440.png",
+      "requests": 20,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "width": 148.890625,
+          "height": 44
+        },
+        {
+          "text": "הנהלה",
+          "width": 459.0625,
+          "height": 44
+        },
+        {
+          "text": "ציוד",
+          "width": 459.078125,
+          "height": 44
+        },
+        {
+          "text": "אישורים",
+          "width": 459.0625,
+          "height": 44
+        },
+        {
+          "text": "החלת טווח",
+          "width": 106.453125,
+          "height": 44
+        },
+        {
+          "text": "רענון נתונים",
+          "width": 113.453125,
+          "height": 44
+        }
+      ],
+      "retryTarget": null,
+      "perf": {
+        "dom": 79,
+        "longTasks": 0
+      },
+      "elapsedMs": 3602
+    }
+  ],
+  "fixtureSha256": "d7259039445e95edc275c2a37adb04a22b86c6edb45da857c3fac97fa3de9460"
+}

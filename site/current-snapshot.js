@@ -136,14 +136,20 @@ export function createSnapshotController({ client, load = loadCurrentSnapshot, n
     } catch (error) {
       if (id !== generation || controller.signal.aborted) return state;
       const safe = safeError(error);
-      emit({ status: state.lastGoodData ? "stale" : "error", data: state.lastGoodData, error: safe, terminalAuthorization: isTerminalAuthorization(safe) });
+      if (isTerminalAuthorization(safe)) {
+        generation += 1;
+        controller?.abort();
+        emit({ status: "revoked", data: null, lastGoodData: null, error: safe, terminalAuthorization: true });
+      } else {
+        emit({ status: state.lastGoodData ? "stale" : "error", data: state.lastGoodData, error: safe, terminalAuthorization: false });
+      }
     }
     return state;
   }
   function invalidate() {
     generation += 1;
     controller?.abort();
-    emit({ status: state.lastGoodData ? "stale" : "error", data: state.lastGoodData, error: { kind: "authorization-revoked", status: null, dataset: "hostContext" }, terminalAuthorization: true });
+    emit({ status: "revoked", data: null, lastGoodData: null, error: { kind: "authorization-revoked", status: null, dataset: "hostContext" }, terminalAuthorization: true, lastGoodData: null });
   }
   return { refresh, invalidate, getState: () => state, dispose: () => { generation += 1; controller?.abort(); } };
 }

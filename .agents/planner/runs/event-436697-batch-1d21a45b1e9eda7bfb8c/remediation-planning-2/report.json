@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "remediation-planning",
+  "cycle": 2,
+  "processAttempt": 1,
+  "role": "planner",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "summary": "Approved plan revision 12. All four current cycle-2 fingerprints have concrete implementation-ready requirements, acceptance criteria, validation scenarios, source/evidence references, and exact-preview carry-forward obligations. No implementation or test execution is claimed.",
+  "evidence": [
+    ".agents/shared/plan.md",
+    ".agents/shared/tasks.json",
+    ".simplyvibe/input/remediation-cycle-2.json",
+    ".simplyvibe/input/pending-actions.json",
+    ".simplyvibe/input/controller-host-harness/README.md",
+    ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/evidence-attempt-2.md",
+    ".agents/qc-tester/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/report.json",
+    ".agents/ui-designer/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/report.md",
+    ".agents/security-reviewer/runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/report.json",
+    "task-board.schema.json structural validation: schemaVersion, required fields, additional task-field set, patterns, types, bounds, action order, and task IDs validated"
+  ],
+  "findings": [
+    {
+      "fingerprint": "uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1",
+      "role": "uat-tester",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "status": "open_implementation_and_exact_preview",
+      "summary": "A delayed authenticated 403 must synchronously transition the current generation to a distinct terminal revoked state before re-entry; connecting/loading UI is prohibited."
+    },
+    {
+      "fingerprint": "simplyvibe-preview-authorization-revocation-generic-waiting-state-v1",
+      "role": "security-reviewer",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "status": "open_implementation_and_exact_preview",
+      "summary": "A delayed authenticated 401 must not fall through to generic host-waiting/loading; the authorization-revoked state must disable effects, clear sensitive data, and wait for re-entry."
+    },
+    {
+      "fingerprint": "ui-preview-revocation-terminal-state-missing-v1",
+      "role": "ui-designer",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-504", "T-505"],
+      "status": "open_implementation_and_exact_preview",
+      "summary": "Add a distinct terminal authorization/revoked visual and non-connected header state while preserving the existing visual hierarchy and visible release footer."
+    },
+    {
+      "fingerprint": "qc-preview-error-retry-touch-target-60x21-v1",
+      "role": "qc-tester",
+      "severity": "medium",
+      "confidence": "high",
+      "taskIds": ["T-504", "T-505"],
+      "status": "open_implementation_and_exact_preview",
+      "summary": "The recoverable-error retry action must retain its design but measure at least 44x44 CSS px in all six recoverable-error cells, with keyboard and touch operability."
+    }
+  ]
+}

@@ -90,7 +90,7 @@ async function runCell({ mode, direction, width, artifactDir }) {
     if (url.origin === API && url.pathname.startsWith("/api/")) {
       const cors = { "Access-Control-Allow-Origin": "https://fixture.app-milgam-dashboard.pages.dev", "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Access-Control-Allow-Headers": "Authorization,Content-Type" };
       if (request.method() === "OPTIONS") return route.fulfill({ status: 204, headers: cors, body: "" });
-      if (mode === "error") return route.fulfill({ status: 401, headers: cors, contentType: "application/json", body: JSON.stringify({ error: "synthetic unauthorized" }) });
+      if (mode === "error") return route.fulfill({ status: 500, headers: cors, contentType: "application/json", body: JSON.stringify({ error: "synthetic recoverable failure" }) });
       const body = url.pathname.includes("CurrentEvents") ? fixture.events
         : url.pathname.includes("CurrentEquipment") ? fixture.equipment
         : url.pathname.includes("ByMonth") ? fixture.periods
@@ -134,6 +134,12 @@ async function runCell({ mode, direction, width, artifactDir }) {
     assert.equal(await frame.locator('[role="tab"][aria-selected="true"]').count(), 1);
     const buttons = await frame.locator("button:visible").evaluateAll(nodes => nodes.map(node => ({ text: node.textContent?.trim(), width: node.getBoundingClientRect().width, height: node.getBoundingClientRect().height })));
     assert.ok(buttons.every(button => button.width >= 44 && button.height >= 44), `${direction} ${width}: touch target below 44px ${JSON.stringify(buttons)}`);
+    if (mode === "error") {
+      const retry = frame.locator("[data-snapshot-retry]");
+      assert.equal(await retry.count(), 1, `${direction} ${width}: recoverable snapshot error must expose one retry control`);
+      const retryBox = await retry.boundingBox();
+      assert.ok(retryBox && retryBox.width >= 44 && retryBox.height >= 44, `${direction} ${width}: retry target below 44px ${JSON.stringify(retryBox)}`);
+    }
     const a11y = await frame.locator("body").evaluate(node => ({ headings: node.querySelectorAll("h1,h2,h3").length, namedTabs: [...node.querySelectorAll('[role="tab"]')].every(tab => tab.textContent.trim()) }));
     assert.ok(a11y.headings >= 2 && a11y.namedTabs);
     if (mode === "ready") {
@@ -145,7 +151,7 @@ async function runCell({ mode, direction, width, artifactDir }) {
     await frame.locator("body").screenshot({ path: screenshot });
     const perf = await frame.evaluate(() => ({ dom: document.querySelectorAll("*").length, longTasks: window.__qcLongTasks || 0 }));
     longTasks.push(perf.longTasks);
-    return { mode, direction, width, screenshot, requests: requests.length, consoleErrors, failedRequests, perf, elapsedMs: Date.now() - started };
+    return { mode, direction, width, screenshot, requests: requests.length, consoleErrors, failedRequests, buttons, retryTarget: mode === "error" ? await frame.locator("[data-snapshot-retry]").boundingBox() : null, perf, elapsedMs: Date.now() - started };
   } finally {
     await context.close();
     await browser.close();
@@ -165,10 +171,12 @@ test("T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer
   }
   assert.equal(cells.length, 18);
   assert.ok(cells.every(cell => cell.requests === 0 || cell.requests >= 1));
-  const unexpectedConsole = cells.filter(cell => cell.consoleErrors.some(error => !/401 \(Unauthorized\)/.test(error)));
+  const expectedErrorConsole = error => /500 \(Internal Server Error\)/.test(error)
+    || /\[milgam-dashboard\.api\] HTTP error \{dataset: [^,]+, status: 500/.test(error)
+    || /\[milgam-dashboard\.machine\] Service failed \{successType: [^,]+, requestId: \d+, errorName: DashboardRequestError, errorKind: http, errorStatus: 500\}/.test(error);
+  const unexpectedConsole = cells.filter(cell => cell.consoleErrors.some(error => !expectedErrorConsole(error)));
   assert.deepEqual(unexpectedConsole, [], JSON.stringify(unexpectedConsole));
-  const unexpectedNetwork = cells.filter(cell => cell.failedRequests.some(error => !/status 401|401/.test(error) && !(cell.mode === "error" && /net::ERR_ABORTED$/.test(error) && error.includes("https://api.ylm.co.il/api/"))));
+  const unexpectedNetwork = cells.filter(cell => cell.failedRequests.some(error => !/status 500|500/.test(error) && !(cell.mode === "error" && /net::ERR_ABORTED$/.test(error) && error.includes("https://api.ylm.co.il/api/"))));
   assert.deepEqual(unexpectedNetwork, [], JSON.stringify(unexpectedNetwork));
   await fs.writeFile(`${RUN}/matrix.json`, JSON.stringify({ cells, fixtureSha256: createHash("sha256").update(JSON.stringify(fixture)).digest("hex") }, null, 2));
 });
-

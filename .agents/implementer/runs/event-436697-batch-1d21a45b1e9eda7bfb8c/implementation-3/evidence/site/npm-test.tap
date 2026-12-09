@@ -1,0 +1,7 @@
+
+> milgam-dashboard@1.0.0 test
+> node --test tests/*.test.js --test-concurrency=1
+
+Could not find '/workspace/src/apps/milgam-dashboard/site/--test-concurrency=1'
+
+exit_code=1

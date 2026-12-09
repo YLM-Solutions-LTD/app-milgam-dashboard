@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "role": "uat-tester",
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "app": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "attempt": 1,
+  "verdict": "blocked",
+  "counts": {
+    "uat": {"passed": 50, "failed": 0, "total": 50},
+    "site": {"passed": 73, "failed": 1, "total": 74},
+    "qc": {"passed": 66, "failed": 3, "total": 69},
+    "controllerHarness": {"passed": 2, "failed": 0, "total": 2}
+  },
+  "preview": {"url": null, "sha": null, "status": "deferred-until-publication"},
+  "actions": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "findings": [
+    {
+      "fingerprint": "uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1",
+      "status": "open",
+      "severity": "high",
+      "reproduction": "Real intercepted app page at 390x844: delay CurrentEvents, fulfill current-generation request with HTTP 401, wait for terminal authorization UI; QC times out waiting for the required revoked message before re-entry."
+    },
+    {
+      "fingerprint": "simplyvibe-preview-authorization-revocation-generic-waiting-state-v1",
+      "status": "open",
+      "severity": "high",
+      "reproduction": "The same in-flight authenticated 401 leaves no distinct visible terminal authorization state; the required terminal text is absent."
+    },
+    {
+      "fingerprint": "ui-preview-revocation-terminal-state-missing-v1",
+      "status": "open",
+      "severity": "high",
+      "reproduction": "The same 390x844 real page case fails before assertions for a distinct revoked card/status, disabled retry, and cleared state."
+    },
+    {
+      "fingerprint": "qc-preview-error-retry-touch-target-60x21-v1",
+      "status": "not-reproduced-locally-preview-deferred",
+      "severity": "medium",
+      "reproduction": "Local responsive browser matrix touch assertions passed; exact preview has not been published for this stage."
+    }
+  ],
+  "limitations": [
+    "No exact preview URL or SHA was supplied; exact-preview review is deferred, not treated as a local blocker.",
+    "QC and site roots are read-only to UAT; their failed assertions were not modified.",
+    "Synthetic fixture permission decisions are not tenant authorization proof."
+  ],
+  "evidence": {
+    "inventory": "inventory.md",
+    "narrative": "evidence.md",
+    "browserMatrix": "evidence-final-rerun/evidence/browser-matrix/results.json",
+    "browserNegative": "evidence-final-rerun/evidence/browser-negative/results.json"
+  }
+}

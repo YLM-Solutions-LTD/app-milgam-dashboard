@@ -242,13 +242,16 @@ test("UAT-205/UAT-208 HTTP 500 and 401 refreshes retain last-good data and times
     await controller.refresh();
     const committed = controller.getState();
     await controller.refresh();
-    const stale = controller.getState();
-    assert.equal(stale.status, "stale");
-    assert.equal(stale.data, committed.data);
-    assert.equal(stale.lastGoodData, committed.lastGoodData);
-    assert.equal(stale.refreshedAt, committedAt);
-    assert.deepEqual(stale.error, { kind: "http", status, dataset: "MilgamDashboardCurrentEvents" });
-    assert.doesNotMatch(JSON.stringify(stale), /DO_NOT_COMMIT/);
+    const revoked = controller.getState();
+    assert.equal(revoked.status, status === 401 ? "revoked" : "stale");
+    if (status === 401) assert.equal(revoked.data, null, "authorization revocation clears sensitive stale data");
+    else assert.equal(revoked.data, committed.data);
+    if (status === 401) assert.equal(revoked.lastGoodData, null, "authorization revocation clears retained sensitive data");
+    else assert.equal(revoked.lastGoodData, committed.lastGoodData);
+    assert.equal(revoked.refreshedAt, committedAt);
+    assert.deepEqual(revoked.error, { kind: "http", status, dataset: "MilgamDashboardCurrentEvents" });
+    assert.equal(revoked.terminalAuthorization, status === 401);
+    assert.doesNotMatch(JSON.stringify(revoked), /DO_NOT_COMMIT/);
   }
 });
 

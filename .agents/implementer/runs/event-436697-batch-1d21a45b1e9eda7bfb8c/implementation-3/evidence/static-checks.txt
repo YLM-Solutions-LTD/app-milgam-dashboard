@@ -1,0 +1,46 @@
+---SOURCE SYNTAX---
+node --check site/*.js site/assets/*.js: PASS
+---OWNED ASSERTION DIFF---
+---APPROVED CONTRACT PRESENCE---
+/workspace/src/apps/milgam-dashboard/site/host-bootstrap.js:86:    if (!hostOrigin || typeof windowObject.SimplyVibeClient !== "function") {
+/workspace/src/apps/milgam-dashboard/site/host-bootstrap.js:95:      const nextClient = new windowObject.SimplyVibeClient({ hostOrigin, timeoutMs });
+/workspace/src/apps/milgam-dashboard/site/host-bootstrap.js:98:      nextClient.on("SimplyVibe.AuthorizationRevoked", () => revoke("host-event", { denySession: true }));
+/workspace/src/apps/milgam-dashboard/site/host-bootstrap.js:102:        const nextContext = contextFromSdk(rawContext, hostOrigin, nextClient, windowObject.SimplyVibeClient);
+/workspace/src/apps/milgam-dashboard/site/host-bootstrap.js:121:      const probe = new windowObject.SimplyVibeClient({ hostOrigin, timeoutMs });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:189:      if (signal?.aborted || error?.name === "AbortError") throw new DashboardRequestError({ kind: "aborted", dataset: "permitsDashboard" });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:190:      throw new DashboardRequestError({ kind: "network", dataset: "permitsDashboard" });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:195:    if (!response.ok) throw new DashboardRequestError({ kind: "http", dataset: "permitsDashboard", status: response.status, bodyBytes: rawBody.length });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:196:    if (!parsed.ok) throw new DashboardRequestError({ kind: "invalid-response", dataset: "permitsDashboard", status: response.status, bodyBytes: rawBody.length });
+/workspace/src/apps/milgam-dashboard/site/app.js:122:        initialData: priorSnapshot?.lastGoodData || null,
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:21:    events: mapCurrentEvents(raw.events),
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:23:    equipment: mapCurrentEquipment(raw.equipment)
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:27:export function mapCurrentEvents(envelope) {
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:28:  requireEnvelope(envelope, "MilgamDashboardCurrentEvents", 3);
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:31:    requireRow(row, "MilgamDashboardCurrentEvents", index);
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:33:    if (!["overall", "headquarters", "branches"].includes(key) || scopes.has(key)) invalid("MilgamDashboardCurrentEvents", "Invalid or duplicate ScopeKey");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:34:    const total = count(row.TotalCount, "TotalCount", "MilgamDashboardCurrentEvents", index);
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:35:    const open = count(row.OpenCount, "OpenCount", "MilgamDashboardCurrentEvents", index);
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:36:    if (open > total) invalid("MilgamDashboardCurrentEvents", "OpenCount exceeds TotalCount");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:37:    scopes.set(key, { key, total, open, asOf: requiredValue(row.AsOf, "AsOf", "MilgamDashboardCurrentEvents", index) });
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:43:    invalid("MilgamDashboardCurrentEvents", "Scope reconciliation failed");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:49:  const dataset = "permitsDashboard";
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:89:export function mapCurrentEquipment(envelope) {
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:90:  requireEnvelope(envelope, "MilgamDashboardCurrentEquipment");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:94:    requireRow(row, "MilgamDashboardCurrentEquipment", index);
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:95:    const id = requiredValue(row.EquipmentId, "EquipmentId", "MilgamDashboardCurrentEquipment", index);
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:102:      if (priorName && priorName !== typeName) invalid("MilgamDashboardCurrentEquipment", "Conflicting EquipmentTypeName");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:106:    if (prior && JSON.stringify(prior) !== JSON.stringify(fact)) invalid("MilgamDashboardCurrentEquipment", "Conflicting duplicate EquipmentId");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:109:  if (facts.size !== envelope.TotalCount) invalid("MilgamDashboardCurrentEquipment", "Equipment population mismatch");
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:119:    lastGoodData: initialData,
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:135:      emit({ status: "ready", data, lastGoodData: data, error: null, refreshedAt, terminalAuthorization: false });
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:142:        emit({ status: "revoked", data: null, lastGoodData: null, error: safe, terminalAuthorization: true });
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:144:        emit({ status: state.lastGoodData ? "stale" : "error", data: state.lastGoodData, error: safe, terminalAuthorization: false });
+/workspace/src/apps/milgam-dashboard/site/current-snapshot.js:152:    emit({ status: "revoked", data: null, lastGoodData: null, error: { kind: "authorization-revoked", status: null, dataset: "hostContext" }, terminalAuthorization: true, lastGoodData: null });
+/workspace/src/apps/milgam-dashboard/site/constants.js:8:  "https://milgam.ylm.co.il",
+/workspace/src/apps/milgam-dashboard/site/constants.js:13:export const TRUSTED_HOST_ORIGIN = "https://milgam.ylm.co.il";
+/workspace/src/apps/milgam-dashboard/site/constants.js:15:export const NATIVE_PERMITS_ENDPOINT = "/api/EventStatistics/permitsDashboard";
+/workspace/src/apps/milgam-dashboard/site/constants.js:20:  "https://milgam.ylm.co.il": Object.freeze(["https://api.ylm.co.il"]),
+/workspace/src/apps/milgam-dashboard/site/constants.js:33:  ,currentEvents: "MilgamDashboardCurrentEvents"
+/workspace/src/apps/milgam-dashboard/site/constants.js:34:  ,currentEquipment: "MilgamDashboardCurrentEquipment"
+/workspace/src/apps/milgam-dashboard/site/constants.js:43:  ,currentEvents: "/api/Entity/MilgamDashboardCurrentEvents/Search"
+/workspace/src/apps/milgam-dashboard/site/constants.js:44:  ,currentEquipment: "/api/Entity/MilgamDashboardCurrentEquipment/Search"

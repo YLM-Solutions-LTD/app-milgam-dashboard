@@ -109,7 +109,7 @@ test("fresh application generation retains prior facts while its automatic refre
   assert.ok(states.every((state) => state.data === prior));
 });
 
-test("terminal 401 and 403 latch the generation, retain facts, and block retry effects", async () => {
+test("terminal 401 and 403 revoke the generation, clear facts, and block retry effects", async () => {
   for (const status of [401, 403]) {
     let calls = 0;
     const prior = { marker: "last-good" };
@@ -119,8 +119,9 @@ test("terminal 401 and 403 latch the generation, retain facts, and block retry e
       load: async () => { calls += 1; throw { kind: "http", status, dataset: "currentEvents" }; }
     });
     await controller.refresh();
-    assert.equal(controller.getState().status, "stale");
-    assert.equal(controller.getState().data, prior);
+    assert.equal(controller.getState().status, "revoked");
+    assert.equal(controller.getState().data, null);
+    assert.equal(controller.getState().lastGoodData, null);
     assert.equal(controller.getState().terminalAuthorization, true);
     await Promise.all(Array.from({ length: 10 }, () => controller.refresh()));
     assert.equal(calls, 1);

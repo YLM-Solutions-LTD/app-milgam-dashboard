@@ -145,7 +145,8 @@ export function createDashboardMachine(XState, dependencies = {}) {
         serverError: recoverableErrorState,
         networkError: recoverableErrorState,
         invalidResponse: recoverableErrorState,
-        error: recoverableErrorState
+        error: recoverableErrorState,
+        authorizationRevoked: { type: "final" }
       },
       on: {
       HOST_CONTEXT_RECEIVED: {
@@ -155,6 +156,10 @@ export function createDashboardMachine(XState, dependencies = {}) {
         },
         HOST_CONTEXT_REVOKED: {
           target: "awaitingHost",
+          actions: "clearRuntime"
+        },
+        AUTHORIZATION_REVOKED: {
+          target: "authorizationRevoked",
           actions: "clearRuntime"
         }
       }
@@ -172,7 +177,11 @@ export function createDashboardMachine(XState, dependencies = {}) {
           client: () => null,
           error: () => null,
           requestStage: () => null,
-          hostTimedOut: () => false
+          hostTimedOut: () => false,
+          data: () => null,
+          periods: () => [],
+          selectedRange: () => null,
+          refreshedAt: () => null
         }),
         clearError: assign({ error: () => null, emptyReason: () => null }),
         startPeriodsRequest: assign((context) => ({

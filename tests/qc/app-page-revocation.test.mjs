@@ -78,7 +78,7 @@ test("T-501/T-503/T-504/T-505: in-flight synthetic 401 revokes UI, blocks retry,
     const frame = () => page.frames().find(candidate => candidate.url().startsWith(PREVIEW)) || page;
     const guest = frame();
     try {
-      await guest.getByText("ההרשאה לתמונת המצב פגה", { exact: false }).waitFor({ state: "visible", timeout: 5_000 });
+      await guest.getByText(/ההרשאה לתמונת המצב (בוטלה|פגה)/, { exact: false }).waitFor({ state: "visible", timeout: 5_000 });
     } catch (error) {
       await fs.writeFile(`${ARTIFACT_DIR}/revocation-debug.json`, JSON.stringify({ pageUrl: page.url(), frames: page.frames().map(candidate => candidate.url()), body: await guest.locator("body").innerText().catch(() => ""), requests, responses, consoleErrors }, null, 2));
       throw error;
