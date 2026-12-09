@@ -1,0 +1,8 @@
+command -v playwright
+playwright --version
+npm root -g
+tmpdir=$(mktemp -d /tmp/milgam-perf-XXXXXX); cp /workspace/perf-preview.mjs "$tmpdir/"; node "$tmpdir/perf-preview.mjs"; rc=$?; printf 'exit=%s tmp=%s\n' "$rc" "$tmpdir"; exit $rc
+node -e "const {chromium}=require('/usr/local/lib/node_modules/@playwright/test/node_modules/playwright'); (async()=>{const b=await chromium.launch({headless:true,args:['--no-sandbox']});try{const p=await b.newPage({viewport:{width:390,height:844}});const a=[];p.on('request',r=>a.push(r.url()));await p.goto('https://af3639ff.app-milgam-dashboard.pages.dev/index.html',{waitUntil:'load',timeout:15000});await p.waitForTimeout(3500);console.log(JSON.stringify({apiRequests:a.filter(x=>x.includes('api.ylm.co.il')),resourceCount:(await p.evaluate(()=>performance.getEntriesByType('resource').length)),domNodes:(await p.evaluate(()=>document.getElementsByTagName('*').length)),footerCount:(await p.locator('footer[data-simplyvibe-release]').count())}));}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)})"
+
+Runtime result: /usr/local/bin/playwright; Version 1.55.0; global root /usr/local/lib/node_modules.
+Probe result: exit 0; Chromium launched and closed successfully; both contexts closed; no tenant token requested.

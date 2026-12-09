@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "implementation-planning",
+  "cycle": 1,
+  "attempt": 1,
+  "verdict": "approve_with_findings",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-1/approach.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-1/cases.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-1/evidence.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-127d98a315459d9dc6f2/implementation-planning-1/report.md"
+  ],
+  "findings": [
+    {"fingerprint":"uat-403-equipment-breakdown-raw-id-expectation-v1","severity":"high","taskIds":["T-502","T-505"],"status":"future_implementation_test_work"},
+    {"fingerprint":"qc-403-equipment-id-detail-assertion-v1","severity":"high","taskIds":["T-502","T-505"],"status":"future_implementation_test_work"},
+    {"fingerprint":"milgam-implementer-verified-sdk-bootstrap-gap-v1","severity":"high","taskIds":["T-501","T-504","T-505"],"status":"future_implementation_test_work"},
+    {"fingerprint":"milgam-implementer-contract-gates-equipment-approval-v1","severity":"high","taskIds":["T-502","T-503","T-505"],"status":"future_implementation_test_work"},
+    {"fingerprint":"performance-plan-equipment-approval-performance-budgets-undefined-v1","severity":"medium","taskIds":["T-502","T-503","T-504","T-505"],"status":"future_implementation_test_work"},
+    {"fingerprint":"qc-preview-identity-unavailable-cycle2","severity":"high","taskIds":["T-501","T-504","T-505"],"status":"deferred_to_final_preview_review"}
+  ],
+  "limitations": [
+    "Planning/test-authoring design only; no executable tests or browser suite run.",
+    "Exact new controller-published preview identity is not supplied at this stage; final identity gate is blocking.",
+    "No source, shared artifact, deployment, merge, push, provider/lifecycle call, release approval, or action completion was performed."
+  ]
+}

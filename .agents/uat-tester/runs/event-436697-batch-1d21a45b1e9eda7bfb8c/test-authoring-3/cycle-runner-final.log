@@ -1,0 +1,15 @@
+TAP version 13
+# Subtest: UAT-C3-002/003/004 real SDK browser revocation, re-entry, error and footer workflow
+ok 1 - UAT-C3-002/003/004 real SDK browser revocation, re-entry, error and footer workflow
+  ---
+  duration_ms: 3027.229324
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3269.435025

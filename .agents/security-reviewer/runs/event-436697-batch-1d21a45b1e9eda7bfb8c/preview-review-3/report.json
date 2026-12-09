@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 3,
+  "attempt": 1,
+  "outcome": "approved",
+  "summary": "Security approves the exact preview at controller-supplied head 309dd7955d3aad6b938ff6ba1bcea4283f4ab6c9 across T-501 through T-505. No concrete client-side security defect was reproduced. The current remediation fingerprint is closed by current source/test evidence. This role does not claim tenant authorization, production release, deployment, controller completion, or lifecycle completion.",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "roles": [{
+    "role": "security-reviewer",
+    "verdict": "approve",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": ["approach.md", "browser-results.json", "report.json"],
+    "findings": []
+  }],
+  "findings": [],
+  "reconciliation": [{
+    "fingerprint": "qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1",
+    "severity": "high",
+    "confidence": "high",
+    "status": "closed",
+    "taskIds": ["T-504", "T-505"],
+    "evidence": "Current site/tests/current-snapshot.test.js:112-127 asserts terminal revoked with data and lastGoodData cleared and retry blocked; npm test passed 74/74. This is a site-owned test correction, not a security finding in the reviewed preview."
+  }]
+}

@@ -1,0 +1,102 @@
+{
+  "requests": [
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/EventStatistics/permitsDashboard",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardByMonth/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardByDivision/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardSummary/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardByCategory/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "generation": 1
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "generation": 2
+    },
+    {
+      "path": "/api/EventStatistics/permitsDashboard",
+      "generation": 2
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "generation": 2
+    }
+  ],
+  "responses": [
+    {
+      "path": "/api/EventStatistics/permitsDashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardByMonth/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardByDivision/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardSummary/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardByCategory/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "status": 401
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "status": 200
+    },
+    {
+      "path": "/api/EventStatistics/permitsDashboard",
+      "status": 200
+    },
+    {
+      "path": "/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "status": 200
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "state": {
+    "authorized": true,
+    "generation": 2,
+    "effects": []
+  }
+}

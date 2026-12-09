@@ -1,193 +1,152 @@
 {
   "schemaVersion": 1,
-  "batchKey": "event-436697-batch-2ddf94e23c187e33fada",
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
   "appName": "milgam-dashboard",
-  "planRevision": 20,
-  "summary": "Cycle-3 remediation plan for three gated dashboards with numeric safety and request budgets, explicit trust-boundary negative acceptance, truthful all-state release metadata, and an inventory-aware verification gate; the sole cycle-3 XState finding is verified no longer reproducible by the exact complete site command, which now passes 72/72.",
-  "source": {"includeDescription": false, "actionIds": [583499]},
+  "planRevision": 13,
+  "summary": "Plan-only remediation for the cycle-3 site-owned stale terminal-revocation assertion, observable authorization revocation, distinct terminal UI, recoverable retry hit areas, all-state footer, Milgam contracts, trusted lifecycle, and exact-preview deferral.",
+  "source": {"includeDescription": false, "actionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665]},
   "assumptions": [
-    "The textual action is the only new specification available because sanitized input contains no referenced new attachment.",
-    "Existing verified host, lifecycle, CSP, navigation, responsive, and footer contracts remain mandatory.",
-    "Missing metrics require backend-owned entity reports or confirmation of equivalent existing reports.",
-    "Release metadata and external effects remain controller-owned.",
-    "The cycle-3 remediation input contains exactly the XState module-resolution fingerprint mapped to T-407; no additional finding is invented.",
-    "The earlier XState module-resolution failure is no longer reproducible: the exact bounded complete site command passes 72/72; T-407 still requires version 4.38.3 and a fresh complete candidate rerun."
+    "Later frozen actions supersede conflicting historical requirements while exact frozen order remains authoritative.",
+    "The supplied origin and native route are validated static configuration, not values learned from runtime messages.",
+    "Documentation is not deployed-behavior proof; synthetic local fixtures and exact candidate-bound preview evidence remain separate.",
+    "Workbook-dependent SLA, treatment classifications, and extra coverage metrics remain deferred; unavailable facts are not fabricated as zeros.",
+    "Silent GuestBridge detach has no guest-observable revocation signal; terminal revoked UI requires a real authorization event or actual in-flight 401/403.",
+    "Performance maxima in the shared plan are required measured budgets, not waivers; preview identity and release remain controller-owned."
   ],
   "tasks": [
     {
-      "id": "T-401",
-      "title": "Create shared three-dashboard navigation and isolated state",
-      "component": "Authenticated shell, navigation, and state machine",
-      "objective": "Provide accessible management, equipment, and approvals views with independent request generations and complete runtime states.",
+      "id": "T-501",
+      "title": "Establish trusted candidate and API boundary",
+      "component": "Candidate identity, host bootstrap, static configuration, contracts",
+      "objective": "Define the browser-only integration boundary and recovery evidence without confusing supplied documentation, local fixtures, and deployed behavior.",
       "dependsOn": [],
       "requirements": [
-        "Expose three stable Hebrew-first dashboards with semantic selection, arrow-key behavior, visible focus, headings, and 44px targets.",
-        "Keep loading, empty, error, stale, ready, and cached data isolated per dashboard; abort or ignore stale generations.",
-        "Show host-waiting, no-context, loading, empty, recoverable error, terminal authorization, stale, and ready states without speculative hidden-dashboard calls.",
-        "Fit 320x844, 390x844, and 1440x900 in RTL and LTR without page-level horizontal scrolling.",
-        "Coalesce identical pending dashboard/range/authorization/report-set work; hidden, no-context, timeout, fallback, rejected, and denied generations issue zero authenticated requests or privileged commands; perform zero automatic retries."
+        "Use only a new controller-published candidate when available; never treat PR #11 or its old commit as current identity.",
+        "Package and instantiate the real SimplyVibeClient/GuestBridge with static https://milgam.ylm.co.il and reject runtime origin/source/session substitution.",
+        "Keep event/equipment POST Search bodies exactly {} and native permit GET /api/EventStatistics/permitsDashboard separate from obsolete CurrentPermits Search.",
+        "Carry prior SDK bootstrap, fail-closed contract, stale assertion, browser-matrix, performance, and preview-identity findings; remain browser-only.",
+        "Trace `uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1` and `simplyvibe-preview-authorization-revocation-generic-waiting-state-v1` to the real event/401/403 observable trigger; silent GuestBridge detach remains a denied-command/re-entry scenario only."
       ],
       "acceptanceCriteria": [
-        "Keyboard and pointer users can select every dashboard and identify the active panel with predictable focus.",
-        "Late results never replace another dashboard or newer generation, and hidden panels cause no unauthorized effects.",
-        "Every required state is visible, localized, and recoverable where safe.",
-        "Repeated identical pending selection or refresh adds zero requests; a user retry creates one new safe-read generation only when recovery is allowed."
+        "Plan/evidence identifies all seven frozen action IDs in exact order and distinguishes superseded history.",
+        "No server, database, SQL, new endpoint, real tenant traffic, fake adapter/readiness, injected command executor, deployment, merge, lifecycle call, or action completion is introduced.",
+        "Wrong origin/source/context/session, missing contract, malformed payload, stale generation, and synthetic preview identity fail closed.",
+        "Future preview review requires exact URL, candidate/head, explicit binding, runtime/asset stamp, timestamp, and task-bound evidence; absent identity blocks final release only.",
+        "For a current-generation `SimplyVibe.AuthorizationRevoked` event or authenticated in-flight 401/403, the lifecycle emits one invalidation transition to T-504's terminal state; stale-generation signals cannot emit a second transition or any API/command/render effect."
       ],
       "validationScenarios": [
-        "Rapidly alternate all dashboards while resolving held requests out of order.",
-        "Exercise every state, both directions, and all required viewports.",
-        "Hold requests while repeating identical selection/refresh and assert single-flight accounting and zero hidden-context effects."
+        "Probe real SDK bootstrap through the intercepted host harness and record handshake, ready, rotation, disposal, and trusted-origin behavior.",
+        "Attempt hostile runtime origin/source/context and confirm no API request, disclosure, or host command.",
+        "Before preview assertions, compare controller-supplied candidate identity and runtime stamp.",
+        "Delay an authenticated request, fulfill it with 401 and separately 403, and deliver the documented AuthorizationRevoked event; record the trigger, generation, zero late effects, and transition to the distinct terminal state before re-entry."
       ]
     },
     {
-      "id": "T-402",
-      "title": "Define and present the management dashboard",
-      "component": "Management metrics, charts, and report contracts",
-      "objective": "Present the requested call-management KPIs and distributions from confirmed, reconcilable reports.",
-      "dependsOn": ["T-401"],
+      "id": "T-502",
+      "title": "Render validated equipment facts and breakdowns",
+      "component": "Equipment adapter, names, graphs, tables, bounded rendering",
+      "objective": "Show complete equipment facts and validated names without exposing identifiers or inventing treatment classifications.",
+      "dependsOn": ["T-501"],
       "requirements": [
-        "Show total calls, open calls, SLA compliance, average closure time, scope distribution, full division volume, monthly scope trend, and maintenance SLA by category excluding alerts and deliveries.",
-        "Confirm open-status, SLA, closure, scope, maintenance/exclusion/category, period, and snapshot-versus-range definitions before implementation.",
-        "Confirm fixed browser-callable endpoints with exact request, grain, fields, types, nullability, scoping, completeness, and reconciliation contracts.",
-        "Use accessible text/table equivalents and deterministic paging or disclosure without silent truncation.",
-        "Enforce hard maxima of 8 requests/generation, peak concurrency 4, 8 pages and 10000 rows/report, 5 MiB decoded aggregate payload, 500 divisions/categories, and 120 months; register exact N-management at contract approval."
+        "Use validated EquipmentTypeName or approved dictionary; unknown values use a localized unknown label and never expose raw EquipmentTypeId.",
+        "Deduplicate by EquipmentId after valid envelope handling and preserve active/inactive, null/date, duplicate/conflict, population, and total semantics.",
+        "Explain metric meaning, population grain, activity, dates, and timezone in visible and accessible text; distinguish zero, null, unavailable, and incomplete.",
+        "Make graph/table/text representations atomic and ordered; keep hidden panels inert and protect generations and hostile labels; do not invent classifications."
       ],
       "acceptanceCriteria": [
-        "Every value states period and unit, uses confirmed definitions, and distinguishes null/unavailable from zero.",
-        "Compatible totals reconcile before atomic display; invalid or incomplete data yields a bounded dataset error.",
-        "All divisions/categories are reachable in stable order and color is not the sole information carrier.",
-        "Initial load, refresh, and fresh re-entry each issue exactly registered N-management requests unless coalesced; a ceiling excess fails atomically without truncation."
+        "Named fixtures render validated names; unnamed fixtures render only localized unknown; conflicting/incomplete data becomes truthful recoverable state.",
+        "Every graph has title, units, population/date/timezone context, accessible equivalent, and honest empty/unavailable handling.",
+        "RTL/LTR, keyboard/focus, 44px targets, zoom/wrapping, CSP, and zero overflow pass at 320x844, 390x844, and 1440x900.",
+        "High-volume rendering is bounded to 2,000 live DOM nodes and explicit 10,000-row limit errors without truncated totals."
       ],
       "validationScenarios": [
-        "Test zero, null, boundary SLA, mixed scope, exclusions, duplicates, incomplete pages, and reconciliation mismatch.",
-        "Test long series at all hard maxima with keyboard paging, zero API calls on page changes, and exact request/concurrency/byte accounting."
+        "Exercise named/unnamed, duplicate/conflict, invalid/incomplete, active/inactive, null/date, hostile-label, zero, and high-volume fixtures.",
+        "Reconcile chart/table/text output and verify no raw EquipmentTypeId or fabricated treatment count.",
+        "Measure request bytes, concurrency, render time, DOM nodes, and long tasks against registered budgets."
       ]
     },
     {
-      "id": "T-403",
-      "title": "Define and present the equipment dashboard",
-      "component": "Equipment KPIs, classifications, trends, and report contracts",
-      "objective": "Present equipment population and treatment status by overall state, type, division, and month using approved definitions.",
-      "dependsOn": ["T-401"],
+      "id": "T-503",
+      "title": "Reconstruct native permit coverage",
+      "component": "Native permit adapter, counting policy, navigation contract",
+      "objective": "Derive truthful current-scope permit coverage from the documented native response and preserve exact navigation semantics.",
+      "dependsOn": ["T-501"],
       "requirements": [
-        "Show total equipment, overdue treatments, due within 30 days, future-planned treatments, status distribution, status by type, quantity/status by parent division, and planned treatments by month.",
-        "Confirm population, identifier, active rule, treatment dates/timezone, precedence, boundaries, future-planned meaning, type, division, horizon, and count grain.",
-        "Confirm browser-callable reports for all requested views; never infer absent fields from the current total-only snapshot.",
-        "Classify each approved denominator exactly once unless overlapping metrics are explicitly approved.",
-        "Enforce hard maxima of 6 requests/generation, peak concurrency 4, 10 pages and 20000 rows/report, 8 MiB decoded aggregate payload, 500 types, 500 divisions, and 120 months; register exact N-equipment."
+        "Require EvaluationDate, Totals.Required, coverage InEffect/Uncovered, and issues ApproachingExpiration/Expired/VeryLate/Missing with strict validation.",
+        "Apply all-permits-v2-current-scope-reconstruction: InEffect includes approaching, overdue is Expired plus VeryLate, Missing remains separate, and buckets reconcile to Required.",
+        "Permit omitted Value only for structurally valid keyed zero; missing/malformed series, denominator, date, duplicate keys, and contradictions are unavailable/error, never fabricated zero.",
+        "Use synthetic fixtures only; after SDK readiness each authorized indicator emits exactly Navigate { Url: \"#/Permits/Dashboard\" }, guarded by generation and authorization."
       ],
       "acceptanceCriteria": [
-        "Status buckets follow approved precedence and reconcile, including missing date and inactive cases.",
-        "Type, division, and month totals use explicit unknown labels and do not fabricate values.",
-        "Large series remain bounded, keyboard accessible, and complete through paging/disclosure.",
-        "Each load/refresh/re-entry issues exactly N-equipment requests unless coalesced and any maximum excess fails the dataset atomically."
+        "Valid fixtures display required, evaluation date, covered, uncovered, approaching, expired, very-late, missing, and overdue values with reconciliation.",
+        "Zero-key, zero-denominator, malformed, missing, 401/403, stale, revoked, and re-entry fixtures render honest states and never partial/fabricated coverage.",
+        "Obsolete permit expectations are reconciled only in authorized UAT files; shared tests/permit-fixture.mjs remains read-only.",
+        "Held commands released after silent detach cause zero navigation; a real authorization event or in-flight 401/403 produces terminal revoked behavior."
       ],
       "validationScenarios": [
-        "Exercise yesterday, today, day 30, day 31, rollover, missing date, and inactive equipment.",
-        "Exercise duplicate identifiers, unknown types/divisions, zero denominators, incomplete pages, mismatches, and every hard maximum with request/byte/concurrency accounting."
+        "Run all-valid, all-missing, approaching, expired, very-late, mixed, zero, duplicate, malformed, 401/403, revoke, stale, and re-entry synthetic cases.",
+        "Inspect command logs for one native navigation per authorized activation and zero old-generation effects after revocation.",
+        "Keep native documentation distinct from deployed tenant verification."
       ]
     },
     {
-      "id": "T-404",
-      "title": "Define and present the approvals dashboard",
-      "component": "Approval KPIs, status/type coverage, and report contracts",
-      "objective": "Present branch approval completion, gaps, status, and per-type coverage from explicit requirements and denominators.",
-      "dependsOn": ["T-401"],
+      "id": "T-504",
+      "title": "Integrate lifecycle states accessibility and truthful footer",
+      "component": "State machine, lifecycle, responsive UI, release footer",
+      "objective": "Make every lifecycle and data state safe, accessible, responsive, and truthful under observable authorization changes.",
+      "dependsOn": ["T-501", "T-502", "T-503"],
       "requirements": [
-        "Show total branches, branches with approval, completion, missing-or-expired gaps, status distribution, coverage by type, and status composition by type.",
-        "Confirm branch denominator, required matrix, deduplication, precedence, permanent validity, expiry boundaries, and percentage denominators.",
-        "Confirm browser-callable branch/type reports; never derive these views from current global permit counts.",
-        "If retained, invoke exactly Navigate with Url #/Permits/Dashboard after activation through the verified bridge only.",
-        "Enforce hard maxima of 6 requests/generation, peak concurrency 4, 10 pages and 20000 rows/report, 8 MiB decoded aggregate payload, 20000 branches, 500 types, and 100000 requirement cells; register exact N-approvals and single-flight Navigate."
+        "Model waiting, no-context, loading, ready, empty, stale, recoverable error, and terminal revoked states with isolated loading/error state and generation guards.",
+        "On real AuthorizationRevoked or in-flight 401/403, clear sensitive data, cancel/ignore reads, disable commands, remove connected/loading labels, and synchronously render a distinct terminal authorization/revoked card/status; silent detach is tested only for denied commands/re-entry.",
+        "Ensure re-entry disposes/rotates old session and fetches fresh data; no calls before trusted context or after revocation.",
+        "Render exactly one footer in every state with Version, Last update, Release date; preview is Preview/Not released and malformed metadata is Unavailable.",
+        "Use non-empty application/json Items envelopes for category and closure routes plus empty, malformed, schema-invalid, HTTP-error, and aborted fixtures; test roots remain authorized.",
+        "For `qc-preview-error-retry-touch-target-60x21-v1`, preserve the visible retry design but make the actionable retry target at least 44×44 CSS px (including keyboard focus area) in every recoverable-error cell; do not solve the defect by hiding, clipping, or replacing the control with an unlabelled wrapper.",
+        "Use packaged release-footer reference/assets at site/index.html:62-73, site/assets/release-footer.js:6-40, and site/assets/release-footer.css:1-21; footer remains present in loading, no-context, error, revoked, and ready states.",
+        "For current fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1`, update the implementation-owned obsolete assertion at `site/tests/current-snapshot.test.js:112-126` from stale to terminal revoked with data and `lastGoodData` cleared; preserve retry-blocking and recoverable-500 retention checks. This site-owned correction belongs to implementation, not QC/UAT."
       ],
       "acceptanceCriteria": [
-        "Counts and percentages reconcile to explicit denominators, including zero-denominator and missing-requirement cases.",
-        "Expired, expiring, permanent, valid, and missing follow approved precedence and boundaries.",
-        "Navigation issues no command before readiness and no late or revoked effect.",
-        "Each load/refresh/re-entry issues exactly N-approvals requests unless coalesced, each activation emits at most one command, and ceiling excess fails atomically."
+        "Real intercepted harness observes handshake, readiness, rotation, disposal, expiry/revocation, denied held-command behavior, re-entry, and exact Navigate without fakes.",
+        "After a current-generation AuthorizationRevoked event or delayed authenticated 401/403, the visible state is terminal revoked/authorization—not connecting, host-waiting, generic loading, or connected; sensitive stale values are cleared, commands are disabled, no retry is offered before re-entry, and re-entry alone creates a fresh generation and restores loading/ready.",
+        "All required states and RTL/LTR at 320x844, 390x844, and 1440x900 have one truthful footer, no horizontal overflow, headings/labels, focus, 44px targets, bidi-safe text, and chart alternatives; ordinary vertical document flow remains allowed.",
+        "Every recoverable-error retry control measures at least 44×44 CSS px in all six recoverable-error cells, remains visibly recognizable, keyboard-focusable, and operable by touch without changing the surrounding visual hierarchy.",
+        "Ready analytical cells have non-empty parseable application/json, Items, integer TotalCount, zero invalid-response/console/aborted errors, and no false error; negative fixtures never become ready.",
+        "The 18-cell matrix is ready/recoverable-error/no-context x RTL/LTR x three viewports; no-context makes zero API calls and every cell records accessibility, visual, console, network, footer, and performance evidence.",
+        "Measured limits pass: <=8 simultaneous requests, endpoint single-flight, <=10 MiB/10,000 rows per endpoint, <=2,000 live DOM nodes, <=2,000 ms post-final-response render, and no task >250 ms.",
+        "The site-owned terminal assertion at `site/tests/current-snapshot.test.js:112-126` expects revoked and verifies data/`lastGoodData` are cleared without deleting retry-blocking or recoverable-500 retention coverage; no QC/UAT task owns this failure."
       ],
       "validationScenarios": [
-        "Exercise no requirements, no approvals, duplicates, permanent approvals, today/day 30/day 31, and mixed types.",
-        "Hold Navigate, revoke, release, and verify zero effect until fresh re-entry; exercise every approval maximum and exact request/command accounting."
+        "Delay requests and test an observable AuthorizationRevoked event plus actual in-flight 401 and 403 before re-entry; capture the visible terminal state before re-entry, verify no connected/loading copy, no stale sensitive data, no old-generation calls/effects, and fresh data only after re-entry; separately hold/release a command after silent detach and assert no navigation.",
+        "Traverse every tab through loading, ready, empty, stale, error, no-context, revoked, refresh, re-entry, and hidden-panel cases in both directions.",
+        "Measure retry bounding boxes and focus rings in each of the six recoverable-error matrix cells; inspect intercepted method/path/body/content-type/body bytes, disclosure, concurrency, footer side effects, and teardown."
       ]
     },
     {
-      "id": "T-405",
-      "title": "Enforce validated lifecycle, disclosure, and performance budgets",
-      "component": "API client, mapping, request generations, errors, and rendering",
-      "objective": "Load confirmed reports securely and atomically while keeping recovery, disclosure, concurrency, and rendering bounded.",
-      "dependsOn": ["T-402", "T-403", "T-404"],
+      "id": "T-505",
+      "title": "Define complete local gates and exact-preview handoff",
+      "component": "Inventory, QC/UAT evidence, browser matrix, preview gate",
+      "objective": "Specify traceable local verification and later exact-candidate review without claiming execution or release.",
+      "dependsOn": ["T-502", "T-503", "T-504"],
       "requirements": [
-        "Call fixed entity endpoints through the host-token client and validate complete envelopes, safe values, dates, labels, uniqueness, categories, and reconciliation before commit.",
-        "Load active-dashboard reports concurrently, abort superseded work, ignore late generations, and preserve other dashboard state.",
-        "Expose bounded localized error guidance without response bodies, API addresses, tokens, or arbitrary exceptions.",
-        "Treat 401/403/revocation as terminal for the generation, retain safe stale facts, block effects, and recover only after distinct verified re-entry.",
-        "At each registered hard maximum target warmed mapping under 100ms, render under 50ms, no app task at or above 50ms, and at most 600 dashboard descendants.",
-        "Accept context/protocol/replies only from window.parent, the independently established approved HTTPS host origin, and the same live SDK client/session/source/origin; normalize ApiAddress to the host-mapped approved HTTPS API origin.",
-        "Render all API-controlled labels and diagnostics as inert text with no injected node, handler, CSS, executable request, or navigation.",
-        "Issue zero automatic retries, peak at four requests, issue zero calls for local paging, and record exact ten-activation initiated/aborted/completed/committed accounting against registered N values."
+        "Rediscover all test/spec extensions before execution and reconcile actual app-root/site-root files; never invent site/tests/qc or site/tests/uat.",
+        "Run site package, app-root QC, app-root UAT, and controller harness commands from actual roots; probe global Playwright, use one worker/bounded timeouts/local interception/finally teardown, and record truthful results.",
+        "Keep QC changes in tests/qc, UAT changes in tests/uat, shared tests/permit-fixture.mjs read-only; retain contract, name, permit, lifecycle, footer, accessibility, disclosure, performance, and navigation coverage.",
+        "Bind future preview evidence to exact URL, candidate/head, runtime/asset stamp, capture timestamp, and task IDs; no preview/production claim is made in planning.",
+        "Carry the cycle-3 fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1` with exact evidence `site/tests/current-snapshot.test.js:112-126`, `/workspace/.simplyvibe/input/remediation-cycle-3.json`, and reproduction `cd /workspace/src/apps/milgam-dashboard/site && npm test`; site-owned assertion repair is implementation-owned and must not be handed to QC/UAT.",
+        "Carry all four cycle-2 fingerprints with their provenance roles and exact-preview evidence paths; deferred exact-preview checks do not waive locally reproducible terminal-state or retry-geometry defects."
       ],
       "acceptanceCriteria": [
-        "Invalid, incomplete, unreconciled, or stale-generation data never partially commits.",
-        "Terminal authorization causes zero further old-generation API or host effects; ordinary errors remain safely retryable.",
-        "Measured bytes, rows, pages, cardinalities, request totals, concurrency, timings, long tasks, and descendants satisfy registered budgets.",
-        "Wrong source/origin/API destination/session, late reply, malformed context, direct access, fallback, and rejected states cause zero authenticated fetches and privileged commands.",
-        "Hostile HTML, SVG, script, style, URL, and event-handler labels remain literal inert text and cause zero executable effects."
+        "Inventory exactly matches executed files and four commands, recording cwd, command, result, skips, failures, and ownership; no skipped/failed check passes.",
+        "Full 18-cell app-page matrix and host harness use real packaged SDK, trusted intercepted origin, synthetic APIs, and required accessibility/visual/console/network/footer/performance artifacts; the six recoverable-error cells include computed retry width/height evidence at or above 44×44 CSS px.",
+        "The revocation records include the exact trigger (AuthorizationRevoked, 401, or 403), pre/post state, generation, visible terminal text/state, footer presence, disabled controls, late-callback result, and re-entry result; silent detach records only denied held-command and re-entry behavior.",
+        "Missing contracts, ownership violations, budget excess, unexplained bind failure, or absent exact preview identity block the relevant gate.",
+        "The inventory and reports identify the cycle-3 site assertion as implementation-owned; QC/UAT retain only independent browser proof of actual revocation, retry behavior, and fresh re-entry.",
+        "Planning readiness is reported separately from production release readiness; release remains blocked until exact preview review and controller approval."
       ],
       "validationScenarios": [
-        "Burst refresh and dashboard selection while pending; reconcile initiated, aborted, completed, and committed totals.",
-        "Test each safe error class, disclosure probes, hard-maximum fixtures, long and hostile labels, duplicates, and malformed boundaries.",
-        "Run a deterministic ten-activation sequence: every initiated request ends once as aborted or completed, only latest live generations commit, coalesced activations add zero calls, and totals equal registered N values."
-      ]
-    },
-    {
-      "id": "T-406",
-      "title": "Preserve the truthful all-state release footer",
-      "component": "Shared shell and packaged release assets",
-      "objective": "Keep one responsive footer with Version, Last update, and Release date using only controller-stamped metadata.",
-      "dependsOn": [],
-      "requirements": [
-        "Keep exactly one packaged semantic footer outside state content and load unchanged JS/CSS from same-origin paths.",
-        "Show localized unavailable values for absent/malformed metadata and explicit Preview plus Not released for previews.",
-        "Reserve Git version, latest site-source commit time, and frozen publication time for controller stamping; never substitute runtime times.",
-        "Keep it in flow, bidi-isolated, visible and unclipped at all required RTL/LTR viewports with no network/auth call."
-      ],
-      "acceptanceCriteria": [
-        "The same footer remains visible through every state/dashboard with all labels and honest values.",
-        "Unavailable, malformed, preview, and production synthetic variants localize without invention.",
-        "Footer bounds stay in viewport, text wraps, and it differs from data refresh timestamps."
-      ],
-      "validationScenarios": [
-        "Exercise every state/dashboard, language changes, metadata variants, zoom, and viewports.",
-        "Instrument network and host-command paths; assert zero footer effects."
-      ]
-    },
-    {
-      "id": "T-407",
-      "title": "Verify the complete candidate through the intercepted real host bridge",
-      "component": "Automated suites, browser acceptance, and release gate",
-      "objective": "Prove the exact candidate with complete inventory-aware suites and real-SDK fixture behavior without claiming tenant or release authority.",
-      "dependsOn": ["T-401", "T-405", "T-406"],
-      "requirements": [
-        "Rediscover all test/spec JS, MJS, and CJS files; current inventory is 12 site JS, 5 QC, 4 UAT, and 1 harness test, including cycle-2 QC/UAT remediation files.",
-        "Run cd site && npm test; node --test tests/qc/*.test.js tests/qc/*.test.mjs; node --test tests/uat/*.test.mjs; and node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs, preserving all evidence.",
-        "Cover formulas, boundaries, reconciliation, dashboard isolation, errors/re-entry, accessibility, responsiveness, disclosure, performance, footer states, and Navigate.",
-        "Use the actual packaged SDK at fully intercepted https://milgam.ylm.co.il/controller-host-fixture/ and abort real traffic; never inject a fake adapter/readiness promise.",
-        "Require fresh controller reviews and authorization; synthetic permissions and prior approvals are not tenant/release evidence.",
-        "Verify declared and locked xstate 4.38.3 before testing; if resolution regresses, restore it only from the existing package/lock contract, and never replace its test with a fake adapter or omit the file.",
-        "Add negative coverage for parent/source/origin/API destination and SDK reply session binding, zero effects in direct/fallback/rejected states, hostile inert labels, all hard maxima, and deterministic ten-activation accounting."
-      ],
-      "acceptanceCriteria": [
-        "Evidence lists complete inventory and exact commands; any failure or omitted extension blocks readiness.",
-        "Required RTL/LTR viewports pass functional, keyboard, focus, overflow, CSP, no-page-error, performance, lifecycle, Navigate, and footer checks.",
-        "No critical high-confidence issue or required workflow failure remains; release stays controller-owned.",
-        "The complete site suite passes with declared xstate 4.38.3; cycle-3 planner evidence is 72/72 site from the exact bounded command, while accepted earlier current-batch evidence records 49/49 QC, 33/33 UAT, and 2/2 harness without claiming fresh cycle-3 execution.",
-        "Every trust-boundary negative assertion and numeric budget passes; any skip, failure, omitted extension, wrong candidate, or budget excess blocks readiness."
-      ],
-      "validationScenarios": [
-        "Reconcile discovered file counts against executed tests and reject partial-glob pass claims.",
-        "Run intercepted readiness, held effects, revocation, API 401, stale display, fresh re-entry, source/origin/session rejection, hostile labels, and hard maxima with external traffic blocked.",
-        "Run the exact complete suite commands with xstate 4.38.3 and preserve command, environment, totals, skips, and failures; a recurrence of module-resolution failure blocks readiness."
+        "Inventory and run all four commands only after implementation, recording exact outputs without real tenant traffic.",
+        "Run equipment, native permit, response-body negative, stale/error/re-entry, observable revocation, silent-detach held command, high-volume, footer, accessibility, and disclosure cases.",
+        "At preview review reject unbound/stale/mismatched identity and bind evidence to the exact candidate; never use PR #11 or synthetic identity."
       ]
     }
   ]

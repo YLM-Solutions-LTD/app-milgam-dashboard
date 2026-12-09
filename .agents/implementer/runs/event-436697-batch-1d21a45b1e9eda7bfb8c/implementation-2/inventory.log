@@ -1,0 +1,52 @@
+--- inventory
+/workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs
+/workspace/src/apps/milgam-dashboard/site/tests/api-client.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/current-snapshot.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/dashboard-data.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/dashboard-machine.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/data-mappers.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/date-range.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/host-bootstrap.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/host-context.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/host-services.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/pagination.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/release-footer.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/three-dashboard-shell.test.js
+/workspace/src/apps/milgam-dashboard/site/tests/ui-contract.test.js
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-analytics-negative.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-revocation.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/current-batch-qc.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/operator-reentry-race.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/range-footer-qc.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/remediation-cycle-2.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/sdk-bridge-qc.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js
+/workspace/src/apps/milgam-dashboard/tests/qc/three-dashboard-qc.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/batch-traceability.uat.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/current-snapshot.uat.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/native-permits-workflows.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/range-footer.uat.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/remediation-cycle-2.uat.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/three-dashboard.uat.test.mjs
+/workspace/src/apps/milgam-dashboard/tests/uat/verified-host-bridge.uat.test.mjs
+--- package scripts
+{
+  "test": "node --test tests/*.test.js"
+}
+--- override scan
+/workspace/.simplyvibe/input/controller-host-harness/README.md:5:The worker image packages Playwright globally, outside app-local `node_modules`, and Chromium under `/ms-playwright`. A failed `require('playwright')` from the app directory does not establish that browser testing is unavailable. Check `command -v playwright`, `playwright --version`, and `npm root -g` first. In the packaged worker, CommonJS can load:
+/workspace/.simplyvibe/input/controller-host-harness/README.md:8:const { chromium } = require('/usr/local/lib/node_modules/@playwright/test/node_modules/playwright');
+/workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs:9:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");
+/workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs:12:const RUN = process.env.UAT_RUN_DIR || await mkdtemp(join(tmpdir(), "milgam-uat-"));
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-analytics-negative.test.mjs:9:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-analytics-negative.test.mjs:15:const ARTIFACT_DIR = process.env.SIMPLYVIBE_QC_ARTIFACT_DIR || await fs.mkdtemp(join(tmpdir(), "milgam-qc-analytics-"));
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs:10:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs:14:const RUN = process.env.SIMPLYVIBE_QC_ARTIFACT_DIR || await fs.mkdtemp(join(tmpdir(), "milgam-qc-"));
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-revocation.test.mjs:9:const { chromium } = require("/usr/local/lib/node_modules/@playwright/test/node_modules/playwright");
+/workspace/src/apps/milgam-dashboard/tests/qc/app-page-revocation.test.mjs:15:const ARTIFACT_DIR = process.env.SIMPLYVIBE_QC_ARTIFACT_DIR || await fs.mkdtemp(join(tmpdir(), "milgam-qc-revocation-"));
+--- playwright probe
+/usr/local/bin/playwright
+Version 1.55.0
+/usr/local/lib/node_modules

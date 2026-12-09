@@ -10,6 +10,10 @@ export const ALLOWED_HOST_ORIGINS = Object.freeze([
   "https://localhost:5721"
 ]);
 
+export const TRUSTED_HOST_ORIGIN = "https://milgam.ylm.co.il";
+export const NATIVE_PERMITS_ROUTE = "#/Permits/Dashboard";
+export const NATIVE_PERMITS_ENDPOINT = "/api/EventStatistics/permitsDashboard";
+
 export const ALLOWED_API_ORIGINS_BY_HOST = Object.freeze({
   "https://mnt.ylm.co.il": Object.freeze(["https://mntapi.ylm.co.il", "https://api.ylm.co.il"]),
   "https://simplylog.ylm.co.il": Object.freeze(["https://api.ylm.co.il"]),
@@ -27,7 +31,6 @@ export const DATASETS = Object.freeze({
   category: "MilgamDashboardByCategory",
   closure: "MilgamDashboardClosureByCategory"
   ,currentEvents: "MilgamDashboardCurrentEvents"
-  ,currentPermits: "MilgamDashboardCurrentPermits"
   ,currentEquipment: "MilgamDashboardCurrentEquipment"
 });
 
@@ -38,11 +41,10 @@ export const ENDPOINTS = Object.freeze({
   category: "/api/Entity/MilgamDashboardByCategory/Search",
   closure: "/api/Entity/MilgamDashboardClosureByCategory/Search"
   ,currentEvents: "/api/Entity/MilgamDashboardCurrentEvents/Search"
-  ,currentPermits: "/api/EventStatistics/permitsDashboard"
   ,currentEquipment: "/api/Entity/MilgamDashboardCurrentEquipment/Search"
 });
 
-export const CURRENT_DATASET_KEYS = Object.freeze(["currentEvents", "currentPermits", "currentEquipment"]);
+export const CURRENT_DATASET_KEYS = Object.freeze(["currentEvents", "currentEquipment"]);
 
 export const SCOPE_KEYS = Object.freeze(["headquarters", "branches"]);
 

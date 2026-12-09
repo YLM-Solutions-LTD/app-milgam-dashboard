@@ -205,7 +205,7 @@ h1 {
 .permit-metric strong { margin-block: .2rem; color: var(--primary); font-size: 1.35rem; }
 .permit-metric small, .snapshot-date { color: var(--muted); }
 .equipment-total strong { color: var(--primary); font-size: 2rem; }
-.link-button { border: 0; background: transparent; color: var(--primary-dark); text-decoration: underline; cursor: pointer; font: inherit; font-weight: bold; }
+.link-button { min-inline-size: 44px; min-block-size: 44px; padding: .55rem .75rem; border: 0; background: transparent; color: var(--primary-dark); text-decoration: underline; cursor: pointer; font: inherit; font-weight: bold; }
 
 .controls-card {
   display: flex;

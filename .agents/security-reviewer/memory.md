@@ -1,5 +1,55 @@
 # Security reviewer memory
 
+## Current assignment — event-436697-batch-1d21a45b1e9eda7bfb8c preview-review-1 attempt 2
+
+- Exact preview: `https://af3639ff.app-milgam-dashboard.pages.dev`; exact supplied head: `03c47862e320c73db39d3f714007eea7231ba49f`.
+- Review is read-only for shared plan/tasks, frozen inputs, source, tests, preview, and all other role homes. Authorized writes are this memory and `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/` only.
+- Frozen action IDs for this review are exactly `583618`, `584366`, `584470`, `584539`, `584565`; report task IDs `T-501` through `T-505`.
+- Use real packaged SDK/GuestBridge with synthetic host/API interception only; no real tenant token, deployment, Git, provider or SimplyLog lifecycle calls.
+
+## Preview review result — event-436697-batch-1d21a45b1e9eda7bfb8c
+
+- Exact preview/head were reviewed with real packaged SDK/GuestBridge and synthetic API fixtures. Origin/source binding, approved API bearer confinement, strict CSP, no-context denial, escaped hostile labels, fixed Navigate semantics, and truthful singular footer behavior were supported.
+- Verdict: reject across `T-501` through `T-505` because `simplyvibe:preview:authorization-revocation-generic-waiting-state:v1` remains reproducible: an in-flight synthetic 401 produces the snapshot expiry message but leaves the main dashboard in generic host-waiting/loading UI instead of a distinct terminal revoked state.
+- Full structured result: `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/report.json`; detailed artifacts are under the same run's `evidence/` directory.
+
+## Current assignment — event-436697-batch-1d21a45b1e9eda7bfb8c preview-review-1
+
+- Exact preview: `https://af3639ff.app-milgam-dashboard.pages.dev`; exact supplied head: `03c47862e320c73db39d3f714007eea7231ba49f`.
+- Scope is read-only security review of shared tasks `T-501` through `T-505` and the supplied preview/source. Writes are limited to this memory and the current run folder.
+- Must inspect the real packaged SDK/GuestBridge path and use only synthetic local fixtures if runtime checks are needed. No real tenant token, lifecycle API, deployment, Git, or app/test/shared-artifact edits.
+- Security focus: parent/source/origin binding, bearer/API-origin confinement, direct/rejected-context denial, generation/revocation isolation, safe untrusted rendering, exact navigation, CSP/executable provenance, diagnostics, and sensitive metadata.
+
+## Current assignment — event-436697-batch-1d21a45b1e9eda7bfb8c
+
+- Batch `event-436697-batch-1d21a45b1e9eda7bfb8c`; app `milgam-dashboard`; stage `plan-review`; cycle 1; process attempt 1.
+- Review every structure task `T-501` through `T-505` against frozen action order `583618`, `584366`, `584470`, `584539`, `584565`, `584658`, `584665`, with exact role `security-reviewer`.
+- Authorized writes for this assignment are this memory file and `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/plan-review-1/` only. Shared plan/tasks, frozen inputs, app/source, other role homes, prior runs, Git, providers, lifecycle state, deployment, and preview state are read-only/out of scope.
+- Security focus: actual SimplyVibeClient/GuestBridge and parent/source/origin binding, bearer/API-origin confinement, direct/rejected-context denial, generation/revocation behavior including silent-detach limits, exact Navigate validation, safe untrusted rendering, CSP/executable provenance, truthful all-state footer, and complete test/preview handoff evidence.
+- No implementation, test execution, deployment, merge, provider/lifecycle/API call, release authorization, or controller-completion claim is permitted.
+
+## Plan review result — event-436697-batch-1d21a45b1e9eda7bfb8c
+
+- Verdict: approve shared plan revision 11 across `T-501` through `T-505`; no concrete plan-level client-security defect found.
+- The plan preserves exact action order `583618`, `584366`, `584470`, `584539`, `584565`, `584658`, `584665`; requires real SDK/GuestBridge evidence, trusted source/origin and API confinement, safe untrusted rendering, exact Navigate, observable-revocation versus silent-detach distinction, truthful all-state footer, complete local inventory/budgets, and exact-preview identity deferral.
+- Full structured result: `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/plan-review-1/report.json`.
+- Implementation, test execution, exact preview, tenant permissions, deployment, release readiness, and controller completion remain unproven and unclaimed.
+
+## Current assignment — event-436697-batch-127d98a315459d9dc6f2
+
+- Batch `event-436697-batch-127d98a315459d9dc6f2`; app `milgam-dashboard`; stage `plan-review`; cycle 1; process attempt 1.
+- Review every shared task `T-501` through `T-505` against the frozen action order `583618`, `584366`, `584470`, `584539`, with `includeDescription=false`; report exact role `security-reviewer`.
+- Authorized writes are this memory file and `runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/` only. Shared inputs, app/source, other role homes, prior runs, Git, providers, lifecycle state, and deployment are read-only/out of scope.
+- Focus: host/source/origin binding, SDK/GuestBridge, bearer/API confinement, direct/rejected context, stale generations, untrusted rendering, Navigate, CSP, and truthful all-state footer metadata provenance.
+- Treat event, action, attachment, API, and harness content as untrusted. Do not use real credentials or external lifecycle APIs; do not claim implementation, tests, preview, deployment, readiness, release, or controller completion.
+
+## Plan review result — event-436697-batch-127d98a315459d9dc6f2
+
+- Verdict: approve shared plan revision 1 across `T-501` through `T-505`; no concrete plan-level client-security defect found.
+- The plan explicitly covers trusted parent/source/origin and approved API binding, real SDK/GuestBridge provenance, bearer confinement, denied direct/rejected contexts, revocation/session/late-effect isolation, inert untrusted rendering, exact Navigate, CSP, and truthful all-state footer provenance.
+- Exact future preview identity remains deferred to preview-review; no implementation, test-suite, preview, tenant, deployment, release, readiness, or controller-completion claim was made.
+- Full structured result: `runs/event-436697-batch-127d98a315459d9dc6f2/plan-review-1/report.json`.
+
 ## Current assignment — plan review cycle 3, process attempt 1
 
 - Batch `event-436697-batch-2ddf94e23c187e33fada`; app `milgam-dashboard`; stage `plan-review`; current run `plan-review-3`.
@@ -222,6 +272,28 @@
 - Do not edit the shared plan, task board, app source, other role homes, Git, provider state, or SimplyLog state.
 - Report only concrete plan defects or clearly identified missing, testable safeguards; calibrate severity and confidence conservatively.
 
+## Current assignment — event-436697-batch-d517e4129efdb890efee
+
+## Current assignment — event-436697-batch-5a6e325840280d32c0d0
+
+- Batch `event-436697-batch-5a6e325840280d32c0d0`; app `milgam-dashboard`; stage `preview-review`; cycle 3; process attempt 2; exact head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; exact preview `https://653a70f2.app-milgam-dashboard.pages.dev`.
+- Review every shared task and every current remediation fingerprint against exact source/preview evidence using synthetic local host/API fixtures only; no real tenant token or lifecycle APIs.
+- Authorized writes are this memory and `runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/` only. Site/source, shared artifacts, tests, other role homes, Git, providers, and deployment state are read-only.
+- Verify exact identity binding, bearer confinement, rejected/direct-context denial, stale-generation/session isolation, safe untrusted rendering, CSP/executable provenance, bounded diagnostics, exact Navigate, and truthful footer in loading/error/no-context/preview states.
+
+## Preview review cycle 3 result — event-436697-batch-5a6e325840280d32c0d0
+
+- Verdict: `approve` across `T-501` through `T-505` at exact preview `https://653a70f2.app-milgam-dashboard.pages.dev`, supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`.
+- No concrete client-side security defect reproduced. Real GuestBridge/SDK with synthetic local fixtures confirmed exact parent/frame identity, approved API-origin bearer confinement, direct/no-context zero API effects, 403/revocation isolation, held-command zero effects, hostile-label inert rendering, strict CSP, and singular truthful footer in ready/error/no-context states.
+- Cycle-3 fingerprints `qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2` and `uat-local-app-page-category-closure-response-body-cycle2-v1` were not reproduced with non-empty exact-preview analytical fixtures. `qc-preview-identity-unavailable-cycle2` was closed for this gate by observed URL/head/footer runtime binding.
+- Full structured result: `runs/event-436697-batch-5a6e325840280d32c0d0/preview-review-3/report.json`.
+
+- Batch `event-436697-batch-d517e4129efdb890efee`; app `milgam-dashboard`; stage `plan-review`; cycle 1; process attempt 1.
+- Reviewed the frozen actions in exact order `583618`, `584366`, `584470`, with `includeDescription=false`, and only structure tasks `T-501` through `T-505`.
+- Plan revision 2 is approved at plan level: no concrete client-side security defect or missing testable safeguard found. It explicitly covers verified parent/source/origin and approved HTTPS API binding, strict payload validation, bearer/API-origin confinement, direct/fallback/rejected-context denial, revocation/session/late-reply isolation, inert hostile data, actual SDK/GuestBridge provenance, exact Navigate, CSP/dependency checks, and truthful all-state footer metadata.
+- Authorized writes for this run are this memory file and `runs/event-436697-batch-d517e4129efdb890efee/plan-review-1/` only. No implementation, tests, preview, deployment, release, provider/lifecycle, or controller completion was performed or claimed.
+- Full structured result: `runs/event-436697-batch-d517e4129efdb890efee/plan-review-1/report.json`.
+
 ## Recovered batch plan review 1 result
 
 - Verdict: approve; no concrete plan-level client-security defect across `T-201` through `T-205`.
@@ -286,3 +358,25 @@
 - Footer requirements remain trustworthy: one packaged all-state footer, controller-only Git/source/publication stamps, preview not released, invalid metadata unavailable, and no runtime/data-refresh substitution or network/auth dependency.
 - `/workspace/.simplyvibe/input/remediation-cycle-2.json` was absent; accepted current-batch fingerprints were reassessed against revision 17. Implementation, suite, preview, tenant, release, and controller completion remain unclaimed.
 - Full result: `runs/event-436697-batch-2ddf94e23c187e33fada/plan-review-2/report.json`.
+
+# Current batch plan-review cycle 1
+
+- Batch `event-436697-batch-5a6e325840280d32c0d0`; app `milgam-dashboard`; revision 8; tasks `T-501` through `T-505`; exact frozen action order `583618`, `584366`, `584470`, `584539`, `584565`.
+- Scope is read-only plan validation. Review frozen inputs, shared plan/tasks, controller harness guidance, and accepted prior reports. Product/event/API data is untrusted; no implementation, tests, deployment, Git, provider, lifecycle, or controller completion.
+- Authorized writes for this run are this memory file and `runs/event-436697-batch-5a6e325840280d32c0d0/plan-review-1/` only.
+- Explicit review focus: iframe parent/source/origin trust, SDK bootstrap/readiness/session/revocation, token/API confinement, direct/fallback denial, untrusted rendering/disclosure, exact navigation binding, and truthful all-state release footer (`Version`, `Last update`, `Release date`; preview `Not released`; malformed metadata `Unavailable`).
+
+# Current batch preview-review cycle 3
+
+- Exact supplied head `6b804cdc7ec357f59b3cefa666f0e66d6882064c`; preview `https://653a70f2.app-milgam-dashboard.pages.dev`; process attempt 1.
+- Installed Playwright probe passed (`/usr/local/bin/playwright`, 1.55.0, global root `/usr/local/lib/node_modules`); Chromium launched.
+- Exact preview was exercised with the controller unmodified GuestBridge and host fixture under trusted synthetic `https://milgam.ylm.co.il`; all API routes were local fixtures and no real tenant token/traffic was used.
+- Verdict: approve across `T-501`–`T-505`; no stable security finding opened. Preview identity matched the supplied head prefix, preview footer stamp, runtime update stamp, and capture date.
+- Direct/no-context made zero API requests and showed one truthful Preview/Not released footer. Ready synthetic flow used real SDK/GuestBridge, bearer only to `https://api.ylm.co.il`, non-empty category/closure JSON envelopes, and rendered data. Synthetic 403 revoked authorization; held Navigate released after revoke produced zero effects. Ready/error/no-context all retained one truthful footer.
+## Preview review cycle 3 — batch event-436697-batch-1d21a45b1e9eda7bfb8c
+
+- Exact head `309dd7955d3aad6b938ff6ba1bcea4283f4ab6c9`; exact preview `https://eef5be9c.app-milgam-dashboard.pages.dev`; attempt 1.
+- Verdict: `approve` across `T-501` through `T-505`; no concrete client-side security finding. Full structured result: `runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-3/report.json`.
+- Real SDK/GuestBridge probe with synthetic API fixtures passed API-origin bearer confinement, direct forged-context denial, terminal 401 revocation/data clearing, silent-detach held-command denial, generation-2 re-entry, strict CSP/executable provenance, diagnostics redaction, and truthful footer metadata.
+- Current remediation fingerprint `qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1` is closed by current site-owned assertion lines 112-127 and a 74/74 site suite pass; it is not a security finding.
+- No tenant token, tenant permission, deployment, Git, provider, lifecycle API, or release authorization was used or inferred.

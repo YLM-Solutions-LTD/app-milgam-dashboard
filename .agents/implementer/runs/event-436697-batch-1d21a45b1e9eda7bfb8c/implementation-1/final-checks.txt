@@ -1,0 +1,40 @@
+--- changed source assertions
+/workspace/src/apps/milgam-dashboard/site/constants.js:8:  "https://milgam.ylm.co.il",
+/workspace/src/apps/milgam-dashboard/site/constants.js:13:export const TRUSTED_HOST_ORIGIN = "https://milgam.ylm.co.il";
+/workspace/src/apps/milgam-dashboard/site/constants.js:15:export const NATIVE_PERMITS_ENDPOINT = "/api/EventStatistics/permitsDashboard";
+/workspace/src/apps/milgam-dashboard/site/constants.js:20:  "https://milgam.ylm.co.il": Object.freeze(["https://api.ylm.co.il"]),
+/workspace/src/apps/milgam-dashboard/site/api-client.js:157:        body: "{}",
+/workspace/src/apps/milgam-dashboard/site/api-client.js:189:      if (signal?.aborted || error?.name === "AbortError") throw new DashboardRequestError({ kind: "aborted", dataset: "permitsDashboard" });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:190:      throw new DashboardRequestError({ kind: "network", dataset: "permitsDashboard" });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:195:    if (!response.ok) throw new DashboardRequestError({ kind: "http", dataset: "permitsDashboard", status: response.status, bodyBytes: rawBody.length });
+/workspace/src/apps/milgam-dashboard/site/api-client.js:196:    if (!parsed.ok) throw new DashboardRequestError({ kind: "invalid-response", dataset: "permitsDashboard", status: response.status, bodyBytes: rawBody.length });
+/workspace/src/apps/milgam-dashboard/site/app.js:147:  hostOrigin: TRUSTED_HOST_ORIGIN,
+--- evidence counts
+1033:# tests 74
+1035:# pass 74
+1036:# fail 0
+1038:# skipped 0
+13:# tests 2
+15:# pass 2
+16:# fail 0
+18:# skipped 0
+665:# tests 68
+667:# pass 68
+668:# fail 0
+670:# skipped 0
+525:# tests 49
+527:# pass 49
+528:# fail 0
+530:# skipped 0
+--- role writes
+artifact-overrides.txt
+evidence.md
+final-checks.txt
+harness.tap
+inventory.txt
+qc-baseline.tap
+qc.tap
+report.md
+site-baseline.tap
+site.tap
+uat.tap

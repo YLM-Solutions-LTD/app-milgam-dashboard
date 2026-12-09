@@ -1,0 +1,28 @@
+{
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "head": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c9",
+  "hostFixture": "https://milgam.ylm.co.il/controller-host-fixture/",
+  "runtime": {"playwright": "1.55.0", "chromium": "140.0.7339.16", "viewport": "390x844", "locale": "he-IL"},
+  "sdk": {"SimplyVibeClient": "function", "SimplyVibeHostAdapter": "undefined"},
+  "results": {
+    "ready": "pass; synthetic complete data rendered; bearer observations were limited to https://api.ylm.co.il; executable requests were preview/fixture same-origin only",
+    "401": "pass; current-generation HTTP 401 rendered terminal authorization-revoked state, cleared snapshot text, disabled retry, and emitted no marker/body disclosure",
+    "silentDetach": "pass; held Navigate command produced zero effects after controllerHarness.revoke()/releaseCommand()",
+    "reentry": "pass; controller harness generation rotated from 1 to 2 and fresh requests used the new synthetic generation",
+    "directAccess": "pass; forged same-page postMessage did not bootstrap and emitted zero API requests",
+    "footer": "pass; one footer in ready/error/revoked/direct probes; visible Version/Last update/Release date; preview and Not released metadata; no runtime release timestamp",
+    "diagnostics": "pass; synthetic private response markers were absent from captured console output",
+    "csp": "pass; response CSP was strict self script/style, approved API connect-src, approved frame-ancestors, object-src none, form-action none",
+    "sourceHashes": "pass; preview and workspace bytes matched for data-mappers.js, app.js, host-bootstrap.js, host-context.js, api-client.js, SimplyVibeClient, and release-footer.js; index differs only by Pages release stamping/query decoration"
+  },
+  "localSuite": {"command": "cd /workspace/src/apps/milgam-dashboard/site && npm test", "result": "pass: 74/74, 0 failed, 0 skipped"},
+  "skips": [
+    "No real tenant token or tenant permission test",
+    "No lifecycle/provider/deploy/Git operation",
+    "The snapshot-refresh 500 timing branch was not used as a verdict because that control was not actionable in one timing path; a separate dashboard-summary 500 preview probe still verified the same single footer metadata, and local tests cover recoverable 500 retention"
+  ],
+  "reconciledRemediation": {
+    "fingerprint": "qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1",
+    "status": "closed in current source/test evidence; site/tests/current-snapshot.test.js:112-127 now expects revoked, null data, null lastGoodData, terminalAuthorization=true, and retry call count 1; site suite passed"
+  }
+}

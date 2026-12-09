@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "remediation-planning",
+  "cycle": 2,
+  "role": "planner",
+  "verdict": "approve",
+  "planRevision": 9,
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md:1-82",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json:1-151",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/memory.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/runs/event-436697-batch-5a6e325840280d32c0d0/remediation-planning-2/initialization.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/runs/event-436697-batch-5a6e325840280d32c0d0/remediation-planning-2/approach.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/runs/event-436697-batch-5a6e325840280d32c0d0/remediation-planning-2/evidence/plan-validation.md",
+    "/workspace/.simplyvibe/input/remediation-cycle-2.json",
+    "/workspace/.simplyvibe/input/pending-actions.json",
+    "/workspace/.simplyvibe/input/event.json",
+    "/workspace/.simplyvibe/input/controller-host-harness/README.md"
+  ],
+  "findings": [
+    {"fingerprint":"uat-native-permit-fixture-legacy-contract-cycle1","role":"qc-tester","taskIds":["T-503","T-505"],"status":"planned_open_pending_uat_authoring"},
+    {"fingerprint":"uat-qc-command-path-mismatch-event436697-attempt2-v1","role":"uat-tester","taskIds":["T-501","T-505"],"status":"planned_open_pending_inventory_gate"},
+    {"fingerprint":"uat-local-browser-matrix-unavailable-event436697-attempt2-v1","role":"uat-tester","taskIds":["T-504","T-505"],"status":"planned_open_pending_app_page_matrix"},
+    {"fingerprint":"qc-app-rendered-browser-matrix-unavailable-local-v2","role":"qc-tester","taskIds":["T-504","T-505"],"status":"planned_open_pending_app_render_evidence"}
+  ],
+  "constraints": {
+    "sourceImplementation": false,
+    "testsExecuted": false,
+    "previewVerified": false,
+    "deployMergeReleaseOrLifecycleCalls": false,
+    "controllerCompletionClaimed": false
+  },
+  "summary": "Revision 9 is implementation-ready as a plan-only remediation update. All four current cycle-2 findings are concretely mapped to stable tasks with evidence and later obligations; open findings remain pending implementation/test-authoring or later verification. No fixes or preview verification are claimed."
+}

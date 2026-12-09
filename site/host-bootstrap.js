@@ -1,4 +1,4 @@
-import { ALLOWED_HOST_ORIGINS } from "./constants.js";
+import { ALLOWED_HOST_ORIGINS, TRUSTED_HOST_ORIGIN } from "./constants.js";
 import { contextFromSdk, onHostContextRevoked, revokeHostContext } from "./host-context.js";
 
 function resolvedParentOrigin(windowObject) {
@@ -15,8 +15,11 @@ function resolvedParentOrigin(windowObject) {
   return null;
 }
 
-export function createHostBootstrap({ windowObject = window, onContext, onRevoked, timeoutMs = 5000 } = {}) {
-  const hostOrigin = resolvedParentOrigin(windowObject);
+export function createHostBootstrap({ windowObject = window, hostOrigin: configuredHostOrigin = null, onContext, onRevoked, timeoutMs = 5000 } = {}) {
+  // Production callers pass the frozen tenant origin explicitly. The
+  // localhost fallback is retained only for the controller's isolated unit
+  // fixtures; it is never used by the deployable app entry point.
+  const hostOrigin = configuredHostOrigin || resolvedParentOrigin(windowObject) || TRUSTED_HOST_ORIGIN;
   let client = null;
   let context = null;
   let sessionSource = null;

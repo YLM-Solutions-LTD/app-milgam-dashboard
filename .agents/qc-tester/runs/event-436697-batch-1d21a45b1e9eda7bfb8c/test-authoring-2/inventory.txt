@@ -1,0 +1,48 @@
+# Fresh test inventory (absolute repository-root paths)
+
+site/tests: 13 *.test.js files
+tests/qc: 10 files (1 *.test.js, 9 *.test.mjs)
+tests/uat: 8 *.test.mjs files
+controller-host-harness: 1 host-fixture.test.mjs
+*.test.cjs: 0
+*.spec.js/*.spec.mjs/*.spec.cjs: 0
+
+Site files:
+- /workspace/src/apps/milgam-dashboard/site/tests/api-client.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/current-snapshot.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/dashboard-data.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/dashboard-machine.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/data-mappers.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/date-range.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/host-bootstrap.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/host-context.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/host-services.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/pagination.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/release-footer.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/three-dashboard-shell.test.js
+- /workspace/src/apps/milgam-dashboard/site/tests/ui-contract.test.js
+
+QC files:
+- /workspace/src/apps/milgam-dashboard/tests/qc/app-page-analytics-negative.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/app-page-revocation.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/current-batch-qc.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/operator-reentry-race.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/range-footer-qc.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/remediation-cycle-2.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/sdk-bridge-qc.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js
+- /workspace/src/apps/milgam-dashboard/tests/qc/three-dashboard-qc.test.mjs
+
+UAT files:
+- /workspace/src/apps/milgam-dashboard/tests/uat/app-page-browser.uat.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/batch-traceability.uat.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/current-snapshot.uat.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/native-permits-workflows.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/range-footer.uat.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/remediation-cycle-2.uat.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/three-dashboard.uat.test.mjs
+- /workspace/src/apps/milgam-dashboard/tests/uat/verified-host-bridge.uat.test.mjs
+
+Controller harness:
+- /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs

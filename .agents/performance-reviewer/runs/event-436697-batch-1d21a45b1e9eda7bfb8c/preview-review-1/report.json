@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 1,
+  "processAttempt": 2,
+  "role": "performance-reviewer",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "preview": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "head": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "findings": [],
+  "evidence": [
+    "evidence/attempt-2-evidence.md",
+    "evidence/preview-measurements.json",
+    "perf-probe.mjs",
+    "/workspace/.simplyvibe/input/previous-review-results/preview-review/3/stage.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json"
+  ],
+  "summary": "No measurable browser or API-efficiency defect was reproduced in the exact supplied preview. Accepted ready-state evidence records 8 initial API calls, max observed concurrency below the <=8 budget, small response bodies, 163 DOM nodes, zero overflow, zero long tasks, and one truthful footer. Fresh attempt-2 checks covered loading, recoverable error, no-context, and required viewports with zero no-context API calls and one footer in every state. A minimal negative analytical fixture was rejected by the preview and was not used as ready-state evidence."
+}

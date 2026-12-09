@@ -1,0 +1,384 @@
+TAP version 13
+# Subtest: T-501/T-505: current batch trace and frozen action order are exact
+ok 1 - T-501/T-505: current batch trace and frozen action order are exact
+  ---
+  duration_ms: 1.915
+  ...
+# Subtest: T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+ok 2 - T-502: validated equipment names render, unknown names stay explicit, and breakdowns reconcile
+  ---
+  duration_ms: 41.148689
+  ...
+# Subtest: T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+ok 3 - T-502/T-505: an equipment ID without a validated name never becomes a user-facing label
+  ---
+  duration_ms: 0.4454
+  ...
+# Subtest: T-502: duplicate or incomplete equipment populations fail atomically
+ok 4 - T-502: duplicate or incomplete equipment populations fail atomically
+  ---
+  duration_ms: 0.6549
+  ...
+# Subtest: T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+ok 5 - T-503: current permit contract preserves missing and overdue buckets without fabricated denominator
+  ---
+  duration_ms: 0.4322
+  ...
+# Subtest: T-503/T-504: zero and unknown approval data never become a false complete result
+ok 6 - T-503/T-504: zero and unknown approval data never become a false complete result
+  ---
+  duration_ms: 0.2267
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-504: every state keeps one truthful footer and no runtime data can replace metadata
+ok 7 - T-504: every state keeps one truthful footer and no runtime data can replace metadata
+  ---
+  duration_ms: 7.804098
+  ...
+# Subtest: T-504: untrusted synthetic postMessage cannot create an authorization context
+ok 8 - T-504: untrusted synthetic postMessage cannot create an authorization context
+  ---
+  duration_ms: 2.680499
+  ...
+# Subtest: T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+ok 9 - T-504: revoked snapshot retains stale facts and blocks repeated authenticated effects
+  ---
+  duration_ms: 0.7951
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+ok 10 - T-203/T-205: healthy concurrent verification shares a fresh handshake without reminting context
+  ---
+  duration_ms: 19.871294
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+ok 11 - T-203/T-205: silent bridge disposal denies authenticated work until distinct re-entry
+  ---
+  duration_ms: 117.015068
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+ok 12 - T-203/T-205: re-entry cancels old verification without revoking the fresh generation
+  ---
+  duration_ms: 14.169296
+  ...
+# Subtest: T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+ok 13 - T-203/T-204/T-205: overlapping fresh re-entry recovers newest generation without unhandled disposal
+  ---
+  duration_ms: 33.84799
+  ...
+# Subtest: QC-301..QC-308 trace every shared task
+ok 14 - QC-301..QC-308 trace every shared task
+  ---
+  duration_ms: 1.5578
+  ...
+# Subtest: T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+ok 15 - T-301: inclusive date contract accepts boundary/leap/cross-year and rejects invalid input before effects
+  ---
+  duration_ms: 0.757699
+  ...
+# [milgam-dashboard.mappers] Invalid MilgamDashboardSummary data: Summary must contain exactly two scope rows
+# [milgam-dashboard.mappers] Invalid MilgamDashboardByDivision data: Row 0 field DivisionName must be text
+# Subtest: T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+ok 16 - T-301/T-302: one accepted range fans out four identical concurrent analytical bodies and zero snapshot calls
+  ---
+  duration_ms: 37.76809
+  ...
+# Subtest: T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+ok 17 - T-302/T-304: 1,000-row-per-report analytical dispatch remains bounded
+  ---
+  duration_ms: 0.7825
+  ...
+# Subtest: T-303: aggregate decimal strings normalize only for five count fields
+not ok 18 - T-303: aggregate decimal strings normalize only for five count fields
+  ---
+  duration_ms: 0.698299
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/range-footer-qc.test.mjs:78:1'
+  failureType: 'testCodeFailure'
+  error: 'permitsDashboard returned invalid data'
+  code: 'ERR_TEST_FAILURE'
+  name: 'DatasetValidationError'
+  stack: |-
+    invalid (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:164:43)
+    mapCurrentPermits (file:///workspace/src/apps/milgam-dashboard/site/current-snapshot.js:61:5)
+    TestContext.<anonymous> (file:///workspace/src/apps/milgam-dashboard/tests/qc/range-footer-qc.test.mjs:85:20)
+    Test.runInAsyncScope (node:async_hooks:206:9)
+    Test.run (node:internal/test_runner/test:796:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:526:18)
+    Test.postRun (node:internal/test_runner/test:889:19)
+    Test.run (node:internal/test_runner/test:835:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:526:7)
+  ...
+# Subtest: T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+ok 19 - T-303/T-304: malformed, unsafe and unreconciled aggregates are rejected without partial facts
+  ---
+  duration_ms: 0.5124
+  ...
+# Subtest: T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+ok 20 - T-304/T-305: release footer uses one all-state semantic shell and same-origin packaged assets
+  ---
+  duration_ms: 3.955699
+  ...
+# Subtest: T-305: footer truth table localizes unavailable, preview and production without invented current time
+ok 21 - T-305: footer truth table localizes unavailable, preview and production without invented current time
+  ---
+  duration_ms: 14.096396
+  ...
+# Subtest: T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+ok 22 - T-301/T-304/T-305: responsive RTL/LTR and accessible control contracts are present at required widths
+  ---
+  duration_ms: 2.1218
+  ...
+# Subtest: cycle-2 QC traces every remediation finding to shared structure tasks
+ok 23 - cycle-2 QC traces every remediation finding to shared structure tasks
+  ---
+  duration_ms: 2.2984
+  ...
+# Subtest: T-302/T-304: 1,000-row analytical windows remain bounded, stable and cheap
+ok 24 - T-302/T-304: 1,000-row analytical windows remain bounded, stable and cheap
+  ---
+  duration_ms: 1.496299
+  ...
+# Subtest: T-302/T-304: analytical renderers window every unbounded detail collection
+ok 25 - T-302/T-304: analytical renderers window every unbounded detail collection
+  ---
+  duration_ms: 41.391789
+  ...
+# Subtest: T-303/T-304: terminal 401/403 retains last-good facts and blocks every retry until replacement
+ok 26 - T-303/T-304: terminal 401/403 retains last-good facts and blocks every retry until replacement
+  ---
+  duration_ms: 0.890199
+  ...
+# Subtest: T-303/T-304: terminal UI disables toolbar retry and exposes re-entry-only guidance
+ok 27 - T-303/T-304: terminal UI disables toolbar retry and exposes re-entry-only guidance
+  ---
+  duration_ms: 1.5346
+  ...
+# Subtest: T-305: app-owned narrow-width rules contain footer fields without modifying packaged assets
+ok 28 - T-305: app-owned narrow-width rules contain footer fields without modifying packaged assets
+  ---
+  duration_ms: 1.968299
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+ok 29 - T-203/T-204: packaged SDK is byte-identical to the supplied verified SDK and no adapter global is used
+  ---
+  duration_ms: 38.285289
+  ...
+# Subtest: T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+ok 30 - T-203/T-205: detached session-reset reconnect consumes expected client-disposal rejection
+  ---
+  duration_ms: 0.5096
+  ...
+# Subtest: T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+ok 31 - T-203/T-204/T-205: real packaged SDK bootstrap performs Ready and exact Navigate through GuestBridge
+  ---
+  duration_ms: 6.645198
+  ...
+# [milgam-dashboard.host-context] Accepted SDK context {
+#   tokenType: 'Bearer',
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: 'rtl',
+#   ApplicationName: 'milgam-dashboard'
+# }
+# Subtest: T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+ok 32 - T-203/T-205: bridge session rotation rejects the old pending command and fresh SDK re-entry alone recovers
+  ---
+  duration_ms: 24.181793
+  ...
+# file:///workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js:72
+#   assert.deepEqual(calls.map(({ options }) => [options.method, options.body]).sort(), [["GET", undefined], ["POST", "{}"], ["POST", "{}"]).sort());
+#                                                                                                                                          ^
+# SyntaxError: Unexpected token ')'
+#     at compileSourceTextModule (node:internal/modules/esm/utils:346:16)
+#     at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:146:18)
+#     at \#translate (node:internal/modules/esm/loader:497:12)
+#     at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:544:27)
+#     at async ModuleJob._link (node:internal/modules/esm/module_job:148:19)
+# Node.js v20.20.2
+# Subtest: /workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js
+not ok 6 - /workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js
+  ---
+  duration_ms: 42.056788
+  location: '/workspace/src/apps/milgam-dashboard/tests/qc/snapshot-qc.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: QC-401..QC-408 trace every shared structure task
+ok 34 - QC-401..QC-408 trace every shared structure task
+  ---
+  duration_ms: 1.586599
+  ...
+# Subtest: T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+ok 35 - T-401/T-402/T-403/T-404: semantic tabs expose one active panel and truthful contract-gated dashboards
+  ---
+  duration_ms: 6.083999
+  ...
+# Subtest: T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+ok 36 - T-401/T-406/T-407: keyboard, focus, bidi, touch and 320/768/1440 responsive contracts are deterministic
+  ---
+  duration_ms: 2.399599
+  ...
+# [milgam-dashboard.host-context] Accepted host message {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://milgam.ylm.co.il' }
+# [milgam-dashboard.host-context] Blocked message origin {
+#   origin: 'https://evil.invalid',
+#   allowedOrigins: [ 'https://milgam.ylm.co.il' ]
+# }
+# [milgam-dashboard.host-context] Rejected host message { origin: 'https://evil.invalid' }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'invalid ApiAddress protocol', apiOriginApproved: false }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: true,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# [milgam-dashboard.host-context] Invalid host context { reason: 'missing ApiAddress or access token' }
+# [milgam-dashboard.host-context] Rejected host message: invalid runtime context {
+#   tokenType: null,
+#   hasAccessToken: false,
+#   LanguageCode: 'he',
+#   CultureInfo: null,
+#   LanguageDirection: null,
+#   ApplicationName: null
+# }
+# Subtest: T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+ok 37 - T-401/T-406: one footer outside state content survives waiting, loading, error, empty, stale and ready rendering
+  ---
+  duration_ms: 3.036699
+  ...
+# Subtest: T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+ok 38 - T-405/T-407: synthetic postMessage accepts only the parent and approved host/API mapping and emits no rejected traffic
+  ---
+  duration_ms: 3.008999
+  ...
+# Subtest: T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+ok 39 - T-404/T-405/T-407: approvals use exact single-flight verified Navigate and restore focus safely
+  ---
+  duration_ms: 2.349299
+  ...
+# Subtest: T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+ok 40 - T-402/T-403/T-404/T-405: unsupported metrics remain unavailable and hostile labels use inert escaping
+  ---
+  duration_ms: 2.38
+  ...
+# Subtest: T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+ok 41 - T-406/T-407: footer variants use only frozen metadata, mark previews not released, and make no effects
+  ---
+  duration_ms: 15.153296
+  ...
+1..41
+# tests 41
+# suites 0
+# pass 39
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 246.168032
+QC_EXIT=1

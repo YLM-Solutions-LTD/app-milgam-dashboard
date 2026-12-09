@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-d517e4129efdb890efee",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "processAttempt": 1,
+  "outcome": "reject",
+  "handledActionIds": [583618, 584366, 584470],
+  "includeDescription": false,
+  "roles": [{
+    "role": "uat-tester",
+    "verdict": "reject",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "passCount": 6,
+    "failCount": 2,
+    "evidence": [
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-1/approach.md",
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-1/cases.md",
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-1/tests/uat/d517e412.uat.test.mjs",
+      "runs/event-436697-batch-d517e4129efdb890efee/test-authoring-1/evidence/inventory-and-results.md"
+    ]
+  }],
+  "summary": "Run-local UAT passes 6/6 and the site suite plus real controller SDK/GuestBridge harness pass. The complete configured QC suite fails 1/65 and the complete configured UAT suite fails 1/42, so readiness is rejected pending reconciliation of current equipment-name behavior and bounded validation diagnostics with those expectations.",
+  "findings": [
+    {
+      "fingerprint": "uat:current-qc:equipment-invalid-id-error-is-bounded-v1",
+      "role": "uat-tester",
+      "title": "QC expects EquipmentId detail that current bounded validation intentionally omits",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-502", "T-504", "T-505"],
+      "status": "blocking",
+      "evidence": "`tests/qc/current-batch-qc.test.mjs:63` expects /EquipmentId/, while `site/current-snapshot.js` emits the bounded generic DatasetValidationError message for an empty EquipmentId. The exact QC command reports 64/65.",
+      "reproduction": "Run `node --test tests/qc/*.test.js tests/qc/*.test.mjs` from `/workspace/src/apps/milgam-dashboard`."
+    },
+    {
+      "fingerprint": "uat:current-uat:equipment-id-fallback-expectation-drift-v1",
+      "role": "uat-tester",
+      "title": "UAT still expects numeric equipment IDs instead of the approved human-name fallback",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-502", "T-505"],
+      "status": "blocking",
+      "evidence": "`tests/uat/three-dashboard.uat.test.mjs:52` expects `[[\"3\",2]]` for a type without a verified name, while `site/equipment-breakdowns.js` returns `סוג ציוד לא זמין`; the run-local UAT confirms the named/unknown contract. The exact UAT command reports 41/42.",
+      "reproduction": "Run `node --test tests/uat/*.test.mjs` from `/workspace/src/apps/milgam-dashboard`."
+    }
+  ],
+  "limitations": [
+    "No controller-supplied exact preview URL or asset digest was provided in this authoring stage; exact review of commit c807806975335af852890390c985f9fd1e8a3f04 remains a later controller gate.",
+    "Browser viewport geometry, RTL/LTR screenshots, deployed tenant permissions, and live API contracts were not claimed; synthetic permissions/fixtures are diagnostics only.",
+    "No source, site, shared artifact, Git, provider, deployment, production, or lifecycle state was changed."
+  ]
+}

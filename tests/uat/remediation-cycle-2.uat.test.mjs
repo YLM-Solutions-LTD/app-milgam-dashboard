@@ -6,9 +6,9 @@ import { pageWindow, ANALYTICAL_PAGE_SIZE } from "../../site/pagination.js";
 import { createSnapshotController } from "../../site/current-snapshot.js";
 
 const REMEDIATION_TRACE = Object.freeze({
-  "perf-preview-analytical-1000-row-unbounded-dom-long-tasks-v1": ["T-302", "T-304"],
-  "uat-snapshot-terminal-401-retry-enabled-v1": ["T-303", "T-304"],
-  "qc-footer-320-rtl-edge-clipping-v1": ["T-305"]
+  "perf-preview-analytical-1000-row-unbounded-dom-long-tasks-v1": ["T-502", "T-505"],
+  "uat-snapshot-terminal-401-retry-enabled-v1": ["T-501", "T-504", "T-505"],
+  "qc-footer-320-rtl-edge-clipping-v1": ["T-504", "T-505"]
 });
 
 test("UAT-306 cycle-2 remediation fingerprints trace every affected structure task", () => {
@@ -17,7 +17,7 @@ test("UAT-306 cycle-2 remediation fingerprints trace every affected structure ta
     "uat-snapshot-terminal-401-retry-enabled-v1",
     "qc-footer-320-rtl-edge-clipping-v1"
   ]);
-  assert.deepEqual([...new Set(Object.values(REMEDIATION_TRACE).flat())].sort(), ["T-302", "T-303", "T-304", "T-305"]);
+  assert.deepEqual([...new Set(Object.values(REMEDIATION_TRACE).flat())].sort(), ["T-501", "T-502", "T-504", "T-505"]);
 });
 
 test("UAT-307 representative 1,000-row analytical detail stays in bounded ten-item windows", () => {
@@ -35,7 +35,7 @@ test("UAT-307 representative 1,000-row analytical detail stays in bounded ten-it
   assert.deepEqual(pageWindow(rows, 10_000).items.map(({ id }) => id), rows.slice(-10).map(({ id }) => id));
 });
 
-test("UAT-308 terminal 401 retains last-good data and admits no retry in the rejected generation", async () => {
+test("UAT-308 terminal 401 clears sensitive data and admits no retry in the rejected generation", async () => {
   let loads = 0;
   const committed = Object.freeze({ marker: "synthetic-last-good" });
   const controller = createSnapshotController({ client: {}, load: async () => {
@@ -47,8 +47,8 @@ test("UAT-308 terminal 401 retains last-good data and admits no retry in the rej
   await controller.refresh();
   await controller.refresh();
   const denied = controller.getState();
-  assert.equal(denied.status, "stale");
-  assert.equal(denied.data, committed);
+  assert.equal(denied.status, "revoked");
+  assert.equal(denied.data, null, "terminal authorization state must clear sensitive stale data");
   assert.equal(denied.terminalAuthorization, true);
   assert.deepEqual(denied.error, { kind: "http", status: 401, dataset: "MilgamDashboardCurrentEvents" });
 

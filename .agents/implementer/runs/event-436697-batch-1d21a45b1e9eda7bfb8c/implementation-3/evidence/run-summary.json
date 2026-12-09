@@ -1,0 +1,20 @@
+{
+  "role": "implementer",
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "planRevision": 13,
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "inventory": {
+    "siteTests": 13,
+    "qcTests": 10,
+    "uatTests": 9,
+    "controllerHarnessTests": 1
+  },
+  "results": {
+    "site": {"passed": 74, "failed": 0, "skipped": 0, "command": "cd /workspace/src/apps/milgam-dashboard/site && npm test; bounded equivalent: node --test --test-concurrency=1 tests/*.test.js"},
+    "qc": {"passed": 69, "failed": 0, "skipped": 0, "command": "cd /workspace/src/apps/milgam-dashboard && node --test --test-concurrency=1 tests/qc/*.test.js tests/qc/*.test.mjs"},
+    "uat": {"passed": 49, "failed": 1, "skipped": 0, "command": "cd /workspace/src/apps/milgam-dashboard && node --test --test-concurrency=1 tests/uat/*.test.mjs", "failure": "tests/uat/batch-traceability.uat.test.mjs:16 expects revision 12, actual approved revision is 13"},
+    "controllerHarness": {"passed": 2, "failed": 0, "skipped": 0, "command": "cd /workspace/.simplyvibe/input/controller-host-harness && node --test --test-concurrency=1 host-fixture.test.mjs"}
+  },
+  "playwright": {"path": "/usr/local/bin/playwright", "version": "1.55.0", "globalRoot": "/usr/local/lib/node_modules", "cliOutput": "not applicable: suites use Node Playwright module and explicit screenshot paths"},
+  "artifactOverrides": {"SIMPLYVIBE_QC_ARTIFACT_DIR": "current run evidence/qc", "UAT_RUN_DIR": "current run evidence/uat", "UAT_EVIDENCE_DIR": "current run evidence/uat or harness", "SIMPLYVIBE_TEST_ARTIFACT_DIR": "current run evidence/uat or harness"}
+}

@@ -1,4 +1,4 @@
-import { CURRENT_DATASET_KEYS, DATASETS, ENDPOINTS } from "./constants.js";
+import { CURRENT_DATASET_KEYS, DATASETS, ENDPOINTS, NATIVE_PERMITS_ENDPOINT } from "./constants.js";
 import { buildSearchBody } from "./date-range.js";
 import { isBoundHostContext, revokeHostContext } from "./host-context.js";
 
@@ -116,6 +116,18 @@ export function createApiClient(context, { fetchImpl = globalThis.fetch } = {}) 
       });
     }
 
+    const contentType = response.headers?.get?.("content-type") || "";
+    if (!/^application\/json(?:\s*;|\s*$)/i.test(contentType)) {
+      console.error(LOG_PREFIX, "Invalid response content type", { dataset, status: response.status, bodyBytes: rawBody.length });
+      throw new DashboardRequestError({
+        kind: "invalid-response",
+        dataset,
+        status: response.status,
+        bodyBytes: rawBody.length,
+        detail: "Successful response must be application/json"
+      });
+    }
+
     if (!parsed.ok) {
       console.error(LOG_PREFIX, "Invalid JSON response", { dataset, status: response.status, bodyBytes: rawBody.length });
       throw new DashboardRequestError({
@@ -140,9 +152,9 @@ export function createApiClient(context, { fetchImpl = globalThis.fetch } = {}) 
     let response;
     try {
       response = await fetchImpl(`${baseUrl}${endpoint}`, {
-        method: datasetKey === "currentPermits" ? "GET" : "POST",
+        method: "POST",
         headers: { Authorization: `${tokenType} ${accessToken}`, "Content-Type": "application/json" },
-        body: datasetKey === "currentPermits" ? undefined : "{}",
+        body: "{}",
         signal
       });
     } catch (error) {
@@ -155,12 +167,8 @@ export function createApiClient(context, { fetchImpl = globalThis.fetch } = {}) 
     if (!response.ok) throw new DashboardRequestError({ kind: "http", dataset, status: response.status, bodyBytes: rawBody.length });
     if (!parsed.ok) throw new DashboardRequestError({ kind: "invalid-response", dataset, status: response.status, bodyBytes: rawBody.length });
     requireActiveContext();
-    if (datasetKey === "currentPermits") {
-      if (!parsed.value?.Charts || !parsed.value?.Totals) throw new DashboardRequestError({ kind: "invalid-response", dataset });
-      return parsed.value;
-    }
     const envelope = validateCompleteEnvelope(parsed.value, { dataset, status: response.status, secrets });
-    const expectedRows = datasetKey === "currentEvents" ? 3 : datasetKey === "currentPermits" ? 1 : null;
+    const expectedRows = datasetKey === "currentEvents" ? 3 : null;
     if (expectedRows !== null && (envelope.Items.length !== expectedRows || envelope.TotalCount !== expectedRows)) {
       throw new DashboardRequestError({ kind: "invalid-response", dataset, status: response.status,
         detail: `Expected ${expectedRows} complete report row${expectedRows === 1 ? "" : "s"}` });
@@ -168,7 +176,29 @@ export function createApiClient(context, { fetchImpl = globalThis.fetch } = {}) 
     return envelope;
   }
 
-  return { requestItems, requestCurrent };
+  async function requestPermitCoverage({ signal } = {}) {
+    requireActiveContext();
+    let response;
+    try {
+      response = await fetchImpl(`${baseUrl}${NATIVE_PERMITS_ENDPOINT}`, {
+        method: "GET",
+        headers: { Authorization: `${tokenType} ${accessToken}` },
+        signal
+      });
+    } catch (error) {
+      if (signal?.aborted || error?.name === "AbortError") throw new DashboardRequestError({ kind: "aborted", dataset: "permitsDashboard" });
+      throw new DashboardRequestError({ kind: "network", dataset: "permitsDashboard" });
+    }
+    observeAuthorization(response);
+    const rawBody = await response.text().catch(() => "");
+    const parsed = tryParseJson(rawBody);
+    if (!response.ok) throw new DashboardRequestError({ kind: "http", dataset: "permitsDashboard", status: response.status, bodyBytes: rawBody.length });
+    if (!parsed.ok) throw new DashboardRequestError({ kind: "invalid-response", dataset: "permitsDashboard", status: response.status, bodyBytes: rawBody.length });
+    requireActiveContext();
+    return parsed.value;
+  }
+
+  return { requestItems, requestCurrent, requestPermitCoverage };
 }
 
 export function validateCompleteEnvelope(response, options = {}) {
@@ -182,17 +212,17 @@ export function validateCompleteEnvelope(response, options = {}) {
 }
 
 export function validateItemsEnvelope(response, { dataset = "unknown", status = 200, secrets = [] } = {}) {
-  if (!response || typeof response !== "object" || !Array.isArray(response.Items)) {
+  if (!response || typeof response !== "object" || !Array.isArray(response.Items)
+    || !Number.isSafeInteger(response.TotalCount) || response.TotalCount < 0) {
     throw new DashboardRequestError({
       kind: "invalid-response",
       dataset,
       status,
-      detail: "Items must be an array"
+      detail: "Items must be an array with an integer TotalCount"
     });
   }
 
-  const totalCount = normalizeTotalCount(response.TotalCount);
-  if (totalCount !== null && totalCount > response.Items.length) {
+  if (response.TotalCount > response.Items.length) {
     throw new DashboardRequestError({
       kind: "invalid-response",
       dataset,
@@ -202,17 +232,6 @@ export function validateItemsEnvelope(response, { dataset = "unknown", status = 
   }
 
   return response.Items;
-}
-
-function normalizeTotalCount(totalCount) {
-  if (typeof totalCount === "number" && Number.isFinite(totalCount)) return totalCount;
-  if (typeof totalCount === "string") {
-    const trimmed = totalCount.trim();
-    if (!trimmed) return null;
-    const parsed = Number(trimmed);
-    return Number.isFinite(parsed) ? parsed : null;
-  }
-  return null;
 }
 
 export function sanitizeValue(value, secrets = []) {

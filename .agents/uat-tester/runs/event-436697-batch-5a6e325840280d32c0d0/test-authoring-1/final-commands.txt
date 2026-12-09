@@ -1,0 +1,25 @@
+cd /workspace/src/apps/milgam-dashboard/site && npm test
+RESULT: 74 passed, 0 failed, 0 skipped; exit 0
+
+cd /workspace/src/apps/milgam-dashboard/site && node --test tests/qc/*.test.js tests/qc/*.test.mjs
+RESULT: unavailable, exit 1; `/workspace/src/apps/milgam-dashboard/site/tests/qc/` does not exist
+
+cd /workspace/src/apps/milgam-dashboard/site && node --test tests/uat/*.test.mjs
+RESULT: unavailable, exit 1; `/workspace/src/apps/milgam-dashboard/site/tests/uat/` does not exist
+
+cd /workspace/src/apps/milgam-dashboard/site && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs
+RESULT: 2 passed, 0 failed, 0 skipped; exit 0
+
+Complete explicit inventory (not a narrowed glob):
+node --test <all discovered UAT files>
+RESULT: 47 passed, 0 failed, 0 skipped; exit 0
+node --test <all discovered QC files>
+RESULT: 66 passed, 0 failed, 0 skipped; exit 0
+
+Browser runtime probe:
+node - <<'NODE' ... require('/usr/local/lib/node_modules/@playwright/test/node_modules/playwright') ... NODE
+RESULT: Playwright 1.55.0, Chromium launch/title smoke passed.
+
+Bounded local shell smoke:
+cd /workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1 && timeout 60s node browser-smoke-rerun.mjs
+RESULT: 6/6 passed at RTL/LTR 320x844, 390x844, 1440x900; evidence in `browser-evidence-rerun/`.

@@ -1,0 +1,3 @@
+# QC test-authoring plan
+
+Run the complete discovered local inventory from its actual roots, then execute the real-SDK app-page harness and supplied controller harness with synthetic intercepted host/API responses. Cover T-501–T-505, including the 18-cell ready/recoverable-error/no-context RTL/LTR responsive matrix, 401/403 terminal revocation before re-entry, silent-detach held-command denial and re-entry, exact request contracts, footer, accessibility, touch targets, privacy, console/network classification, and performance budgets. Record only current-run artifacts; do not treat absent future preview identity as a local blocker.

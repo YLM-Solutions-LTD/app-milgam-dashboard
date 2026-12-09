@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-d517e4129efdb890efee",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "processAttempt": 1,
+  "outcome": "blocked",
+  "handledActionIds": [583618, 584366, 584470],
+  "includeDescription": false,
+  "roles": [{
+    "role": "qc-tester",
+    "verdict": "blocked",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      ".agents/qc-tester/runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/evidence.md",
+      ".agents/qc-tester/runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/site-tests-final.tap",
+      ".agents/qc-tester/runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/qc-tests-final.tap",
+      ".agents/qc-tester/runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/uat-tests-final.tap",
+      ".agents/qc-tester/runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/controller-harness-final.tap",
+      ".agents/qc-tester/runs/event-436697-batch-d517e4129efdb890efee/test-authoring-2/current-batch-qc.tap"
+    ]
+  }],
+  "summary": "Deterministic local gates pass: site 74/74, QC 66/66, UAT 43/43, focused batch QC 9/9, and controller harness 2/2, all with zero skips. Added a QC regression for explicit unknown equipment labels when no validated type name exists. Exact preview/browser verification is unavailable because no controller-supplied preview identity was provided.",
+  "findings": [],
+  "limitations": [
+    "No exact controller-supplied preview URL or identity was present.",
+    "Computed responsive geometry, RTL/LTR visual rendering, keyboard/focus, contrast/zoom, console/network, delivered headers/CSP, and delivered release-footer metadata remain unverified.",
+    "Synthetic host permissions do not prove deployed tenant permissions.",
+    "No source, shared artifact, UAT test, other role folder, provider, lifecycle, deployment, merge, release, or Git state was changed."
+  ],
+  "passCounts": {
+    "site": {"pass": 74, "fail": 0, "skip": 0},
+    "qc": {"pass": 66, "fail": 0, "skip": 0},
+    "focusedBatchQc": {"pass": 9, "fail": 0, "skip": 0},
+    "uat": {"pass": 43, "fail": 0, "skip": 0},
+    "controllerHarness": {"pass": 2, "fail": 0, "skip": 0}
+  }
+}

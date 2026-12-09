@@ -20,9 +20,23 @@ function recordedMonth(value) {
 export function equipmentBreakdowns(facts) {
   const nextMonth = row => recordedMonth(row.NextTreatmentDate);
   const lastMonth = row => recordedMonth(row.LastTreatmentDate);
+  const typeNames = new Map();
+  for (const row of facts) {
+    const id = row.EquipmentTypeId == null || row.EquipmentTypeId === "" ? null : String(row.EquipmentTypeId);
+    const suppliedName = typeof row.EquipmentTypeName === "string" ? row.EquipmentTypeName.trim() : "";
+    if (id && suppliedName) {
+      const prior = typeNames.get(id);
+      if (prior && prior !== suppliedName) throw new Error("Conflicting equipment type names");
+      typeNames.set(id, suppliedName);
+    }
+  }
+  const typeLabel = row => {
+    const id = row.EquipmentTypeId == null || row.EquipmentTypeId === "" ? null : String(row.EquipmentTypeId);
+    return (id && typeNames.get(id)) || "סוג ציוד לא זמין";
+  };
   const groups = [
     ["מצב פעילות רשום", row => activity(row.IsActive)],
-    ["סוג ציוד לפי מזהה", row => row.EquipmentTypeId == null || row.EquipmentTypeId === "" ? "ללא מזהה סוג" : String(row.EquipmentTypeId)],
+    ["סוג ציוד לפי שם מאומת", typeLabel],
     ["חודש הטיפול הבא הרשום", nextMonth],
     ["חודש הטיפול האחרון הרשום", lastMonth]
   ];

@@ -1,4 +1,4 @@
-import { permitReport } from "../permit-fixture.mjs";
+import { permitReport } from "./native-permit-fixture.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -186,7 +186,7 @@ test("UAT-208 fresh bridge re-entry automatically starts all three snapshot rout
           { ScopeKey: "headquarters", TotalCount: 1, OpenCount: 0, AsOf: "2026-10-25" },
           { ScopeKey: "branches", TotalCount: 2, OpenCount: 1, AsOf: "2026-10-25" }
         ], TotalCount: 3 }));
-        if (url.endsWith("/permitsDashboard")) return new Response(JSON.stringify(permitReport(2, 1, 0)));
+        if (url.includes("/api/EventStatistics/permitsDashboard")) return new Response(JSON.stringify(permitReport(2, 1, 0)));
         return new Response(JSON.stringify({ Items: [{ EquipmentId: 1 }], TotalCount: 1 }));
       }
     }));
@@ -231,7 +231,7 @@ test("UAT-208 overlapping bridge re-entry keeps newest automatic three-snapshot 
               { ScopeKey: "headquarters", TotalCount: 1, OpenCount: 0, AsOf: "2026-10-25" },
               { ScopeKey: "branches", TotalCount: 2, OpenCount: 1, AsOf: "2026-10-25" }
             ], TotalCount: 3 }));
-            if (url.endsWith("/permitsDashboard")) return new Response(JSON.stringify(permitReport(2, 1, 0)));
+            if (url.includes("/api/EventStatistics/permitsDashboard")) return new Response(JSON.stringify(permitReport(2, 1, 0)));
             return new Response(JSON.stringify({ Items: [{ EquipmentId: 1 }], TotalCount: 1 }));
           }
         }));

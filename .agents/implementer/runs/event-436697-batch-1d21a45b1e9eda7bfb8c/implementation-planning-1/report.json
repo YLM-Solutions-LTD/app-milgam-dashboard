@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "implementation-planning",
+  "cycle": 1,
+  "processAttempt": 1,
+  "role": "implementer",
+  "verdict": "approve_with_findings",
+  "summary": "Concrete browser-only implementation and later-verification plan recorded for T-501 through T-505. Planning only; baseline defects remain open requirements and no execution or completion is claimed.",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "evidence": [".agents/implementer/plan.md", ".agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-1/evidence.md", ".agents/shared/plan.md (read-only revision 11)", ".agents/shared/tasks.json (read-only revision 11)", "/workspace/.simplyvibe/input/controller-host-harness/README.md"],
+  "findings": ["milgam-native-permit-transport-and-fixture-reconciliation-remains-open", "milgam-equipment-validated-name-and-bounded-rendering-requirement-remains-open", "milgam-real-sdk-bootstrap-and-fail-closed-lifecycle-requirement-remains-open", "milgam-analytical-response-body-and-negative-fixture-regression-remains-open", "milgam-observable-revocation-and-fresh-reentry-regression-remains-open", "milgam-performance-budgets-require-measured-verification", "milgam-exact-preview-identity-unavailable-until-preview-review"],
+  "exactScope": {"allowedWrites": [".agents/implementer/memory.md", ".agents/implementer/plan.md", ".agents/implementer/report.md", ".agents/implementer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-1/"], "forbiddenWrites": ["site/", ".git/", ".github/", "controller inputs", "shared board", "other role homes"], "execution": "none", "release": "not authorized or claimed"}
+}

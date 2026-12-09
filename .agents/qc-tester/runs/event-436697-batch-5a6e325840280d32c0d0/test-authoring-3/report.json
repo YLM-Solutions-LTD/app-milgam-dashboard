@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "batch": "event-436697-batch-5a6e325840280d32c0d0",
+  "app": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 3,
+  "planRevision": 10,
+  "tasks": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "frozenActionIds": [583618, 584366, 584470, 584539, 584565],
+  "verdict": "approve_with_limitations",
+  "scope": "controller-supplied local deterministic stage only",
+  "counts": {"passed": 193, "failed": 0, "unsupported": 0, "skipped": 0},
+  "suites": {
+    "site": {"command": "cd /workspace/src/apps/milgam-dashboard/site && npm test", "passed": 74, "failed": 0, "skipped": 0},
+    "qc": {"command": "cd /workspace/src/apps/milgam-dashboard && SIMPLYVIBE_QC_ARTIFACT_DIR=/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-3/browser-artifacts node --test tests/qc/*.test.js tests/qc/*.test.mjs", "passed": 68, "failed": 0, "skipped": 0},
+    "uat": {"command": "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/*.test.mjs", "passed": 49, "failed": 0, "skipped": 0},
+    "controllerHarness": {"command": "cd /workspace/src/apps/milgam-dashboard && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs", "passed": 2, "failed": 0, "skipped": 0}
+  },
+  "browser": {"matrixCells": 18, "analyticsNegativeCases": 12, "workerCount": 1, "artifactDir": "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-3/browser-artifacts"},
+  "findings": [],
+  "limitations": ["Exact future preview URL/SHA/candidate binding/runtime stamp/capture timestamp unavailable; defer to preview-review."],
+  "evidence": ["inventory.txt", "plan.md", "evidence.md", "browser-artifacts/matrix.json", "browser-artifacts/analytics-negative.json"]
+}

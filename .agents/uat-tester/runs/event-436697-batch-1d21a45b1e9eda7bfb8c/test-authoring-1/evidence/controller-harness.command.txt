@@ -1,0 +1,2 @@
+COMMAND=node --test --test-concurrency=1 /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs
+CWD=/workspace/src/apps/milgam-dashboard

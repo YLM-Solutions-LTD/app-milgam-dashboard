@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-5a6e325840280d32c0d0",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "attempt": 2,
+  "outcome": "blocked",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "roles": [{
+    "role": "uat-tester",
+    "verdict": "block",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "passCount": 86,
+    "failCount": 0,
+    "skipCount": 0,
+    "unsupportedCount": 0,
+    "unavailableCount": 1,
+    "evidence": [
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/inventory.md",
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/site-result.md",
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/qc-result.md",
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/uat-result.md",
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/harness-result.md",
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/browser-result.md",
+      ".agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1/browser-evidence/"
+    ],
+    "testResults": {
+      "site": {"passed": 74, "failed": 0, "skipped": 0},
+      "qcExactPlanCommand": {"passed": 0, "failed": 0, "skipped": 0, "unavailable": 1},
+      "uatExactPlanCommand": {"passed": 4, "failed": 0, "skipped": 0},
+      "realSdkHarness": {"passed": 2, "failed": 0, "skipped": 0},
+      "boundedBrowserSmoke": {"passed": 6, "failed": 0, "skipped": 0},
+      "fullBrowserMatrix": "unavailable; host-waiting smoke does not replace required data-state matrix"
+    },
+    "findings": [
+      {
+        "fingerprint": "uat-qc-command-path-mismatch-event436697-attempt2-v1",
+        "title": "Required exact QC command cannot discover the app-level QC inventory",
+        "severity": "high",
+        "confidence": "high",
+        "taskIds": ["T-501", "T-505"],
+        "evidence": "The exact command from the plan, run from site/, exited 1 because site/tests/qc/*.test.js does not exist. Fresh inventory found seven QC files under app-level tests/qc/; no alternate command was substituted."
+      },
+      {
+        "fingerprint": "uat-local-browser-matrix-unavailable-event436697-attempt2-v1",
+        "title": "Full local app browser matrix is not available",
+        "severity": "high",
+        "confidence": "high",
+        "taskIds": ["T-504", "T-505"],
+        "evidence": "A bounded six-case Playwright host-waiting/static-shell smoke passed, but no authorized local case runner exercised ready, empty, stale, recoverable-error, 401/403, revoke/re-entry, synthetic API rendering, hidden-panel isolation, accessibility, and performance requirements across the matrix."
+      }
+    ]
+  }],
+  "summary": "Site tests, native-permit UAT, real SDK host harness, and bounded shell browser smoke passed locally using synthetic inputs. The stage is blocked because the required exact QC command is unavailable due to its site-relative path and the required full app browser matrix is unavailable. Missing preview URL/SHA is deferred to preview-review and is not counted as a local blocker.",
+  "limitations": [
+    "No exact authorized preview URL, candidate/head, runtime stamp, or capture timestamp was supplied; deferred to preview-review.",
+    "Synthetic fixtures and harness permission decisions do not prove deployed tenant authorization or live tenant behavior.",
+    "The exact UAT command discovers only site/tests/uat/native-permits-workflows.test.mjs; the five app-level role-owned UAT files are recorded in inventory but were not executed by that exact command.",
+    "No controller completion, release approval, deployment, provider/lifecycle call, Git action, production write, or source edit was performed."
+  ],
+  "reproductionCommands": [
+    "cd /workspace/src/apps/milgam-dashboard/site && npm test",
+    "cd /workspace/src/apps/milgam-dashboard/site && node --test tests/qc/*.test.js tests/qc/*.test.mjs",
+    "cd /workspace/src/apps/milgam-dashboard/site && node --test tests/uat/*.test.mjs",
+    "cd /workspace/src/apps/milgam-dashboard/site && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs",
+    "cd /workspace/src/apps/milgam-dashboard/.agents/uat-tester/runs/event-436697-batch-5a6e325840280d32c0d0/test-authoring-1 && timeout 60s node browser-smoke.mjs"
+  ]
+}

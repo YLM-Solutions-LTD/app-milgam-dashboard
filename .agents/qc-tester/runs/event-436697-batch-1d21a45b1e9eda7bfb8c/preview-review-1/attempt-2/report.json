@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 1,
+  "processAttempt": 2,
+  "role": "qc-tester",
+  "verdict": "reject",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "previewUrl": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "reviewedHead": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "previewStamp": "03c47862e320",
+  "summary": "Exact-preview QC executed with the real packaged SDK/GuestBridge and synthetic host/API fixtures. The 18-cell responsive matrix, exact-preview in-flight 401 revocation/re-entry, footer, accessibility, overflow, console/network classification, and local gates ran. Release-scope QC rejects because the recoverable error retry button is 60.45x21px in all six error cells, below the required 44px target.",
+  "findings": [
+    {
+      "fingerprint": "qc-preview-error-retry-touch-target-60x21-v1",
+      "title": "Recoverable error retry button is below the 44px touch-target requirement",
+      "severity": "medium",
+      "confidence": "high",
+      "taskIds": ["T-504", "T-505"],
+      "evidence": "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-matrix.json",
+      "reproduction": "Load the exact preview through the controller host fixture with synthetic HTTP 500 API responses and inspect the visible data-snapshot-retry button at RTL/LTR widths 320, 390, and 1440. It renders as 60.453125x21px in all six error cells.",
+      "expected": "Every visible interactive button is at least 44px wide and 44px high in every required state and viewport.",
+      "actual": "<button class=\"link-button\" data-snapshot-retry type=\"button\">נסו שוב</button> measured 60.453125x21px.",
+      "releaseBlocking": true
+    }
+  ],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-matrix.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-revocation.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-qc-complete.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/exact-preview-revocation-final.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/controller-harness.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/site-tests.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/qc-local-tests.tap",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/attempt-2/screenshots/"
+  ],
+  "notes": [
+    "The supplied exact preview URL and head were used; footer stamp 03c47862e320 was observed.",
+    "Expected browser Failed to load resource messages for injected 500 and 401 responses were classified as stimuli; unexpected console errors and unexpected failed requests were rejected.",
+    "No source, shared artifact, deployment, Git, provider, or lifecycle state was modified. No release or controller completion is claimed."
+  ]
+}

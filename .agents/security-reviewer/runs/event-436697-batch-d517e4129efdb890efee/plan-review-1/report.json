@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-d517e4129efdb890efee",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "outcome": "approved",
+  "summary": "Security approves shared plan revision 2 at plan level across T-501 through T-505. The plan contains explicit, testable safeguards for iframe parent/source/origin and approved HTTPS API binding, validated payloads, bearer confinement, denied direct/fallback contexts, revocation/session/late-reply isolation, inert hostile data, actual SDK/GuestBridge provenance, exact Navigate, CSP/dependency provenance, and truthful all-state footer metadata. This does not approve implementation, preview behavior, tenant permissions, deployment, release readiness, or controller completion.",
+  "handledActionIds": [583618, 584366, 584470],
+  "includeDescription": false,
+  "roles": [
+    {
+      "role": "security-reviewer",
+      "verdict": "approve",
+      "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+      "evidence": [
+        ".agents/security-reviewer/runs/event-436697-batch-d517e4129efdb890efee/plan-review-1/review-plan.md",
+        ".agents/security-reviewer/runs/event-436697-batch-d517e4129efdb890efee/plan-review-1/evidence/security-coverage.md",
+        ".agents/shared/plan.md (revision 2; SHA-256 c19425ca88b2ab5aed578d2b2994f050c362d737ae3460b8a44b8f2d25f01ee3)",
+        ".agents/shared/tasks.json (revision 2; SHA-256 f0892d879828826f4ba15251cbb2cdd94522fb93d380f30d0c81f06d6d39ac48)",
+        "/workspace/.simplyvibe/input/pending-actions.json (SHA-256 27e99ffeca93d3a0579dbb1ee81d91d3b3b920b247900e1a8b6b1d07e5a7002e)",
+        "/workspace/.simplyvibe/input/controller-host-harness/README.md (SHA-256 3e9e68496118bc380bae505b47af6cff775160edb605dbdb6ac65458efcfe2a6)"
+      ]
+    }
+  ],
+  "findings": [],
+  "resolvedFindings": [],
+  "limitations": [
+    "Plan-only review; implementation, exact preview behavior, and the four future gate commands were not executed.",
+    "The controller harness explicitly treats synthetic permission decisions as non-evidence of tenant permissions; no tenant authorization was inferred.",
+    "No deployment, merge, release approval, provider/lifecycle call, or controller completion was performed or claimed."
+  ]
+}

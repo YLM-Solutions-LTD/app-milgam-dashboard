@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "implementation-planning",
+  "cycle": 3,
+  "processAttempt": 1,
+  "role": "qc-tester",
+  "verdict": "approve_with_findings",
+  "outcome": "planning_ready_with_open_implementation_and_execution_requirements",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "summary": "Defined task-traceable QC authoring and later execution coverage using the packaged real SDK/GuestBridge and intercepted synthetic fixtures, including the 18-cell matrix, observable and silent-detach lifecycle cases, footer, retry geometry, accessibility, disclosure, and measured performance budgets. No tests or suites were executed.",
+  "findings": [
+    {"fingerprint":"qc-configured-terminal-revocation-expectations-stale-event436697-cycle2-v1","severity":"high","confidence":"high","status":"implementation_required","taskIds":["T-504","T-505"],"owner":"implementer","evidence":"remediation-cycle-3.json and shared plan: site/tests/current-snapshot.test.js:112-126 expects stale after 401/403; it must expect revoked with data and lastGoodData cleared while preserving retry-blocking and 500-retention checks"},
+    {"fingerprint":"uat-preview-observable-revocation-leaves-connecting-state-event436697-cycle1-attempt2-v1","severity":"high","confidence":"high","status":"fresh_local_and_exact_preview_execution_required","taskIds":["T-501","T-504","T-505"]},
+    {"fingerprint":"simplyvibe-preview-authorization-revocation-generic-waiting-state-v1","severity":"high","confidence":"high","status":"fresh_local_and_exact_preview_execution_required","taskIds":["T-501","T-504","T-505"]},
+    {"fingerprint":"ui-preview-revocation-terminal-state-missing-v1","severity":"high","confidence":"high","status":"fresh_local_and_exact_preview_execution_required","taskIds":["T-501","T-504","T-505"]},
+    {"fingerprint":"qc-preview-error-retry-touch-target-60x21-v1","severity":"medium","confidence":"high","status":"fresh_local_and_exact_preview_execution_required","taskIds":["T-504","T-505"]},
+    {"fingerprint":"qc-baseline-category-closure-empty-response-v1","severity":"high","confidence":"high","status":"execution_requirement","taskIds":["T-504","T-505"]},
+    {"fingerprint":"qc-baseline-performance-budgets-unmeasured-v1","severity":"high","confidence":"high","status":"execution_requirement","taskIds":["T-502","T-504","T-505"]}
+  ],
+  "evidence": [
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-3/approach.md",
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-3/cases.md",
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-3/evidence.md"
+  ],
+  "preview": {"url": null, "sha": null, "status": "deferred_to_preview_review"},
+  "scope": {"readOnly": ["site/", ".agents/shared/", ".agents/implementer/", ".agents/uat-tester/", ".simplyvibe/input/"], "writable": [".agents/qc-tester/memory.md", ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-3/"], "notDone": ["test authoring", "test execution", "preview review", "deployment", "release approval", "controller completion"]}
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "batch": "event-436697-batch-5a6e325840280d32c0d0",
+  "app": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 3,
+  "attempt": 2,
+  "planRevision": 10,
+  "preview": {"url": "https://653a70f2.app-milgam-dashboard.pages.dev/", "head": "6b804cdc7ec357f59b3cefa666f0e66d6882064c", "footerVersion": "6b804cdc7ec3", "footerEnvironment": "preview", "footerUpdatedAt": "2026-12-08T19:35:48.000Z", "footerReleasedAt": ""},
+  "tasks": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "frozenActionIds": [583618, 584366, 584470, 584539, 584565],
+  "verdict": "reject",
+  "scope": "controller-supplied exact preview only; not release approval",
+  "counts": {"browserCells": 18, "readyClean": 0, "errorExpected": 6, "noContextExpected": 6, "localPassed": 193, "localFailed": 0, "localSkipped": 0},
+  "suites": {"site": {"command": "cd /workspace/src/apps/milgam-dashboard/site && npm test", "passed": 74, "failed": 0, "skipped": 0}, "qc": {"command": "cd /workspace/src/apps/milgam-dashboard && node --test tests/qc/*.test.js tests/qc/*.test.mjs", "passed": 68, "failed": 0, "skipped": 0}, "uat": {"command": "cd /workspace/src/apps/milgam-dashboard && node --test tests/uat/*.test.mjs", "passed": 49, "failed": 0, "skipped": 0}, "controllerHarness": {"command": "cd /workspace/src/apps/milgam-dashboard && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs", "passed": 2, "failed": 0, "skipped": 0}},
+  "browser": {"matrixCells": 18, "workerCount": 1, "directions": ["rtl", "ltr"], "viewports": [[320, 844], [390, 844], [1440, 900]], "states": ["ready", "recoverable-error", "no-context"], "artifactDir": "browser-artifacts-attempt2"},
+  "findings": [{"fingerprint": "qc-preview-ready-periods-abort-cycle3-attempt2-v1", "severity": "high", "confidence": "high", "taskIds": ["T-504", "T-505"]}],
+  "closedFingerprints": ["uat-local-app-page-category-closure-response-body-cycle2-v1", "qc-preview-identity-unavailable-cycle2"],
+  "notReproducedFingerprints": ["qc-app-rendered-browser-matrix-fails-synthetic-analytics-cycle2"],
+  "evidence": ["evidence.md", "browser-artifacts-attempt2/results.json", "site-npm-test-attempt2.tap", "qc-tests-attempt2.tap", "uat-tests-attempt2.tap", "controller-harness-attempt2.tap"]
+}

@@ -1,0 +1,2253 @@
+{
+  "preview": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "reviewedHead": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "previewStamp": "03c47862e320",
+  "cells": [
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 320,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "dom": 274,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 00:03\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 108.015625,
+          "h": 76.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "aria": "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+          "w": 65.328125,
+          "h": 248.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"valid\" aria-label=\"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"><span>בתוקף כולל לקראת פקיעה</span><strong>4</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "aria": "חסרים: 2; פתיחת לוח האישורים",
+          "w": 65.328125,
+          "h": 248.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"missing\" aria-label=\"חסרים: 2; פתיחת לוח האישורים\"><span>חסרים</span><strong>2</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "aria": "באיחור: 1; פתיחת לוח האישורים",
+          "w": 65.34375,
+          "h": 248.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"overdue\" aria-label=\"באיחור: 1; פתיחת לוח האישורים\"><span>באיחור</span><strong>1</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 390,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "dom": 274,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 00:03\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 134.453125,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "aria": "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+          "w": 88.65625,
+          "h": 161.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"valid\" aria-label=\"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"><span>בתוקף כולל לקראת פקיעה</span><strong>4</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "aria": "חסרים: 2; פתיחת לוח האישורים",
+          "w": 88.671875,
+          "h": 161.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"missing\" aria-label=\"חסרים: 2; פתיחת לוח האישורים\"><span>חסרים</span><strong>2</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "aria": "באיחור: 1; פתיחת לוח האישורים",
+          "w": 88.65625,
+          "h": 161.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"overdue\" aria-label=\"באיחור: 1; פתיחת לוח האישורים\"><span>באיחור</span><strong>1</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 113.34375,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "ready",
+      "direction": "rtl",
+      "width": 1440,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "dom": 274,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 00:03\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 148.890625,
+          "h": 44,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "aria": "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+          "w": 129.78125,
+          "h": 123.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"valid\" aria-label=\"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"><span>בתוקף כולל לקראת פקיעה</span><strong>4</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "aria": "חסרים: 2; פתיחת לוח האישורים",
+          "w": 129.78125,
+          "h": 123.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"missing\" aria-label=\"חסרים: 2; פתיחת לוח האישורים\"><span>חסרים</span><strong>2</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "aria": "באיחור: 1; פתיחת לוח האישורים",
+          "w": 129.78125,
+          "h": 123.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"overdue\" aria-label=\"באיחור: 1; פתיחת לוח האישורים\"><span>באיחור</span><strong>1</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 453.75,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 106.453125,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 113.453125,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 320,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "dom": 274,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 00:03\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 108.015625,
+          "h": 76.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "aria": "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+          "w": 65.328125,
+          "h": 248.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"valid\" aria-label=\"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"><span>בתוקף כולל לקראת פקיעה</span><strong>4</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "aria": "חסרים: 2; פתיחת לוח האישורים",
+          "w": 65.328125,
+          "h": 248.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"missing\" aria-label=\"חסרים: 2; פתיחת לוח האישורים\"><span>חסרים</span><strong>2</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "aria": "באיחור: 1; פתיחת לוח האישורים",
+          "w": 65.34375,
+          "h": 248.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"overdue\" aria-label=\"באיחור: 1; פתיחת לוח האישורים\"><span>באיחור</span><strong>1</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 390,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "dom": 274,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 00:03\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 134.453125,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "aria": "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+          "w": 88.65625,
+          "h": 161.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"valid\" aria-label=\"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"><span>בתוקף כולל לקראת פקיעה</span><strong>4</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "aria": "חסרים: 2; פתיחת לוח האישורים",
+          "w": 88.671875,
+          "h": 161.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"missing\" aria-label=\"חסרים: 2; פתיחת לוח האישורים\"><span>חסרים</span><strong>2</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "aria": "באיחור: 1; פתיחת לוח האישורים",
+          "w": 88.65625,
+          "h": 161.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"overdue\" aria-label=\"באיחור: 1; פתיחת לוח האישורים\"><span>באיחור</span><strong>1</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 113.34375,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "ready",
+      "direction": "ltr",
+      "width": 1440,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "dom": 274,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nעודכן: 01/12/2026 08:00\nאירועים בכל התקופות\nכלל האתרים\n8 סה״כ · 3 פתוחים\nמטה\n3 סה״כ · 1 פתוחים\nסניפים\n5 סה״כ · 2 פתוחים\nאישורים\nבתוקף כולל לקראת פקיעה\n4\nפתיחת לוח האישורים\nחסרים\n2\nפתיחת לוח האישורים\nבאיחור\n1\nפתיחת לוח האישורים\n\nנדרשים: 7 · תאריך הערכה: 01/12/2026\n\nציוד\n\n2 פריטי ציוד\n\nסיווג טיפול בתוקף / באיחור: לא זמין\n\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: 09/12/2026 00:03\nחלוקה לפי חטיבות\n8\nMilgam\n8 · 100.0%\nבניין מטה מול סניפים\nמטה\n37.5%\nסניפים\n62.5%\nמטה: 3 · 37.5%\nסניפים: 5 · 62.5%\nתמהיל קריאות מטה\nכללי\n3\nתמהיל קריאות סניפים\nכללי\n5\nממוצע ימים לסגירת קריאה – מטה\nסה״כ קריאות סגורות\n1\nממוצע זמן סגירה\n2.0 ימים\nממוצע ימים לסגירת קריאה – מטה לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t2.0\nממוצע ימים לסגירת קריאה – סניפים\nסה״כ קריאות סגורות\n2\nממוצע זמן סגירה\n3.0 ימים\nממוצע ימים לסגירת קריאה – סניפים לפי קטגוריה\nקטגוריה\tממוצע זמן סגירה (ימים)\nכללי\t3.0\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 148.890625,
+          "h": 44,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "בתוקף כולל לקראת פקיעה4פתיחת לוח האישורים",
+          "aria": "בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים",
+          "w": 129.78125,
+          "h": 123.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"valid\" aria-label=\"בתוקף כולל לקראת פקיעה: 4; פתיחת לוח האישורים\"><span>בתוקף כולל לקראת פקיעה</span><strong>4</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "חסרים2פתיחת לוח האישורים",
+          "aria": "חסרים: 2; פתיחת לוח האישורים",
+          "w": 129.78125,
+          "h": 123.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"missing\" aria-label=\"חסרים: 2; פתיחת לוח האישורים\"><span>חסרים</span><strong>2</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "באיחור1פתיחת לוח האישורים",
+          "aria": "באיחור: 1; פתיחת לוח האישורים",
+          "w": 129.78125,
+          "h": 123.15625,
+          "html": "<button class=\"permit-metric\" type=\"button\" data-permit=\"overdue\" aria-label=\"באיחור: 1; פתיחת לוח האישורים\"><span>באיחור</span><strong>1</strong><small>פתיחת לוח האישורים</small></button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 453.75,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 106.453125,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 113.453125,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 200
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+          "status": 200
+        }
+      ],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "dom": 81,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תקופות הדיווח. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 108.015625,
+          "h": 76.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        },
+        {
+          "text": "נסה שוב",
+          "aria": null,
+          "w": 88.453125,
+          "h": 44,
+          "html": "<button class=\"button button-primary\" data-action=\"retry\" type=\"button\">נסה שוב</button>"
+        }
+      ],
+      "targetViolations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 500
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 500
+        }
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 32}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failed": []
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "dom": 81,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תקופות הדיווח. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 134.453125,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 113.34375,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        },
+        {
+          "text": "נסה שוב",
+          "aria": null,
+          "w": 88.453125,
+          "h": 44,
+          "html": "<button class=\"button button-primary\" data-action=\"retry\" type=\"button\">נסה שוב</button>"
+        }
+      ],
+      "targetViolations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 500
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 500
+        }
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 32}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failed": []
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "dom": 81,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תקופות הדיווח. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 148.890625,
+          "h": 44,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 453.75,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 106.453125,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 113.453125,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        },
+        {
+          "text": "נסה שוב",
+          "aria": null,
+          "w": 88.453125,
+          "h": 44,
+          "html": "<button class=\"button button-primary\" data-action=\"retry\" type=\"button\">נסה שוב</button>"
+        }
+      ],
+      "targetViolations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 500
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 500
+        }
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 32}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failed": []
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 304,
+        "clientWidth": 304,
+        "dom": 81,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תקופות הדיווח. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 108.015625,
+          "h": 76.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 90,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 246,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        },
+        {
+          "text": "נסה שוב",
+          "aria": null,
+          "w": 88.453125,
+          "h": 44,
+          "html": "<button class=\"button button-primary\" data-action=\"retry\" type=\"button\">נסה שוב</button>"
+        }
+      ],
+      "targetViolations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 500
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 500
+        }
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 32}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failed": []
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 374,
+        "clientWidth": 374,
+        "dom": 81,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תקופות הדיווח. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 134.453125,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 113.328125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 113.34375,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 316,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        },
+        {
+          "text": "נסה שוב",
+          "aria": null,
+          "w": 88.453125,
+          "h": 44,
+          "html": "<button class=\"button button-primary\" data-action=\"retry\" type=\"button\">נסה שוב</button>"
+        }
+      ],
+      "targetViolations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 500
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 500
+        }
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 32}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failed": []
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 1424,
+        "clientWidth": 1424,
+        "dom": 81,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nמחובר ל-SimplyLog\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nלא ניתן לטעון את תמונת המצב. נסו שוב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\n!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תקופות הדיווח. אפשר לנסות שוב.\n\nנסה שוב\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 148.890625,
+          "h": 44,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 453.734375,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 453.75,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 106.453125,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 113.453125,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        },
+        {
+          "text": "נסה שוב",
+          "aria": null,
+          "w": 88.453125,
+          "h": 44,
+          "html": "<button class=\"button button-primary\" data-action=\"retry\" type=\"button\">נסה שוב</button>"
+        }
+      ],
+      "targetViolations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ],
+      "requests": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "body": "{}"
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "body": null
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "body": "{}"
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}"
+        }
+      ],
+      "responses": [
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+          "status": 500
+        },
+        {
+          "method": "GET",
+          "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+          "status": 500
+        },
+        {
+          "method": "POST",
+          "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+          "status": 500
+        }
+      ],
+      "errors": [
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+        "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByMonth, status: 500, bodyBytes: 32}",
+        "[milgam-dashboard.machine] Service failed {successType: PERIODS_LOADED, requestId: 1, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+      ],
+      "failed": []
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 320,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "dom": 79,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 114.0625,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 95.328125,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 95.328125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 95.34375,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 262,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 262,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [],
+      "responses": [],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 390,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "dom": 79,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 140.5,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 118.65625,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 118.671875,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 118.65625,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 332,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 332,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [],
+      "responses": [],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "no-context",
+      "direction": "rtl",
+      "width": 1440,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "dom": 79,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 148.890625,
+          "h": 44,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 459.0625,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 459.078125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 459.0625,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 106.453125,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 113.453125,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [],
+      "responses": [],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 320,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "dom": 79,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 114.0625,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 95.328125,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 95.328125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 95.34375,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 262,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 262,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [],
+      "responses": [],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 390,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "dom": 79,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 140.5,
+          "h": 57.59375,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 118.65625,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 118.671875,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 118.65625,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 332,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 332,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [],
+      "responses": [],
+      "errors": [],
+      "failed": []
+    },
+    {
+      "mode": "no-context",
+      "direction": "ltr",
+      "width": 1440,
+      "footer": "גרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם",
+      "metrics": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "dom": 79,
+        "longTasks": 0,
+        "bodyText": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\nממתין לחיבור מאובטח\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nמתאריך\nעד תאריך (כולל)\nהחלת טווח\nרענון נתונים\nעדכון אחרון: טרם בוצע רענון\nמתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.\n\nגרסה\n03c47862e320 (תצוגה מקדימה)\nעדכון אחרון\n8.12.2026, 21:41\nתאריך שחרור\nטרם פורסם"
+      },
+      "buttons": [
+        {
+          "text": "רענון תמונת מצב",
+          "aria": null,
+          "w": 148.890625,
+          "h": 44,
+          "html": "<button id=\"snapshot-refresh\" class=\"button\" type=\"button\">רענון תמונת מצב</button>"
+        },
+        {
+          "text": "הנהלה",
+          "aria": null,
+          "w": 459.0625,
+          "h": 44,
+          "html": "<button id=\"tab-management\" role=\"tab\" type=\"button\" aria-selected=\"true\" aria-controls=\"panel-management\" tabindex=\"0\" data-dashboard-tab=\"management\">הנהלה</button>"
+        },
+        {
+          "text": "ציוד",
+          "aria": null,
+          "w": 459.078125,
+          "h": 44,
+          "html": "<button id=\"tab-equipment\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-equipment\" tabindex=\"-1\" data-dashboard-tab=\"equipment\">ציוד</button>"
+        },
+        {
+          "text": "אישורים",
+          "aria": null,
+          "w": 459.0625,
+          "h": 44,
+          "html": "<button id=\"tab-approvals\" role=\"tab\" type=\"button\" aria-selected=\"false\" aria-controls=\"panel-approvals\" tabindex=\"-1\" data-dashboard-tab=\"approvals\">אישורים</button>"
+        },
+        {
+          "text": "החלת טווח",
+          "aria": null,
+          "w": 106.453125,
+          "h": 44,
+          "html": "<button id=\"apply-range\" class=\"button button-primary\" type=\"button\" disabled=\"\">החלת טווח</button>"
+        },
+        {
+          "text": "רענון נתונים",
+          "aria": null,
+          "w": 113.453125,
+          "h": 44,
+          "html": "<button id=\"refresh-button\" class=\"button\" type=\"button\" disabled=\"\">רענון נתונים</button>"
+        }
+      ],
+      "targetViolations": [],
+      "requests": [],
+      "responses": [],
+      "errors": [],
+      "failed": []
+    }
+  ],
+  "targetViolations": [
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 320,
+      "violations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ]
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 390,
+      "violations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ]
+    },
+    {
+      "mode": "error",
+      "direction": "rtl",
+      "width": 1440,
+      "violations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ]
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 320,
+      "violations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ]
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 390,
+      "violations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ]
+    },
+    {
+      "mode": "error",
+      "direction": "ltr",
+      "width": 1440,
+      "violations": [
+        {
+          "text": "נסו שוב",
+          "aria": null,
+          "w": 60.453125,
+          "h": 21,
+          "html": "<button class=\"link-button\" data-snapshot-retry=\"\" type=\"button\">נסו שוב</button>"
+        }
+      ]
+    }
+  ]
+}

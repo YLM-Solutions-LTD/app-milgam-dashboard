@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "role": "ui-designer",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "previewUrl": "https://af3639ff.app-milgam-dashboard.pages.dev",
+  "reviewedHead": "03c47862e320c73db39d3f714007eea7231ba49f",
+  "previewStamp": "03c47862e320",
+  "summary": "Exact preview review passed the completed real-SDK, synthetic-fixture, responsive, accessibility, visual, console/network, and footer checks. No application defects were found.",
+  "findings": [],
+  "evidence": [
+    "runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/controller-harness.tap",
+    "runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/site-tests.tap",
+    "runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/qc-browser-matrix-rerun.tap",
+    "runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/uat-tests.tap",
+    "runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/preview-matrix.json",
+    "runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/screenshots/"
+  ],
+  "reproduction": "Run the recorded commands from the exact role-run artifacts; the completed preview matrix uses the exact controller preview URL and the packaged real SDK/GuestBridge with synthetic intercepted API responses.",
+  "notes": [
+    "The initial app-root QC matrix hit its 30-second bound; the corrected 120-second rerun passed.",
+    "A disposable harness iframe-sizing issue was corrected and the completed 18-cell preview evidence was regenerated.",
+    "An additional 401 extension was stopped at user instruction before completion; no application result was inferred from it.",
+    "This is QC evidence only; no release authorization or controller completion is claimed."
+  ]
+}

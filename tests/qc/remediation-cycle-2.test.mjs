@@ -47,14 +47,14 @@ test("T-303/T-304: terminal 401/403 retains last-good facts and blocks every ret
     const controller = createSnapshotController({
       client: {},
       initialData: lastGood,
-      load: async () => { effects += 1; throw { kind: "http", status, dataset: "currentPermits" }; }
+      load: async () => { effects += 1; throw { kind: "http", status, dataset: "permitsDashboard" }; }
     });
     await controller.refresh();
     const denied = controller.getState();
-    assert.equal(denied.status, "stale");
-    assert.equal(denied.data, lastGood);
+    assert.equal(denied.status, "revoked");
+    assert.equal(denied.data, null);
     assert.equal(denied.terminalAuthorization, true);
-    assert.deepEqual(denied.error, { kind: "http", status, dataset: "currentPermits" });
+    assert.deepEqual(denied.error, { kind: "http", status, dataset: "permitsDashboard" });
     await Promise.all(Array.from({ length: 20 }, () => controller.refresh()));
     assert.equal(effects, 1);
   }

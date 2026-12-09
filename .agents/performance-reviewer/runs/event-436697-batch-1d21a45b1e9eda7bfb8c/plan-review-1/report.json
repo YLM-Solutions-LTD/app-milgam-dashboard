@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "plan-review",
+  "cycle": 1,
+  "processAttempt": 1,
+  "role": "performance-reviewer",
+  "verdict": "approve_with_findings",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "summary": "Plan revision 11 is structurally ready from the performance lens and preserves the exact frozen action order, numeric browser/API budgets, high-volume cases, real SDK/host harness, truthful all-state footer, observable revocation distinction, complete local test inventory, and deferred exact-preview identity. One plan-level gap remains: automatic retry/backoff and refresh/debounce burst limits are unspecified. No execution or preview evidence is claimed.",
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json",
+    "/workspace/.simplyvibe/input/pending-actions.json",
+    "/workspace/.simplyvibe/input/event.json",
+    "/workspace/.simplyvibe/input/controller-host-harness/README.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/planning-1/report.json",
+    "evidence.md"
+  ],
+  "findings": [
+    {
+      "fingerprint": "perf:plan:retry-and-refresh-burst-policy-unspecified:v1",
+      "title": "Automatic retry and refresh-burst bounds are unspecified",
+      "severity": "medium",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-503", "T-504", "T-505"],
+      "status": "open",
+      "evidence": "The plan registers concurrency, payload, row, DOM, render, long-task, footer, and viewport maxima and requires endpoint single-flight, but does not specify a finite automatic retry count/backoff or a measurable sequential refresh/debounce burst budget.",
+      "reproduction": "Inspect shared plan.md and tasks.json for retry, backoff, debounce, or refresh-burst maxima; no explicit bound is present. Add zero or finite bounded retries with backoff and a deterministic refresh-burst/debounce case, then measure it in the local gates."
+    },
+    {
+      "fingerprint": "perf:plan:exact-preview-identity-deferred:v1",
+      "title": "Exact candidate preview performance evidence is deferred",
+      "severity": "info",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-505"],
+      "status": "deferred_to_preview_review",
+      "evidence": "No exact new preview URL, candidate/head, runtime/asset stamp, or capture timestamp is supplied; the plan explicitly requires those bindings later.",
+      "reproduction": "Attempt to bind a performance result to an exact preview from the supplied inputs; no current candidate identity exists. At preview review, reject unbound or mismatched evidence."
+    }
+  ],
+  "footer": {
+    "allStates": true,
+    "requiredFields": ["Version", "Last update", "Release date"],
+    "previewValues": {"Version": "Preview", "Release date": "Not released"},
+    "malformedMetadata": "Unavailable",
+    "performanceAssessment": "One in-flow footer, zero overflow at 320x844/390x844/1440x900 in RTL/LTR, and no network/auth effects are required; not runtime-measured in this plan review."
+  },
+  "execution": {
+    "performed": false,
+    "reason": "Plan-review stage; no application source or tests were changed or run, and no exact preview identity was available."
+  }
+}

@@ -1,0 +1,15 @@
+TAP version 13
+# Subtest: T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+ok 1 - T-504/T-505: real app page matrix uses GuestBridge, synthetic APIs, footer, accessibility and responsive checks
+  ---
+  duration_ms: 39645.779232
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 39899.660498

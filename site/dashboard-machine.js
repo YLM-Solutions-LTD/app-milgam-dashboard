@@ -145,15 +145,21 @@ export function createDashboardMachine(XState, dependencies = {}) {
         serverError: recoverableErrorState,
         networkError: recoverableErrorState,
         invalidResponse: recoverableErrorState,
-        error: recoverableErrorState
+        error: recoverableErrorState,
+        authorizationRevoked: { type: "final" }
       },
       on: {
-        HOST_CONTEXT_RECEIVED: {
+      HOST_CONTEXT_RECEIVED: {
           target: "loadingPeriods",
+          cond: "isNewRuntime",
           actions: "storeRuntime"
         },
         HOST_CONTEXT_REVOKED: {
           target: "awaitingHost",
+          actions: "clearRuntime"
+        },
+        AUTHORIZATION_REVOKED: {
+          target: "authorizationRevoked",
           actions: "clearRuntime"
         }
       }
@@ -171,7 +177,11 @@ export function createDashboardMachine(XState, dependencies = {}) {
           client: () => null,
           error: () => null,
           requestStage: () => null,
-          hostTimedOut: () => false
+          hostTimedOut: () => false,
+          data: () => null,
+          periods: () => [],
+          selectedRange: () => null,
+          refreshedAt: () => null
         }),
         clearError: assign({ error: () => null, emptyReason: () => null }),
         startPeriodsRequest: assign((context) => ({
@@ -203,6 +213,9 @@ export function createDashboardMachine(XState, dependencies = {}) {
       },
       guards: {
         hasNoRuntime: (context) => context.runtime === null,
+        isNewRuntime: (context, event) => context.runtime === null
+          || context.runtime.ApiAddress !== event.context?.ApiAddress
+          || context.runtime.Token?.access_token !== event.context?.Token?.access_token,
         isCurrentRequest: (context, event) => event.requestId === context.requestId,
         isCurrentEmptyDashboardResult: (context, event) => (
           event.requestId === context.requestId && event.result.isEmpty

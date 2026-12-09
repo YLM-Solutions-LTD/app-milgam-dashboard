@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 2,
+  "processAttempt": 2,
+  "role": "qc-tester",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "acknowledgedActionIds": [583618, 584366, 584470, 584539],
+  "verdict": "reject",
+  "outcome": "blocked",
+  "counts": {
+    "site": {"passed": 73, "failed": 1, "skipped": 0, "total": 74},
+    "qc": {"passed": 66, "failed": 0, "skipped": 0, "total": 66},
+    "uat": {"passed": 43, "failed": 0, "skipped": 0, "total": 43},
+    "controllerHarness": {"passed": 2, "failed": 0, "skipped": 0, "total": 2},
+    "syntheticBrowser": {"passed": 1, "failed": 0, "skipped": 0, "total": 1}
+  },
+  "findings": [
+    {
+      "fingerprint": "qc-site-current-snapshot-obsolete-permit-fixture-v1",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-503", "T-505"],
+      "title": "Required site suite retains obsolete permit fixture",
+      "evidence": "site 73/74; site/tests/current-snapshot.test.js:19-35 expects the superseded GET/chart contract and fails current permit validation.",
+      "reproduction": "cd /workspace/src/apps/milgam-dashboard/site && npm test"
+    },
+    {
+      "fingerprint": "qc-app-rendered-browser-matrix-unavailable-local-v1",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-504", "T-505"],
+      "title": "Complete local app browser matrix unavailable",
+      "evidence": "Only the real-SDK synthetic host seam was exercised; the app matrix for all required viewports, directions, states, footer, accessibility, visual, console/network and performance evidence was not completed.",
+      "reproduction": "Run the controller-supplied app browser harness against synthetic fixtures at 320x844, 390x844, 768px and 1440x900 in RTL/LTR with guaranteed teardown."
+    },
+    {
+      "fingerprint": "qc-preview-identity-unavailable-cycle2",
+      "severity": "high",
+      "confidence": "high",
+      "taskIds": ["T-501", "T-505"],
+      "title": "Exact future preview identity unavailable",
+      "evidence": "No controller-supplied preview URL/SHA/runtime identity was provided.",
+      "reproduction": "Bind final preview-review artifacts to the exact controller URL, candidate/SHA, runtime stamp and capture timestamp; identity is absent in this local stage.",
+      "status": "deferred_to_preview_review"
+    }
+  ],
+  "evidence": [
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/evidence.md",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/inventory.txt",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/site-tests.tap",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/qc-tests.tap",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/uat-tests.tap",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/controller-harness.tap",
+    "runs/event-436697-batch-127d98a315459d9dc6f2/test-authoring-2/browser-synthetic.log"
+  ]
+}

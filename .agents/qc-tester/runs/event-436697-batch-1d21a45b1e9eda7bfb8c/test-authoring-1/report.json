@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "test-authoring",
+  "cycle": 1,
+  "role": "qc-tester",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "counts": {
+    "suitePassed": 195,
+    "suiteFailed": 0,
+    "suiteSkipped": 0,
+    "suiteCancelled": 0,
+    "sitePassed": 74,
+    "qcPassed": 69,
+    "uatPassed": 50,
+    "controllerHarnessPassed": 2,
+    "browserMatrixCellsPassed": 18,
+    "browserAnalyticsCasesPassed": 12,
+    "browserRevocationCasesPassed": 1,
+    "observedMaxLiveDomNodes": 274,
+    "observedLongTasks": 0
+  },
+  "changedTestFiles": [],
+  "reusableQcHarnesses": [
+    "/workspace/src/apps/milgam-dashboard/tests/qc/app-page-browser-matrix.test.mjs",
+    "/workspace/src/apps/milgam-dashboard/tests/qc/app-page-analytics-negative.test.mjs",
+    "/workspace/src/apps/milgam-dashboard/tests/qc/app-page-revocation.test.mjs"
+  ],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-1/evidence.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-1/inventory-fresh.txt",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-1/browser-artifacts-fresh/matrix/matrix.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-1/browser-artifacts-fresh/analytics/analytics-negative.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/test-authoring-1/browser-artifacts-fresh/revocation/revocation.json"
+  ],
+  "findings": [
+    {
+      "fingerprint": "qc-preview-identity-deferred-event-436697-batch-1d21a45b1e9eda7bfb8c",
+      "title": "Exact future preview identity unavailable at local stage",
+      "severity": "low",
+      "confidence": "high",
+      "status": "deferred_not_local_blocker",
+      "taskIds": ["T-501", "T-505"],
+      "reproduction": "At preview-review, require the exact controller-supplied preview URL, candidate/head, runtime/asset stamp, capture timestamp, and task-bound evidence."
+    }
+  ],
+  "limitations": [
+    "Local approval is scoped only to synthetic local fixtures and this test-authoring stage.",
+    "Preview review, release authorization, deployment, lifecycle completion, and action completion are not claimed."
+  ]
+}

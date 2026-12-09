@@ -1,0 +1,5 @@
+--- inventory counts ---
+site=13
+qc=7
+uat=5
+spec=

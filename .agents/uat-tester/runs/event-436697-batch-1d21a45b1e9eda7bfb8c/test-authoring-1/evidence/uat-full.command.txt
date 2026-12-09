@@ -1,0 +1,2 @@
+COMMAND=node --test --test-concurrency=1 tests/uat/app-page-browser.uat.test.mjs tests/uat/current-snapshot.uat.test.mjs tests/uat/native-permits-workflows.test.mjs tests/uat/range-footer.uat.test.mjs tests/uat/remediation-cycle-2.uat.test.mjs tests/uat/three-dashboard.uat.test.mjs tests/uat/verified-host-bridge.uat.test.mjs
+CWD=/workspace/src/apps/milgam-dashboard

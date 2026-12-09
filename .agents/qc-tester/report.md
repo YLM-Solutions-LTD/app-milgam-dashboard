@@ -1,14 +1,24 @@
 {
   "schemaVersion": 1,
-  "batchKey": "event-436697-batch-b48436fc6cafd492b70f",
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
   "appName": "milgam-dashboard",
-  "stage": "test-authoring",
-  "cycle": 2,
+  "stage": "implementation-planning",
+  "cycle": 1,
   "processAttempt": 1,
-  "outcome": "ready",
-  "handledActionIds": [570021],
-  "includeDescription": false,
-  "roles": [{"role":"qc-tester","verdict":"approve","taskIds":["T-301","T-302","T-303","T-304","T-305"],"evidence":["tests/qc/remediation-cycle-2.test.mjs",".agents/qc-tester/runs/event-436697-batch-b48436fc6cafd492b70f/test-authoring-2/evidence.md"]}],
-  "summary": "Deterministic cycle-2 QC passes: site 72/72, QC 49/49, standalone UAT 33/33, harness 2/2; exact deployed-browser verification remains prohibited and unclaimed.",
-  "findings": [{"fingerprint":"qc-concurrent-suite-performance-contention-v1","severity":"info","confidence":"high","taskIds":["T-304"],"status":"non_blocking_test_execution_observation","evidence":"One non-configured parallel run failed the 100ms mapper budget at 184.316ms; the required standalone UAT command passed 33/33 at 24.505ms."}]
+  "role": "qc-tester",
+  "verdict": "approve_with_findings",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "outcome": "planning_ready_with_implementation_requirements",
+  "summary": "Defined concrete later QC/test-authoring coverage for every acceptance criterion, including the real-SDK host harness, synthetic API fixtures, complete browser matrix, accessibility, visual, responsive, console/network, footer, lifecycle, and performance gates. No tests were authored or executed in planning.",
+  "evidence": [
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-1/approach.md",
+    ".agents/qc-tester/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/implementation-planning-1/evidence.md"
+  ],
+  "findings": [
+    {"fingerprint":"qc-baseline-category-closure-empty-response-v1","severity":"high","confidence":"high","status":"open_baseline_requirement","taskIds":["T-504","T-505"]},
+    {"fingerprint":"qc-baseline-performance-budgets-unmeasured-v1","severity":"high","confidence":"high","status":"open_baseline_requirement","taskIds":["T-502","T-504","T-505"]},
+    {"fingerprint":"qc-preview-identity-deferred-v1","severity":"info","confidence":"high","status":"deferred_not_local_blocker","taskIds":["T-501","T-505"]}
+  ],
+  "scope": "Planning only; source, shared board, controller inputs, other role homes, preview, provider/lifecycle state, and Git untouched. No controller completion or release approval claimed."
 }

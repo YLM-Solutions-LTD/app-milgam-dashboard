@@ -1,0 +1,4 @@
+cd /workspace/src/apps/milgam-dashboard/site && npm test
+cd /workspace/src/apps/milgam-dashboard/site && node --test tests/qc/*.test.js tests/qc/*.test.mjs
+cd /workspace/src/apps/milgam-dashboard/site && node --test tests/uat/*.test.mjs
+cd /workspace/src/apps/milgam-dashboard/site && node --test /workspace/.simplyvibe/input/controller-host-harness/host-fixture.test.mjs

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 1,
+  "processAttempt": 2,
+  "outcome": "rejected",
+  "summary": "Exact preview UI review rejects the candidate because an observable in-flight 403 leaves the dashboard in host-waiting UI instead of a distinct terminal revoked/authorization state. RTL/LTR responsive ready, error, no-context, and truthful footer checks otherwise passed in the reviewed cells. Exact-preview permit navigation was not claimed because the bounded unmodified-harness probe did not complete.",
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565],
+  "includeDescription": false,
+  "roles": [{
+    "role": "ui-designer",
+    "verdict": "reject",
+    "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+    "evidence": [
+      "/workspace/src/apps/milgam-dashboard/.agents/ui-designer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/identity.md",
+      "/workspace/src/apps/milgam-dashboard/.agents/ui-designer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/review.md",
+      "/workspace/src/apps/milgam-dashboard/.agents/ui-designer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/playwright-results.json",
+      "/workspace/src/apps/milgam-dashboard/.agents/ui-designer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/auth-rtl-390.png",
+      "/workspace/src/apps/milgam-dashboard/.agents/ui-designer/runs/event-436697-batch-1d21a45b1e9eda7bfb8c/preview-review-1/evidence/imagegen-reference.png"
+    ]
+  }],
+  "findings": [{
+    "fingerprint": "ui:preview-revocation-terminal-state-missing-v1",
+    "role": "ui-designer",
+    "title": "Observable authorization failure renders host-waiting UI instead of terminal revoked state",
+    "severity": "high",
+    "confidence": "high",
+    "taskIds": ["T-501", "T-504", "T-505"],
+    "status": "open",
+    "evidence": "In the exact preview with a synthetic in-flight 403, the visible header is 'ממתין לחיבור מאובטח' and the dashboard status is 'מתחבר ל-SimplyLog / ממתין להקשר מארח מאומת'. Snapshot data is cleared and controls are disabled, but no distinct terminal revoked/authorization state is presented. See evidence/review.md, evidence/playwright-results.json, and evidence/auth-rtl-390.png.",
+    "reproduction": "Run the exact-preview Playwright auth fixture with an in-flight synthetic 403, then inspect the header and main status after the response. Do not use silent detach; the 403 is the observable signal."
+  }],
+  "limitations": [
+    "The unmodified controller-owned harness permit activation probe exceeded the bounded run and was torn down; no exact-preview permit navigation pass is claimed.",
+    "The fresh ImageGen image is a non-runtime design reference and does not override written acceptance criteria.",
+    "This role report does not claim controller completion, deployment, release approval, or tenant authorization."
+  ]
+}

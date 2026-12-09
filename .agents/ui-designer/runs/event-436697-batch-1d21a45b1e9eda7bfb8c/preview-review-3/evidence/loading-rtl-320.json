@@ -1,0 +1,58 @@
+{
+  "mode": "loading",
+  "status": 200,
+  "dir": "rtl",
+  "viewport": {
+    "width": 320,
+    "height": 844
+  },
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "head": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+  "httpStatus": 200,
+  "footerCount": 1,
+  "footer": "\n      \n        גרסהלא זמין\n        עדכון אחרוןלא זמין\n        תאריך שחרורלא זמין\n      \n    ",
+  "metrics": {
+    "dir": "rtl",
+    "scrollWidth": 304,
+    "clientWidth": 304,
+    "dom": 53
+  },
+  "requests": [
+    {
+      "key": "events",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search"
+    },
+    {
+      "key": "permits",
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard"
+    },
+    {
+      "key": "equipment",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search"
+    },
+    {
+      "key": "periods",
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search"
+    }
+  ],
+  "errors": [],
+  "focus": {
+    "tag": "A",
+    "outline": "rgb(239, 141, 34) solid 3px",
+    "boxShadow": "none",
+    "rect": {
+      "w": 150.890625,
+      "h": 39.78125
+    }
+  },
+  "permits": 0,
+  "nav": null,
+  "revocation": null,
+  "text": "דלגו לתוכן הראשי\nM\n\nSimplyLog\n\nדשבורד קריאות מילגם\n\nללא תלות בחודש הנבחר\n\nתמונת מצב נוכחית\nרענון תמונת מצב\nהנהלה\nציוד\nאישורים\nדשבורד הנהלה\n\nמדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n\nגרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+  "aria": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+  "screenshot": "/tmp/milgam-ui-preview-3-GwwHqd/loading-rtl-320.png"
+}

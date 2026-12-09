@@ -1,0 +1,418 @@
+[
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "empty",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"התקבלה תשובה לא תקינה\" [level=2]\n    - paragraph: הנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 69.5,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyBytes": 0,
+        "jsonShape": null
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByDivision, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardSummary, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "malformed",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"התקבלה תשובה לא תקינה\" [level=2]\n    - paragraph: הנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 59,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyBytes": 10,
+        "jsonShape": null
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 10}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "schema-invalid",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"התקבלה תשובה לא תקינה\" [level=2]\n    - paragraph: הנתונים עבור תמהיל הקטגוריות אינם שלמים או אינם תואמים לחוזה הדוח.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 59.19999998807907,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyBytes": 42,
+        "jsonShape": {
+          "object": true,
+          "hasItems": true,
+          "totalCount": "not-an-integer"
+        }
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "http-error",
+    "state": "!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת תמהיל הקטגוריות. אפשר לנסות שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"שגיאת שרת\" [level=2]\n    - paragraph: אירעה שגיאה בעת הפקת תמהיל הקטגוריות. אפשר לנסות שוב.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 63.900000005960464,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+        "status": 500,
+        "contentType": "application/json",
+        "bodyBytes": 32,
+        "jsonShape": {
+          "object": true,
+          "hasItems": false,
+          "totalCount": null
+        }
+      }
+    ],
+    "expectedConsoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardByCategory, status: 500, bodyBytes: 32}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardByCategory/Search",
+    "kind": "abort",
+    "state": "!\nבעיית תקשורת\n\nלא ניתן להגיע אל תמהיל הקטגוריות. בדקו את החיבור ונסו שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"בעיית תקשורת\" [level=2]\n    - paragraph: לא ניתן להגיע אל תמהיל הקטגוריות. בדקו את החיבור ונסו שוב.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 52.69999998807907,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [],
+    "expectedConsoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "[milgam-dashboard.api] Network error {dataset: MilgamDashboardByCategory, kind: network}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: network, errorStatus: null}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "empty",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"התקבלה תשובה לא תקינה\" [level=2]\n    - paragraph: הנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 53.89999997615814,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyBytes": 0,
+        "jsonShape": null
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "malformed",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"התקבלה תשובה לא תקינה\" [level=2]\n    - paragraph: הנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 59.20000001788139,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyBytes": 10,
+        "jsonShape": null
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 10}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "schema-invalid",
+    "state": "!\nהתקבלה תשובה לא תקינה\n\nהנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"התקבלה תשובה לא תקינה\" [level=2]\n    - paragraph: הנתונים עבור זמני סגירה לפי קטגוריה אינם שלמים או אינם תואמים לחוזה הדוח.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 50.19999998807907,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 200,
+        "contentType": "application/json",
+        "bodyBytes": 42,
+        "jsonShape": {
+          "object": true,
+          "hasItems": true,
+          "totalCount": "not-an-integer"
+        }
+      }
+    ],
+    "expectedConsoleErrors": [
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "http-error",
+    "state": "!\nשגיאת שרת\n\nאירעה שגיאה בעת הפקת זמני סגירה לפי קטגוריה. אפשר לנסות שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"שגיאת שרת\" [level=2]\n    - paragraph: אירעה שגיאה בעת הפקת זמני סגירה לפי קטגוריה. אפשר לנסות שוב.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 70.5,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [
+      {
+        "method": "POST",
+        "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+        "status": 500,
+        "contentType": "application/json",
+        "bodyBytes": 32,
+        "jsonShape": {
+          "object": true,
+          "hasItems": false,
+          "totalCount": null
+        }
+      }
+    ],
+    "expectedConsoleErrors": [
+      "Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+      "[milgam-dashboard.api] HTTP error {dataset: MilgamDashboardClosureByCategory, status: 500, bodyBytes: 32}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: http, errorStatus: 500}"
+    ]
+  },
+  {
+    "route": "/api/Entity/MilgamDashboardClosureByCategory/Search",
+    "kind": "abort",
+    "state": "!\nבעיית תקשורת\n\nלא ניתן להגיע אל זמני סגירה לפי קטגוריה. בדקו את החיבור ונסו שוב.\n\nנסה שוב",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "rendered": {
+      "accessibility": "- link \"דלגו לתוכן הראשי\":\n  - /url: \"#main-content\"\n- banner:\n  - paragraph: SimplyLog\n  - heading \"דשבורד קריאות מילגם\" [level=1]\n  - status: מחובר ל-SimplyLog\n- main:\n  - region \"תמונת מצב נוכחית\":\n    - paragraph: ללא תלות בחודש הנבחר\n    - heading \"תמונת מצב נוכחית\" [level=2]\n    - button \"רענון תמונת מצב\"\n    - status:\n      - text: לא ניתן לטעון את תמונת המצב.\n      - button \"נסו שוב\"\n  - navigation \"בחירת דשבורד\":\n    - tablist:\n      - tab \"הנהלה\" [selected]\n      - tab \"ציוד\"\n      - tab \"אישורים\"\n  - tabpanel \"הנהלה\":\n    - heading \"דשבורד הנהלה\" [level=2]\n    - paragraph: מדדי הקריאות המאומתים מוצגים לפי התקופה שנבחרה. מדדי SLA והמגמה החדשים יוצגו לאחר אישור חוזה הדוחות והגדרות החישוב.\n    - region \"בחירת תקופה\":\n      - text: מתאריך\n      - textbox \"מתאריך\": 2026-11-01\n      - text: עד תאריך (כולל)\n      - textbox \"עד תאריך (כולל)\": 2026-11-30\n      - button \"החלת טווח\"\n      - button \"רענון נתונים\"\n      - text: \"עדכון אחרון: טרם בוצע רענון\"\n    - heading \"בעיית תקשורת\" [level=2]\n    - paragraph: לא ניתן להגיע אל זמני סגירה לפי קטגוריה. בדקו את החיבור ונסו שוב.\n    - button \"נסה שוב\"\n- contentinfo \"פרטי גרסה\":\n  - term: \"גרסה:\"\n  - definition: לא זמין\n  - term: \"עדכון אחרון:\"\n  - definition: לא זמין\n  - term: \"תאריך שחרור:\"\n  - definition: לא זמין",
+      "metrics": {
+        "domNodes": 81,
+        "domContentLoadedMs": 51.79999998211861,
+        "resourceCount": 27,
+        "longTasks": [],
+        "viewport": {
+          "width": 374,
+          "height": 802
+        }
+      }
+    },
+    "observedResponses": [],
+    "expectedConsoleErrors": [
+      "Failed to load resource: net::ERR_FAILED",
+      "[milgam-dashboard.api] Network error {dataset: MilgamDashboardClosureByCategory, kind: network}",
+      "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: network, errorStatus: null}"
+    ]
+  }
+]

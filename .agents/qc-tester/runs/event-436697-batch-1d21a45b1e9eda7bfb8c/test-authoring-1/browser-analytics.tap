@@ -1,0 +1,15 @@
+TAP version 13
+# Subtest: T-504/T-505: category and closure app-page bodies reject every invalid fixture
+ok 1 - T-504/T-505: category and closure app-page bodies reject every invalid fixture
+  ---
+  duration_ms: 16483.185793
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 16749.910198

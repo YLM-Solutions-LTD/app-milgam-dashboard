@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-127d98a315459d9dc6f2",
+  "appName": "milgam-dashboard",
+  "stage": "remediation-planning",
+  "cycle": 2,
+  "attempt": 1,
+  "role": "planner",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539],
+  "evidence": [
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/plan.md",
+    "/workspace/src/apps/milgam-dashboard/.agents/shared/tasks.json",
+    "/workspace/src/apps/milgam-dashboard/.agents/planner/runs/event-436697-batch-127d98a315459d9dc6f2/remediation-planning-2/evidence/plan-validation.md"
+  ],
+  "findings": [
+    {"fingerprint":"uat-403-equipment-breakdown-raw-id-expectation-v1","severity":"high","taskIds":["T-502","T-505"],"status":"future-test-authoring"},
+    {"fingerprint":"qc-403-equipment-id-detail-assertion-v1","severity":"high","taskIds":["T-502","T-505"],"status":"future-cross-suite-alignment"},
+    {"fingerprint":"milgam-implementer-verified-sdk-bootstrap-gap-v1","severity":"high","taskIds":["T-501","T-504","T-505"],"status":"future-implementation"},
+    {"fingerprint":"milgam-implementer-contract-gates-equipment-approval-v1","severity":"high","taskIds":["T-502","T-503","T-505"],"status":"future-contract-verification"},
+    {"fingerprint":"performance-plan-equipment-approval-performance-budgets-undefined-v1","severity":"medium","taskIds":["T-501","T-502","T-503","T-504","T-505"],"status":"future-budget-registration"},
+    {
+      "fingerprint":"qc-preview-identity-unavailable-cycle2",
+      "role":"qc-tester",
+      "severity":"high",
+      "confidence":"high",
+      "taskIds":["T-501","T-505"],
+      "status":"deferred-to-final-preview-review",
+      "evidence":"The frozen remediation input supplies no exact controller-published preview URL/identity, candidate binding, asset/runtime identity, or capture timestamp. Synthetic fixtures cannot substitute for deployed-preview identity.",
+      "reproduction":"When the controller publishes the candidate, bind the preview identity and candidate/runtime evidence, then run the final RTL/LTR browser matrix at 320x844, 390x844, and 1440x900. Until then, record unavailable and do not claim preview or release readiness."
+    }
+  ],
+  "execution": {"performed":false,"reason":"Planning-only stage; no source or tests were implemented or run, and no preview/lifecycle/provider operation was performed.","taskBoardValidation":"pass"},
+  "readiness":"implementation-ready; final preview and release obligations remain"
+}

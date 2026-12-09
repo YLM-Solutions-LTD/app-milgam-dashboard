@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "batchKey": "event-436697-batch-1d21a45b1e9eda7bfb8c",
+  "appName": "milgam-dashboard",
+  "stage": "preview-review",
+  "cycle": 3,
+  "processAttempt": 1,
+  "role": "performance-reviewer",
+  "verdict": "approve",
+  "taskIds": ["T-501", "T-502", "T-503", "T-504", "T-505"],
+  "handledActionIds": [583618, 584366, 584470, 584539, 584565, 584658, 584665],
+  "preview": "https://eef5be9c.app-milgam-dashboard.pages.dev",
+  "head": "309dd7955d3aad6b938ff6ba1bcea4283f4ab6c",
+  "findings": [],
+  "evidence": [
+    "preview-review-3/evidence.md",
+    "preview-review-3/evidence/playwright-results.json",
+    "preview-review-3/evidence/commands.txt",
+    "preview-review-3/evidence/probe.mjs"
+  ],
+  "summary": "Exact preview passed the performance/API-efficiency gates measured here: 8 initial API calls, peak concurrency 4, 255 ready DOM nodes, zero long tasks, no overflow, zero no-context API calls, terminal 401 revocation with fresh-generation re-entry, and one truthful footer in all tested states. No stable performance finding remains."
+}

@@ -1,0 +1,20 @@
+TAP version 13
+# Subtest: UAT-BROWSER-001..003 exact 18-cell app-page matrix uses real SDK, synthetic APIs, and current-run evidence
+ok 1 - UAT-BROWSER-001..003 exact 18-cell app-page matrix uses real SDK, synthetic APIs, and current-run evidence
+  ---
+  duration_ms: 43684.710457
+  ...
+# Subtest: UAT-BROWSER-004 category and closure routes reject every required synthetic negative response
+ok 2 - UAT-BROWSER-004 category and closure routes reject every required synthetic negative response
+  ---
+  duration_ms: 6942.027808
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 50889.504066

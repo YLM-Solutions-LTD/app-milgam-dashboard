@@ -1,4 +1,4 @@
-import { permitReport } from "../permit-fixture.mjs";
+import { permitReport } from "./native-permit-fixture.mjs";
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
@@ -34,16 +34,16 @@ const contextPayload = {
 };
 
 const CASE_TASK_TRACE = Object.freeze({
-  "UAT-201": ["T-201", "T-203", "T-204"],
-  "UAT-202": ["T-201", "T-203", "T-204", "T-205"],
-  "UAT-203": ["T-202", "T-203", "T-204"],
-  "UAT-204": ["T-203", "T-204"],
-  "UAT-205": ["T-203", "T-204"],
-  "UAT-206": ["T-203", "T-204", "T-205"],
-  "UAT-207": ["T-202", "T-203", "T-204"],
-  "UAT-208": ["T-203", "T-205"],
-  "UAT-209": ["T-203", "T-205"],
-  "UAT-210": ["T-201", "T-202", "T-203", "T-204", "T-205"]
+  "UAT-201": ["T-501", "T-504", "T-505"],
+  "UAT-202": ["T-501", "T-505"],
+  "UAT-203": ["T-504", "T-505"],
+  "UAT-204": ["T-502", "T-503", "T-505"],
+  "UAT-205": ["T-501", "T-503", "T-504", "T-505"],
+  "UAT-206": ["T-503", "T-504"],
+  "UAT-207": ["T-504", "T-505"],
+  "UAT-208": ["T-501", "T-504", "T-505"],
+  "UAT-209": ["T-503", "T-504", "T-505"],
+  "UAT-210": ["T-501", "T-502", "T-503", "T-504", "T-505"]
 });
 
 const eventsEnvelope = { Items: [
@@ -68,7 +68,7 @@ function makeSyntheticClientCapture(overrides = {}, responseGate = null) {
   const calls = [];
   const context = acceptedContext();
   assert.ok(context, "synthetic postMessage context must be accepted");
-  const fixtures = { CurrentEvents: eventsEnvelope, permitsDashboard: permitsEnvelope, CurrentEquipment: equipmentEnvelope, ...overrides };
+  const fixtures = { CurrentEvents: eventsEnvelope, CurrentEquipment: equipmentEnvelope, permitsDashboard: permitsEnvelope, ...overrides };
   const client = createApiClient(context, { fetchImpl: async (url, options) => {
     calls.push({ url, options, at: performance.now() });
     const fixtureKey = Object.keys(fixtures).find((key) => url.includes(key));
@@ -78,9 +78,9 @@ function makeSyntheticClientCapture(overrides = {}, responseGate = null) {
   return { client, calls };
 }
 
-test("UAT traceability covers every recovered structure task T-201 through T-205", () => {
+test("UAT traceability covers every current structure task T-501 through T-505", () => {
   assert.deepEqual(Object.keys(CASE_TASK_TRACE), Array.from({ length: 10 }, (_, index) => `UAT-${201 + index}`));
-  assert.deepEqual([...new Set(Object.values(CASE_TASK_TRACE).flat())].sort(), ["T-201", "T-202", "T-203", "T-204", "T-205"]);
+  assert.deepEqual([...new Set(Object.values(CASE_TASK_TRACE).flat())].sort(), ["T-501", "T-502", "T-503", "T-504", "T-505"]);
 });
 
 test("UAT-201 authenticated entry loads one coherent three-report snapshot", async () => {
@@ -101,17 +101,17 @@ test("UAT-201 authenticated entry loads one coherent three-report snapshot", asy
     "/api/Entity/MilgamDashboardCurrentEvents/Search",
     "/api/EventStatistics/permitsDashboard"
   ]);
-  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]), [["POST", "{}"], ["GET", undefined], ["POST", "{}"]]);
+  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]).sort(), [["GET", undefined], ["POST", "{}"], ["POST", "{}"]]);
   assert.equal(snapshot.events.overall.total, 12);
-  assert.deepEqual(snapshot.permits, { valid: 7, missing: 3, overdue: 2, approaching: 0, expired: 2, veryLate: 0, total: 12, asOf: "2026-10-25", valueDate: "2026-10-25" });
+  assert.deepEqual(snapshot.permits, { valid: 7, total: 12, approaching: 0, expired: 2, veryLate: 0, missing: 3, overdue: 2, asOf: "2026-10-25", valueDate: "2026-10-25" });
   assert.deepEqual({ total: snapshot.equipment.total, classification: snapshot.equipment.classification }, { total: 1, classification: "unavailable" });
 });
 
 test("UAT-204 exact semantics distinguish validated zero, separate units, raw dates, and unavailable classification", () => {
-  const zeroPermits = mapCurrentPermits({ Items: [{ ValidCount: 0, MissingCount: 0, OverdueCount: 0, AsOf: "raw", ValueDate: "raw-value" }], TotalCount: 1 });
-  assert.deepEqual([zeroPermits.valid, zeroPermits.missing, zeroPermits.overdue], [0, 0, 0]);
-  assert.equal(zeroPermits.asOf, "raw");
-  assert.equal(zeroPermits.valueDate, "raw-value");
+  const zeroPermits = mapCurrentPermits(permitReport(0, 0, 0));
+  assert.deepEqual([zeroPermits.valid, zeroPermits.total, zeroPermits.missing, zeroPermits.overdue], [0, 0, 0, 0]);
+  assert.equal(zeroPermits.asOf, "2026-10-25");
+  assert.equal(zeroPermits.valueDate, "2026-10-25");
   const equipment = mapCurrentEquipment(equipmentEnvelope);
   assert.equal(equipment.facts[0].IsActive, false);
   assert.equal(equipment.facts[0].LastTreatmentDate, null);
@@ -122,15 +122,15 @@ test("UAT-204 exact semantics distinguish validated zero, separate units, raw da
   const services = createHostServices(acceptedContext(), {
     ready: async () => {}, executeCommand: async () => {}, ToDisplayDate: (value) => { observedDates.push(value); return `display:${value}`; }
   });
-  assert.equal(services.toDisplayDate(zeroPermits.asOf), "display:raw");
-  assert.equal(services.toDisplayDate(zeroPermits.valueDate), "display:raw-value");
-  assert.deepEqual(observedDates, ["raw", "raw-value"]);
+  assert.equal(services.toDisplayDate(zeroPermits.asOf), "display:2026-10-25");
+  assert.equal(services.toDisplayDate(zeroPermits.valueDate), "display:2026-10-25");
+  assert.deepEqual(observedDates, ["2026-10-25", "2026-10-25"]);
 });
 
 test("UAT-202 analytical period requests remain distinct from current snapshot requests", async () => {
   const { client, calls } = makeSyntheticClientCapture();
   await loadCurrentSnapshot(client);
-  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]), [["POST", "{}"], ["GET", undefined], ["POST", "{}"]]);
+  assert.deepEqual(calls.map(({ options }) => [options.method, options.body]).sort(), [["GET", undefined], ["POST", "{}"], ["POST", "{}"]]);
   const apiSource = await readFile(new URL("../../site/api-client.js", import.meta.url), "utf8");
   assert.match(apiSource, /Use requestCurrent for current snapshot datasets/);
   assert.match(apiSource, /buildSearchBody\(range\)/);
@@ -242,13 +242,16 @@ test("UAT-205/UAT-208 HTTP 500 and 401 refreshes retain last-good data and times
     await controller.refresh();
     const committed = controller.getState();
     await controller.refresh();
-    const stale = controller.getState();
-    assert.equal(stale.status, "stale");
-    assert.equal(stale.data, committed.data);
-    assert.equal(stale.lastGoodData, committed.lastGoodData);
-    assert.equal(stale.refreshedAt, committedAt);
-    assert.deepEqual(stale.error, { kind: "http", status, dataset: "MilgamDashboardCurrentEvents" });
-    assert.doesNotMatch(JSON.stringify(stale), /DO_NOT_COMMIT/);
+    const revoked = controller.getState();
+    assert.equal(revoked.status, status === 401 ? "revoked" : "stale");
+    if (status === 401) assert.equal(revoked.data, null, "authorization revocation clears sensitive stale data");
+    else assert.equal(revoked.data, committed.data);
+    if (status === 401) assert.equal(revoked.lastGoodData, null, "authorization revocation clears retained sensitive data");
+    else assert.equal(revoked.lastGoodData, committed.lastGoodData);
+    assert.equal(revoked.refreshedAt, committedAt);
+    assert.deepEqual(revoked.error, { kind: "http", status, dataset: "MilgamDashboardCurrentEvents" });
+    assert.equal(revoked.terminalAuthorization, status === 401);
+    assert.doesNotMatch(JSON.stringify(revoked), /DO_NOT_COMMIT/);
   }
 });
 
@@ -260,7 +263,7 @@ test("UAT-208 a 401 terminally denies the rejected synthetic generation", async 
     return response({ marker: "synthetic-denial" }, 401);
   }});
   await assert.rejects(client.requestCurrent("currentEvents"), (error) => error.kind === "http" && error.status === 401);
-  await assert.rejects(client.requestCurrent("currentPermits"), (error) => error.kind === "authorization-revoked");
+  await assert.rejects(client.requestPermitCoverage(), (error) => error.kind === "authorization-revoked");
   await assert.rejects(client.requestCurrent("currentEquipment"), (error) => error.kind === "authorization-revoked");
   assert.equal(calls, 1, "rejected generation must emit zero post-401 requests");
 
@@ -319,7 +322,7 @@ test("UAT-207 responsive bidi and accessible snapshot shell contracts are presen
 
 test("UAT-204 strict contracts and representative volumes remain within mapper budget", () => {
   assert.throws(() => mapCurrentEvents({ ...eventsEnvelope, Items: eventsEnvelope.Items.map((row, index) => index ? row : { ...row, OpenCount: 6 }) }));
-  assert.throws(() => mapCurrentPermits({ Items: [], TotalCount: 0 }));
+  assert.throws(() => mapCurrentPermits({}));
   const metrics = [];
   for (const size of [0, 1, 1_000, 10_000]) {
     const Items = Array.from({ length: size }, (_, index) => ({ EquipmentId: index + 1, IsActive: index % 2 === 0, TreatmentDaysInterval: null, LastTreatmentDate: null, AsOf: "raw" }));

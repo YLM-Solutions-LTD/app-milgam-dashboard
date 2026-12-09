@@ -1,0 +1,1994 @@
+{
+  "cases": {
+    "UAT-BROWSER-001": [
+      "T-501",
+      "T-502",
+      "T-503",
+      "T-504",
+      "T-505"
+    ],
+    "UAT-BROWSER-002": [
+      "T-501",
+      "T-503",
+      "T-504",
+      "T-505"
+    ],
+    "UAT-BROWSER-003": [
+      "T-501",
+      "T-504",
+      "T-505"
+    ]
+  },
+  "viewports": [
+    {
+      "dir": "ltr",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "ltr",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "ltr",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "ltr",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "rtl",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "rtl",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "rtl",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    },
+    {
+      "dir": "rtl",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "state": "מחובר ל-SimplyLog",
+      "footer": {
+        "count": 1,
+        "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+        "labels": [
+          "גרסה",
+          "עדכון אחרון",
+          "תאריך שחרור"
+        ]
+      },
+      "overflow": true,
+      "requestCount": 29,
+      "consoleErrors": [
+        "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+        "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}"
+      ]
+    }
+  ],
+  "noContext": {
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "consoleErrors": []
+  },
+  "forbidden": {
+    "state": "מתחבר ל-SimplyLog\n\nממתין להקשר מארח מאומת לפני טעינת נתונים.",
+    "footer": {
+      "count": 1,
+      "text": "גרסה\nלא זמין\nעדכון אחרון\nלא זמין\nתאריך שחרור\nלא זמין",
+      "labels": [
+        "גרסה",
+        "עדכון אחרון",
+        "תאריך שחרור"
+      ]
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+      "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+      "Failed to load resource: the server responded with a status of 403 (Forbidden)",
+      "Failed to load resource: the server responded with a status of 403 (Forbidden)"
+    ]
+  },
+  "requests": [
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/controller-host",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/index.html",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.css?v=full-width-1",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.css",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/xstate-4.38.3.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/simplyvibe-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/app.js?v=permits-il-3",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/assets/release-footer.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/israel-date.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/constants.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/api-client.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-machine.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/date-range.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-context.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/current-snapshot.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/equipment-breakdowns.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-services.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/host-bootstrap.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/pagination.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/dashboard-data.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://milgam.ylm.co.il/data-mappers.js",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEvents/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "GET",
+      "url": "https://api.ylm.co.il/api/EventStatistics/permitsDashboard",
+      "body": null,
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardCurrentEquipment/Search",
+      "body": "{}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByMonth/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2000-01-01T00:00:00\",\"ToDate\":\"2026-12-31T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByDivision/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardSummary/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "method": "POST",
+      "url": "https://api.ylm.co.il/api/Entity/MilgamDashboardClosureByCategory/Search",
+      "body": "{\"PageIndex\":1,\"StartIndex\":0,\"PageSize\":1000,\"Filter\":null,\"OrderBy\":null,\"SortDirection\":null,\"OrderBySecondary\":null,\"SortDirectionSecondary\":null,\"ItemStatus\":0,\"FromDate\":\"2026-11-01T00:00:00\",\"ToDate\":\"2026-11-30T23:59:59.997\"}",
+      "dir": "rtl",
+      "viewport": 1440
+    }
+  ],
+  "consoleErrors": [
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 320
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 390
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 768
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "ltr",
+      "viewport": 1440
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 320
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 390
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 768
+    },
+    {
+      "error": "[milgam-dashboard.machine] Service failed {successType: DASHBOARD_LOADED, requestId: 2, errorName: DashboardRequestError, errorKind: invalid-response, errorStatus: 200}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 1440
+    },
+    {
+      "error": "[milgam-dashboard.api] Invalid JSON response {dataset: MilgamDashboardClosureByCategory, status: 200, bodyBytes: 0}",
+      "dir": "rtl",
+      "viewport": 1440
+    }
+  ]
+}

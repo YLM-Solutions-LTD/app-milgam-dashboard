@@ -1,0 +1,15 @@
+TAP version 13
+# Subtest: T-501/T-503/T-504/T-505: in-flight synthetic 401 revokes UI, blocks retry, and fresh re-entry recovers
+ok 1 - T-501/T-503/T-504/T-505: in-flight synthetic 401 revokes UI, blocks retry, and fresh re-entry recovers
+  ---
+  duration_ms: 1468.351703
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1727.30784
